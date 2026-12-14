@@ -1,0 +1,3258 @@
+[
+  {
+    "id": "idle",
+    "inspectedFrames": [
+      0,
+      41,
+      75,
+      116,
+      160,
+      201,
+      248
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 259,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      23,
+      47,
+      70,
+      94,
+      117,
+      141,
+      164,
+      188,
+      211,
+      235,
+      258
+    ]
+  },
+  {
+    "id": "ready",
+    "inspectedFrames": [
+      0,
+      23,
+      41,
+      64,
+      88,
+      111,
+      136
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 143,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      13,
+      26,
+      39,
+      52,
+      65,
+      77,
+      90,
+      103,
+      116,
+      129,
+      142
+    ]
+  },
+  {
+    "id": "straight-left",
+    "inspectedFrames": [
+      0,
+      13,
+      22,
+      31,
+      40,
+      48,
+      59
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 67,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66
+    ]
+  },
+  {
+    "id": "straight-right",
+    "inspectedFrames": [
+      0,
+      14,
+      24,
+      33,
+      44,
+      53,
+      65
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 73,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      13,
+      20,
+      26,
+      33,
+      39,
+      46,
+      52,
+      59,
+      65,
+      72
+    ]
+  },
+  {
+    "id": "hook-left",
+    "inspectedFrames": [
+      0,
+      15,
+      26,
+      35,
+      46,
+      55,
+      68
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 77,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      41,
+      48,
+      55,
+      62,
+      69,
+      76
+    ]
+  },
+  {
+    "id": "hook-right",
+    "inspectedFrames": [
+      0,
+      16,
+      28,
+      38,
+      50,
+      60,
+      74
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 83,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      15,
+      22,
+      30,
+      37,
+      45,
+      52,
+      60,
+      67,
+      75,
+      82
+    ]
+  },
+  {
+    "id": "uppercut-left",
+    "inspectedFrames": [
+      0,
+      16,
+      27,
+      37,
+      49,
+      58,
+      72
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 81,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      15,
+      22,
+      29,
+      36,
+      44,
+      51,
+      58,
+      65,
+      73,
+      80
+    ]
+  },
+  {
+    "id": "uppercut-right",
+    "inspectedFrames": [
+      0,
+      17,
+      29,
+      40,
+      52,
+      63,
+      77
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 87,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      8,
+      16,
+      23,
+      31,
+      39,
+      47,
+      55,
+      63,
+      70,
+      78,
+      86
+    ]
+  },
+  {
+    "id": "front-kick-left",
+    "inspectedFrames": [
+      0,
+      22,
+      37,
+      55,
+      67,
+      80,
+      99
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 111,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ]
+  },
+  {
+    "id": "front-kick-right",
+    "inspectedFrames": [
+      0,
+      23,
+      39,
+      58,
+      71,
+      85,
+      104
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 117,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      11,
+      21,
+      32,
+      42,
+      53,
+      63,
+      74,
+      84,
+      95,
+      105,
+      116
+    ]
+  },
+  {
+    "id": "side-kick-left",
+    "inspectedFrames": [
+      0,
+      27,
+      45,
+      71,
+      81,
+      97,
+      120
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 134,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      73,
+      85,
+      97,
+      109,
+      121,
+      133
+    ]
+  },
+  {
+    "id": "side-kick-right",
+    "inspectedFrames": [
+      0,
+      29,
+      50,
+      79,
+      90,
+      107,
+      132
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 148,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.023228807940266993,
+        0.891,
+        0.38568301531449406
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          3.9417758075419365e-19,
+          0.891,
+          0.3644374084189602
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      13,
+      27,
+      40,
+      53,
+      67,
+      80,
+      94,
+      107,
+      120,
+      134,
+      147
+    ]
+  },
+  {
+    "id": "roundhouse-left",
+    "inspectedFrames": [
+      0,
+      25,
+      42,
+      64,
+      76,
+      91,
+      112
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 125,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      11,
+      23,
+      34,
+      45,
+      56,
+      68,
+      79,
+      90,
+      101,
+      113,
+      124
+    ]
+  },
+  {
+    "id": "roundhouse-right",
+    "inspectedFrames": [
+      0,
+      26,
+      44,
+      67,
+      79,
+      95,
+      117
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 131,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.04381166996050261,
+        0.891,
+        0.4102127150729808
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          4.163541453890066e-18,
+          0.891,
+          0.4259957920404297
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      12,
+      24,
+      35,
+      47,
+      59,
+      71,
+      83,
+      95,
+      106,
+      118,
+      130
+    ]
+  },
+  {
+    "id": "turn-left-cross",
+    "inspectedFrames": [
+      0,
+      32,
+      70,
+      123,
+      179,
+      218,
+      259
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 260,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      24,
+      47,
+      71,
+      94,
+      123,
+      141,
+      165,
+      188,
+      212,
+      235,
+      259
+    ]
+  },
+  {
+    "id": "turn-right-kick",
+    "inspectedFrames": [
+      0,
+      36,
+      78,
+      141,
+      199,
+      243,
+      289
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 290,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.005031913719314709,
+          0.8608386183312602,
+          0.35241149364978835
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      26,
+      53,
+      79,
+      105,
+      141,
+      158,
+      184,
+      210,
+      236,
+      263,
+      289
+    ]
+  },
+  {
+    "id": "shadow-flow",
+    "inspectedFrames": [
+      40,
+      111,
+      143,
+      182,
+      274,
+      392,
+      519
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 558,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.05265293601841433,
+        0.891,
+        0.4207493256605783
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          5.1033318669252614e-18,
+          0.891,
+          0.4413437342175458
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      38,
+      111,
+      143,
+      182,
+      226,
+      274,
+      315,
+      374,
+      392,
+      496,
+      557
+    ]
+  },
+  {
+    "id": "one-two-hook",
+    "inspectedFrames": [
+      0,
+      19,
+      29,
+      45,
+      55,
+      81,
+      91
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 133,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108,
+      120,
+      132
+    ]
+  },
+  {
+    "id": "rising-turn",
+    "inspectedFrames": [
+      0,
+      29,
+      39,
+      64,
+      74,
+      136,
+      146
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 209,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.04449190580892821,
+        0.891,
+        0.4110233885891534
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          4.4307919031302424e-18,
+          0.891,
+          0.43036032309422
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      19,
+      38,
+      57,
+      76,
+      95,
+      113,
+      132,
+      151,
+      170,
+      189,
+      208
+    ]
+  },
+  {
+    "id": "straight-right-p35",
+    "inspectedFrames": [
+      0,
+      14,
+      24,
+      33,
+      44,
+      53,
+      65
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 73,
+    "recordingSize": 1080,
+    "movieAngle": [
+      0,
+      7
+    ],
+    "movieView": {
+      "azimuth": 0,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0.11758316945196444,
+        0.891,
+        0.16792616907924332
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0.11758316945196444,
+          0.891,
+          0.16792616907924332
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0.1151884900896091,
+          0.8567544896471205,
+          0.16792616907924332
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0.11758316945196444,
+          0.891,
+          0.16792616907924332
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      13,
+      20,
+      26,
+      33,
+      39,
+      46,
+      52,
+      59,
+      65,
+      72
+    ]
+  },
+  {
+    "id": "hook-left-m45",
+    "inspectedFrames": [
+      0,
+      15,
+      26,
+      35,
+      46,
+      55,
+      68
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 77,
+    "recordingSize": 1080,
+    "movieAngle": [
+      0,
+      7
+    ],
+    "movieView": {
+      "azimuth": 0,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        -0.14495689014324223,
+        0.891,
+        0.14495689014324226
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          -0.14495689014324223,
+          0.891,
+          0.14495689014324226
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          -0.14495689014324223,
+          0.891,
+          0.14495689014324226
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.14495689014324223,
+          0.891,
+          0.14495689014324226
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      41,
+      48,
+      55,
+      62,
+      69,
+      76
+    ]
+  },
+  {
+    "id": "front-kick-left-p45",
+    "inspectedFrames": [
+      0,
+      22,
+      37,
+      55,
+      67,
+      80,
+      99
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 111,
+    "recordingSize": 1080,
+    "movieAngle": [
+      0,
+      7
+    ],
+    "movieView": {
+      "azimuth": 0,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.253144227664784,
+        0.891,
+        0.253144227664784
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0.253144227664784,
+          0.891,
+          0.253144227664784
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0.253144227664784,
+          0.891,
+          0.253144227664784
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0.253144227664784,
+          0.891,
+          0.253144227664784
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ]
+  },
+  {
+    "id": "roundhouse-right-m35",
+    "inspectedFrames": [
+      0,
+      26,
+      44,
+      67,
+      79,
+      95,
+      117
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 131,
+    "recordingSize": 1080,
+    "movieAngle": [
+      0,
+      7
+    ],
+    "movieView": {
+      "azimuth": 0,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        -0.20534036421367446,
+        0.891,
+        0.2932564318554591
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          -0.20534036421367446,
+          0.891,
+          0.2932564318554591
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          -0.20534036421367446,
+          0.891,
+          0.373841318713312
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.20534036421367446,
+          0.891,
+          0.2932564318554591
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      12,
+      24,
+      35,
+      47,
+      59,
+      71,
+      83,
+      95,
+      106,
+      118,
+      130
+    ]
+  },
+  {
+    "id": "enter",
+    "inspectedFrames": [
+      0,
+      17,
+      31,
+      48,
+      66,
+      83,
+      102
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 107,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      10,
+      19,
+      29,
+      39,
+      48,
+      58,
+      67,
+      77,
+      87,
+      96,
+      106
+    ]
+  },
+  {
+    "id": "exit",
+    "inspectedFrames": [
+      0,
+      18,
+      33,
+      51,
+      70,
+      88,
+      108
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 114,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      10,
+      21,
+      31,
+      41,
+      51,
+      62,
+      72,
+      82,
+      92,
+      103,
+      113
+    ]
+  },
+  {
+    "id": "recover-straight-left",
+    "inspectedFrames": [
+      0,
+      5,
+      9,
+      14,
+      20,
+      26,
+      35
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 36,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      3,
+      6,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      29,
+      32,
+      35
+    ]
+  },
+  {
+    "id": "recover-straight-right",
+    "inspectedFrames": [
+      0,
+      5,
+      10,
+      16,
+      22,
+      29,
+      39
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 40,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      4,
+      7,
+      11,
+      14,
+      18,
+      21,
+      25,
+      28,
+      32,
+      35,
+      39
+    ]
+  },
+  {
+    "id": "recover-hook-left",
+    "inspectedFrames": [
+      0,
+      5,
+      10,
+      16,
+      23,
+      30,
+      41
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 42,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      4,
+      7,
+      11,
+      15,
+      19,
+      22,
+      26,
+      30,
+      34,
+      37,
+      41
+    ]
+  },
+  {
+    "id": "recover-hook-right",
+    "inspectedFrames": [
+      0,
+      6,
+      11,
+      18,
+      25,
+      33,
+      44
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 45,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44
+    ]
+  },
+  {
+    "id": "recover-uppercut-left",
+    "inspectedFrames": [
+      0,
+      6,
+      11,
+      17,
+      25,
+      32,
+      43
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 44,
+    "recordingSize": 1080,
+    "movieAngle": [
+      42,
+      7
+    ],
+    "movieView": {
+      "azimuth": 42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          -0.007505680069340283,
+          0.8460108181732383,
+          0.19666409778268662
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43
+    ]
+  },
+  {
+    "id": "recover-uppercut-right",
+    "inspectedFrames": [
+      0,
+      6,
+      12,
+      18,
+      26,
+      34,
+      46
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 47,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -42,
+      7
+    ],
+    "movieView": {
+      "azimuth": -42,
+      "elevation": 7,
+      "radius": 4.3,
+      "center": [
+        0,
+        0.891,
+        0.205
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.28,
+        "center": [
+          0,
+          0.891,
+          0.205
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      4,
+      8,
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      38,
+      42,
+      46
+    ]
+  },
+  {
+    "id": "recover-front-kick-left",
+    "inspectedFrames": [
+      0,
+      7,
+      14,
+      22,
+      31,
+      41,
+      55
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 56,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55
+    ]
+  },
+  {
+    "id": "recover-front-kick-right",
+    "inspectedFrames": [
+      0,
+      8,
+      15,
+      23,
+      33,
+      43,
+      58
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 59,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      5,
+      11,
+      16,
+      21,
+      26,
+      32,
+      37,
+      42,
+      47,
+      53,
+      58
+    ]
+  },
+  {
+    "id": "recover-side-kick-left",
+    "inspectedFrames": [
+      0,
+      8,
+      16,
+      25,
+      35,
+      46,
+      62
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 63,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      6,
+      11,
+      17,
+      23,
+      28,
+      34,
+      39,
+      45,
+      51,
+      56,
+      62
+    ]
+  },
+  {
+    "id": "recover-side-kick-right",
+    "inspectedFrames": [
+      0,
+      9,
+      17,
+      27,
+      39,
+      50,
+      68
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 69,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.023228807940266993,
+        0.891,
+        0.38568301531449406
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      6,
+      12,
+      19,
+      25,
+      31,
+      37,
+      43,
+      49,
+      56,
+      62,
+      68
+    ]
+  },
+  {
+    "id": "recover-roundhouse-left",
+    "inspectedFrames": [
+      0,
+      8,
+      15,
+      24,
+      34,
+      44,
+      60
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        90,
+        4
+      ],
+      [
+        -138,
+        14
+      ]
+    ],
+    "movieFrames": 61,
+    "recordingSize": 1080,
+    "movieAngle": [
+      50,
+      7
+    ],
+    "movieView": {
+      "azimuth": 50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0,
+        0.891,
+        0.358
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": 90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          -0.003405571042775027,
+          0.8705869456928735,
+          0.35421773017975416
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      5,
+      11,
+      16,
+      22,
+      27,
+      33,
+      38,
+      44,
+      49,
+      55,
+      60
+    ]
+  },
+  {
+    "id": "recover-roundhouse-right",
+    "inspectedFrames": [
+      0,
+      8,
+      16,
+      25,
+      36,
+      47,
+      63
+    ],
+    "cameraAngles": [
+      [
+        0,
+        4
+      ],
+      [
+        -90,
+        4
+      ],
+      [
+        138,
+        14
+      ]
+    ],
+    "movieFrames": 64,
+    "recordingSize": 1080,
+    "movieAngle": [
+      -50,
+      7
+    ],
+    "movieView": {
+      "azimuth": -50,
+      "elevation": 7,
+      "radius": 4.58,
+      "center": [
+        0.04381166996050261,
+        0.891,
+        0.4102127150729808
+      ]
+    },
+    "sheetViews": [
+      {
+        "azimuth": 0,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      },
+      {
+        "azimuth": -90,
+        "elevation": 4,
+        "radius": 4.61,
+        "center": [
+          2.685963787311144e-18,
+          0.891,
+          0.4018651175045934
+        ]
+      },
+      {
+        "azimuth": 138,
+        "elevation": 14,
+        "radius": 4.61,
+        "center": [
+          0,
+          0.891,
+          0.358
+        ]
+      }
+    ],
+    "decodedSamples": [
+      0,
+      6,
+      11,
+      17,
+      23,
+      29,
+      34,
+      40,
+      46,
+      52,
+      57,
+      63
+    ]
+  }
+]

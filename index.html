@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f7f8" />
+    <link rel="icon" href="/pivot.svg" />
+    <title>Pivot — Motion Studio</title>
+  </head>
+  <body>
+    <header>
+      <button
+        id="library-toggle"
+        class="icon-btn"
+        title="Toggle motion library"
+        aria-label="Toggle motion library"
+        aria-controls="library"
+        aria-expanded="true"
+      >
+        <i data-lucide="panel-left"></i>
+      </button>
+      <div class="brand"><img src="/pivot.svg" width="31" height="31" alt="" />Pivot</div>
+      <span class="separator"></span><span class="suite">Motion Studio</span>
+      <div class="spacer"></div>
+      <button
+        id="help"
+        class="icon-btn"
+        title="Controls and shortcuts"
+        aria-label="Controls and shortcuts"
+      >
+        <i data-lucide="keyboard"></i>
+      </button>
+      <input type="file" id="file" accept=".json,.glb,.bvh" hidden />
+      <button id="import" class="tool"><i data-lucide="folder-open"></i> Import</button>
+      <div class="anchored">
+        <button
+          id="export"
+          class="tool primary"
+          aria-controls="export-menu"
+          aria-expanded="false"
+          disabled
+        >
+          <i data-lucide="download"></i>Export<i data-lucide="chevron-down"></i>
+        </button>
+        <div id="export-menu" class="menu" hidden>
+          <h4>Export motion</h4>
+          <button data-format="glb"><i data-lucide="box"></i>Character + motion <b>GLB</b></button>
+          <button data-format="bvh"><i data-lucide="bone"></i>Skeleton + motion <b>BVH</b></button>
+          <button data-format="json"><i data-lucide="braces"></i>Frame data <b>JSON</b></button>
+          <a id="report-link" download><i data-lucide="activity"></i>Evaluation <b>JSON</b></a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <aside id="library" aria-label="Motion library">
+        <div class="library-head">
+          <div class="row">
+            <h2>Motion library</h2>
+            <span id="count"></span
+            ><button class="icon-btn" id="close-library" aria-label="Close library">
+              <i data-lucide="x"></i>
+            </button>
+          </div>
+          <label class="search"
+            ><i data-lucide="search"></i
+            ><input
+              type="search"
+              id="filter"
+              placeholder="Search motions"
+              aria-label="Search motions"
+              autocomplete="off"
+            /><kbd>/</kbd></label
+          >
+        </div>
+        <nav id="motions" aria-label="Clips"></nav>
+      </aside>
+      <button id="scrim" aria-label="Dismiss library"></button>
+      <section id="studio" aria-label="Motion player">
+        <div id="viewport">
+          <canvas
+            id="scene"
+            aria-label="3D character. Drag to orbit, scroll to zoom, right-drag to pan."
+          ></canvas>
+          <div class="clip-heading">
+            <div class="pre"><span id="category">Kicks</span></div>
+            <h1 id="title">Right roundhouse</h1>
+            <div id="meta"></div>
+          </div>
+          <div class="view-tools">
+            <div class="layers glass">
+              <button
+                id="layer-toggle"
+                aria-controls="layer-list"
+                aria-expanded="true"
+                title="Display settings"
+              >
+                <i data-lucide="layers-2"></i><span>Display</span><i data-lucide="chevron-up"></i>
+              </button>
+              <div id="layer-list">
+                <button data-layer="mesh" aria-pressed="true">
+                  <i data-lucide="person-standing"></i>Mesh<span></span>
+                </button>
+                <button data-layer="skeleton" aria-pressed="false">
+                  <i data-lucide="bone"></i>Skeleton<span></span>
+                </button>
+                <button data-layer="joints" aria-pressed="false">
+                  <i data-lucide="circle-dot"></i>Joints<span></span>
+                </button>
+                <button data-layer="trail" aria-pressed="false">
+                  <i data-lucide="spline"></i>Trajectory<span></span>
+                </button>
+                <button
+                  data-layer="balance"
+                  aria-pressed="false"
+                  title="Estimated center of mass and support area"
+                >
+                  <i data-lucide="scale"></i>Balance<span></span>
+                </button>
+                <button data-layer="grid" aria-pressed="true">
+                  <i data-lucide="grid-3x3"></i>Grid<span></span>
+                </button>
+              </div>
+            </div>
+            <div id="joint-panel" class="glass" hidden>
+              <label for="joint">Track joint</label>
+              <select id="joint" aria-label="Tracked joint"></select>
+              <div id="coords"></div>
+            </div>
+            <div
+              id="balance-panel"
+              class="glass"
+              hidden
+              title="Estimated center of mass and ground support, based on segment weights and foot contact"
+            >
+              <strong>Center of mass</strong>
+              <span>Height <b id="mass-height"></b></span>
+              <span>Left foot <b id="left-contact"></b></span>
+              <span>Right foot <b id="right-contact"></b></span>
+            </div>
+          </div>
+          <div id="compass" aria-hidden="true"><canvas id="axes" width="144" height="144"></canvas></div>
+          <div id="camera" class="glass" role="group" aria-label="Camera view">
+            <button data-view="free" aria-pressed="true" title="Perspective">
+              <i data-lucide="box"></i><span>Free</span>
+            </button>
+            <button data-view="front" aria-pressed="false">Front</button
+            ><button data-view="side" aria-pressed="false">Side</button>
+            <button data-view="back" aria-pressed="false">Back</button
+            ><button data-view="top" aria-pressed="false">Top</button>
+          </div>
+          <div class="viewport-buttons glass">
+            <button class="icon-btn" id="fit" title="Reset camera (R)" aria-label="Reset camera">
+              <i data-lucide="scan"></i>
+            </button>
+            <button
+              class="icon-btn"
+              id="expand"
+              title="Focus mode (F)"
+              aria-label="Focus mode"
+              aria-pressed="false"
+            >
+              <i data-lucide="maximize-2"></i>
+            </button>
+          </div>
+          <div id="loading" role="status">Loading character…</div>
+        </div>
+        <section id="transport" aria-label="Playback controls">
+          <div id="bar">
+            <div class="transport-left">
+              <button class="icon-btn" id="start" title="First frame (Home)" aria-label="First frame">
+                <i data-lucide="skip-back"></i>
+              </button>
+              <button class="icon-btn" id="prev" title="Previous frame (←)" aria-label="Previous frame">
+                <i data-lucide="step-back"></i>
+              </button>
+              <button id="play" title="Play (Space)" aria-label="Play">
+                <i data-lucide="play"></i>
+              </button>
+              <button class="icon-btn" id="next" title="Next frame (→)" aria-label="Next frame">
+                <i data-lucide="step-forward"></i>
+              </button>
+              <button class="icon-btn" id="end" title="Last frame (End)" aria-label="Last frame">
+                <i data-lucide="skip-forward"></i>
+              </button>
+              <div id="time">
+                <span id="elapsed">0.00</span><span class="slash">/</span><span id="duration"></span>
+              </div>
+            </div>
+            <label id="frame-box"
+              >Frame
+              <input
+                type="number"
+                id="frame"
+                min="0"
+                step="1"
+                value="0"
+                aria-label="Frame number" /><span class="slash">/</span><span id="last"></span
+            ></label>
+            <div class="transport-right">
+              <button class="icon-btn" id="loop" aria-pressed="true" aria-label="Loop" title="Loop (L)">
+                <i data-lucide="repeat"></i>
+              </button>
+              <label class="speed"
+                ><select id="speed" aria-label="Playback speed">
+                  <option value=".1">0.1×</option>
+                  <option value=".25">0.25×</option>
+                  <option value=".5">0.5×</option>
+                  <option value=".75">0.75×</option>
+                  <option value="1" selected>1×</option>
+                  <option value="1.25">1.25×</option>
+                  <option value="1.5">1.5×</option>
+                  <option value="2">2×</option></select
+                ><i data-lucide="chevron-down"></i
+              ></label>
+            </div>
+          </div>
+          <div id="ruler">
+            <div id="ticks"></div>
+            <div id="track"><div id="progress"></div></div>
+            <div id="markers"></div>
+            <div id="cursor"></div>
+            <input id="scrub" type="range" min="0" max="1" value="0" step="1" aria-label="Timeline" />
+          </div>
+        </section>
+      </section>
+    </main>
+    <dialog id="shortcuts">
+      <div class="row">
+        <h2>Controls</h2>
+        <button class="icon-btn" id="dismiss" aria-label="Close"><i data-lucide="x"></i></button>
+      </div>
+      <dl>
+        <dt>Orbit / pan</dt>
+        <dd>Drag / right-drag</dd>
+        <dt>Zoom</dt>
+        <dd>Scroll or pinch</dd>
+        <dt>Play or pause</dt>
+        <dd><kbd>Space</kbd></dd>
+        <dt>Step one frame</dt>
+        <dd><kbd>←</kbd> <kbd>→</kbd></dd>
+        <dt>First / last frame</dt>
+        <dd><kbd>Home</kbd> <kbd>End</kbd></dd>
+        <dt>Loop</dt>
+        <dd><kbd>L</kbd></dd>
+        <dt>Reset camera</dt>
+        <dd><kbd>R</kbd></dd>
+        <dt>Focus mode</dt>
+        <dd><kbd>F</kbd></dd>
+        <dt>Search library</dt>
+        <dd><kbd>/</kbd></dd>
+      </dl>
+      <p>
+        Enable Joints and click a marker to track it. Import a Pivot GLB, BVH or JSON by dropping it on
+        the viewer.
+      </p>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

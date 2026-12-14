@@ -1,0 +1,984 @@
+[
+  {
+    "id": "idle",
+    "name": "Standing idle",
+    "category": "Stances",
+    "heading": 0,
+    "focus": "Chest",
+    "loop": true,
+    "fps": 60,
+    "duration": 4.3,
+    "frameCount": 259,
+    "highlight": 70,
+    "markers": [
+      {
+        "frame": 65,
+        "label": "Inhale"
+      },
+      {
+        "frame": 191,
+        "label": "Exhale"
+      }
+    ]
+  },
+  {
+    "id": "ready",
+    "name": "Athletic guard",
+    "category": "Stances",
+    "heading": 0,
+    "focus": "Hips",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.3666666666666667,
+    "frameCount": 143,
+    "highlight": 34,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Shift"
+      },
+      {
+        "frame": 95,
+        "label": "Shift"
+      }
+    ]
+  },
+  {
+    "id": "straight-left",
+    "name": "Left straight",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.1,
+    "frameCount": 67,
+    "highlight": 31,
+    "markers": [
+      {
+        "frame": 14,
+        "label": "Load"
+      },
+      {
+        "frame": 21,
+        "label": "Drive"
+      },
+      {
+        "frame": 31,
+        "label": "Extension"
+      },
+      {
+        "frame": 43,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "straight-right",
+    "name": "Right straight",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.2,
+    "frameCount": 73,
+    "highlight": 33,
+    "markers": [
+      {
+        "frame": 15,
+        "label": "Load"
+      },
+      {
+        "frame": 22,
+        "label": "Drive"
+      },
+      {
+        "frame": 33,
+        "label": "Extension"
+      },
+      {
+        "frame": 47,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "hook-left",
+    "name": "Left hook",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.2666666666666666,
+    "frameCount": 77,
+    "highlight": 35,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 24,
+        "label": "Drive"
+      },
+      {
+        "frame": 35,
+        "label": "Extension"
+      },
+      {
+        "frame": 50,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "hook-right",
+    "name": "Right hook",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.3666666666666667,
+    "frameCount": 83,
+    "highlight": 38,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Load"
+      },
+      {
+        "frame": 25,
+        "label": "Drive"
+      },
+      {
+        "frame": 38,
+        "label": "Extension"
+      },
+      {
+        "frame": 54,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "uppercut-left",
+    "name": "Left uppercut",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.3333333333333333,
+    "frameCount": 81,
+    "highlight": 37,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 25,
+        "label": "Drive"
+      },
+      {
+        "frame": 37,
+        "label": "Extension"
+      },
+      {
+        "frame": 52,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "uppercut-right",
+    "name": "Right uppercut",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.4333333333333333,
+    "frameCount": 87,
+    "highlight": 40,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Load"
+      },
+      {
+        "frame": 27,
+        "label": "Drive"
+      },
+      {
+        "frame": 40,
+        "label": "Extension"
+      },
+      {
+        "frame": 56,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "front-kick-left",
+    "name": "Left front kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.8333333333333333,
+    "frameCount": 111,
+    "highlight": 55,
+    "markers": [
+      {
+        "frame": 24,
+        "label": "Load"
+      },
+      {
+        "frame": 42,
+        "label": "Chamber"
+      },
+      {
+        "frame": 55,
+        "label": "Extension"
+      },
+      {
+        "frame": 75,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "front-kick-right",
+    "name": "Right front kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.9333333333333333,
+    "frameCount": 117,
+    "highlight": 58,
+    "markers": [
+      {
+        "frame": 25,
+        "label": "Load"
+      },
+      {
+        "frame": 44,
+        "label": "Chamber"
+      },
+      {
+        "frame": 58,
+        "label": "Extension"
+      },
+      {
+        "frame": 79,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "side-kick-left",
+    "name": "Left side kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.216666666666667,
+    "frameCount": 134,
+    "highlight": 71,
+    "markers": [
+      {
+        "frame": 28,
+        "label": "Load"
+      },
+      {
+        "frame": 50,
+        "label": "Chamber"
+      },
+      {
+        "frame": 71,
+        "label": "Extension"
+      },
+      {
+        "frame": 92,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "side-kick-right",
+    "name": "Right side kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.45,
+    "frameCount": 148,
+    "highlight": 79,
+    "markers": [
+      {
+        "frame": 33,
+        "label": "Load"
+      },
+      {
+        "frame": 56,
+        "label": "Chamber"
+      },
+      {
+        "frame": 79,
+        "label": "Extension"
+      },
+      {
+        "frame": 100,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "roundhouse-left",
+    "name": "Left roundhouse",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.066666666666667,
+    "frameCount": 125,
+    "highlight": 64,
+    "markers": [
+      {
+        "frame": 27,
+        "label": "Load"
+      },
+      {
+        "frame": 47,
+        "label": "Chamber"
+      },
+      {
+        "frame": 64,
+        "label": "Extension"
+      },
+      {
+        "frame": 85,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "roundhouse-right",
+    "name": "Right roundhouse",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.1666666666666665,
+    "frameCount": 131,
+    "highlight": 67,
+    "markers": [
+      {
+        "frame": 28,
+        "label": "Load"
+      },
+      {
+        "frame": 49,
+        "label": "Chamber"
+      },
+      {
+        "frame": 67,
+        "label": "Extension"
+      },
+      {
+        "frame": 89,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "turn-left-cross",
+    "name": "Step left · Right straight",
+    "category": "Footwork",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 4.316666666666666,
+    "frameCount": 260,
+    "highlight": 123,
+    "markers": [
+      {
+        "frame": 36,
+        "label": "First step"
+      },
+      {
+        "frame": 70,
+        "label": "Turn"
+      },
+      {
+        "frame": 123,
+        "label": "Straight"
+      },
+      {
+        "frame": 202,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "turn-right-kick",
+    "name": "Step right · Left front kick",
+    "category": "Footwork",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 4.816666666666666,
+    "frameCount": 290,
+    "highlight": 141,
+    "markers": [
+      {
+        "frame": 40,
+        "label": "First step"
+      },
+      {
+        "frame": 78,
+        "label": "Turn"
+      },
+      {
+        "frame": 141,
+        "label": "Kick"
+      },
+      {
+        "frame": 226,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "shadow-flow",
+    "name": "Shadowboxing flow",
+    "category": "Combinations",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 9.283333333333333,
+    "frameCount": 558,
+    "highlight": 392,
+    "markers": [
+      {
+        "frame": 111,
+        "label": "L straight"
+      },
+      {
+        "frame": 143,
+        "label": "R straight"
+      },
+      {
+        "frame": 182,
+        "label": "L hook"
+      },
+      {
+        "frame": 274,
+        "label": "R uppercut"
+      },
+      {
+        "frame": 315,
+        "label": "L hook"
+      },
+      {
+        "frame": 392,
+        "label": "R roundhouse"
+      }
+    ]
+  },
+  {
+    "id": "one-two-hook",
+    "name": "Jab · Cross · Hook",
+    "category": "Combinations",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.2,
+    "frameCount": 133,
+    "highlight": 91,
+    "markers": [
+      {
+        "frame": 29,
+        "label": "Left straight"
+      },
+      {
+        "frame": 55,
+        "label": "Right straight"
+      },
+      {
+        "frame": 91,
+        "label": "Left hook"
+      }
+    ]
+  },
+  {
+    "id": "rising-turn",
+    "name": "Uppercut · Hook · Roundhouse",
+    "category": "Combinations",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 3.466666666666667,
+    "frameCount": 209,
+    "highlight": 146,
+    "markers": [
+      {
+        "frame": 39,
+        "label": "Right uppercut"
+      },
+      {
+        "frame": 74,
+        "label": "Left hook"
+      },
+      {
+        "frame": 146,
+        "label": "Right roundhouse"
+      }
+    ]
+  },
+  {
+    "id": "straight-right-p35",
+    "name": "Right straight · +35°",
+    "category": "Directions",
+    "heading": 35,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.2,
+    "frameCount": 73,
+    "highlight": 33,
+    "markers": [
+      {
+        "frame": 15,
+        "label": "Load"
+      },
+      {
+        "frame": 22,
+        "label": "Drive"
+      },
+      {
+        "frame": 33,
+        "label": "Extension"
+      },
+      {
+        "frame": 47,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "hook-left-m45",
+    "name": "Left hook · -45°",
+    "category": "Directions",
+    "heading": -45,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.2666666666666666,
+    "frameCount": 77,
+    "highlight": 35,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 24,
+        "label": "Drive"
+      },
+      {
+        "frame": 35,
+        "label": "Extension"
+      },
+      {
+        "frame": 50,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "front-kick-left-p45",
+    "name": "Left front kick · +45°",
+    "category": "Directions",
+    "heading": 45,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.8333333333333333,
+    "frameCount": 111,
+    "highlight": 55,
+    "markers": [
+      {
+        "frame": 24,
+        "label": "Load"
+      },
+      {
+        "frame": 42,
+        "label": "Chamber"
+      },
+      {
+        "frame": 55,
+        "label": "Extension"
+      },
+      {
+        "frame": 75,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "roundhouse-right-m35",
+    "name": "Right roundhouse · -35°",
+    "category": "Directions",
+    "heading": -35,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.1666666666666665,
+    "frameCount": 131,
+    "highlight": 67,
+    "markers": [
+      {
+        "frame": 28,
+        "label": "Load"
+      },
+      {
+        "frame": 49,
+        "label": "Chamber"
+      },
+      {
+        "frame": 67,
+        "label": "Extension"
+      },
+      {
+        "frame": 89,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "enter",
+    "name": "Idle to guard",
+    "category": "Transitions",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1.7666666666666666,
+    "frameCount": 107,
+    "highlight": 56,
+    "markers": [
+      {
+        "frame": 33,
+        "label": "Rear step"
+      },
+      {
+        "frame": 70,
+        "label": "Lead step"
+      }
+    ]
+  },
+  {
+    "id": "exit",
+    "name": "Guard to idle",
+    "category": "Transitions",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1.8833333333333333,
+    "frameCount": 114,
+    "highlight": 70,
+    "markers": [
+      {
+        "frame": 35,
+        "label": "Lead step"
+      },
+      {
+        "frame": 75,
+        "label": "Rear step"
+      }
+    ]
+  },
+  {
+    "id": "recover-straight-left",
+    "name": "Left straight recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.5833333333333334,
+    "frameCount": 36,
+    "highlight": 9,
+    "markers": [
+      {
+        "frame": 15,
+        "label": "Retract"
+      },
+      {
+        "frame": 29,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-straight-right",
+    "name": "Right straight recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.65,
+    "frameCount": 40,
+    "highlight": 11,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Retract"
+      },
+      {
+        "frame": 33,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-hook-left",
+    "name": "Left hook recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.6833333333333333,
+    "frameCount": 42,
+    "highlight": 11,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Retract"
+      },
+      {
+        "frame": 34,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-hook-right",
+    "name": "Right hook recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.7333333333333333,
+    "frameCount": 45,
+    "highlight": 12,
+    "markers": [
+      {
+        "frame": 18,
+        "label": "Retract"
+      },
+      {
+        "frame": 37,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-uppercut-left",
+    "name": "Left uppercut recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.7166666666666667,
+    "frameCount": 44,
+    "highlight": 12,
+    "markers": [
+      {
+        "frame": 18,
+        "label": "Retract"
+      },
+      {
+        "frame": 36,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-uppercut-right",
+    "name": "Right uppercut recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.7666666666666667,
+    "frameCount": 47,
+    "highlight": 12,
+    "markers": [
+      {
+        "frame": 19,
+        "label": "Retract"
+      },
+      {
+        "frame": 39,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-front-kick-left",
+    "name": "Left front kick recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.9166666666666666,
+    "frameCount": 56,
+    "highlight": 15,
+    "markers": [
+      {
+        "frame": 23,
+        "label": "Chamber"
+      },
+      {
+        "frame": 46,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-front-kick-right",
+    "name": "Right front kick recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 0.9666666666666667,
+    "frameCount": 59,
+    "highlight": 16,
+    "markers": [
+      {
+        "frame": 24,
+        "label": "Chamber"
+      },
+      {
+        "frame": 49,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-side-kick-left",
+    "name": "Left side kick recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1.0333333333333334,
+    "frameCount": 63,
+    "highlight": 17,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Chamber"
+      },
+      {
+        "frame": 52,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-side-kick-right",
+    "name": "Right side kick recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1.1333333333333333,
+    "frameCount": 69,
+    "highlight": 18,
+    "markers": [
+      {
+        "frame": 29,
+        "label": "Chamber"
+      },
+      {
+        "frame": 57,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-roundhouse-left",
+    "name": "Left roundhouse recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1,
+    "frameCount": 61,
+    "highlight": 16,
+    "markers": [
+      {
+        "frame": 25,
+        "label": "Chamber"
+      },
+      {
+        "frame": 50,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "recover-roundhouse-right",
+    "name": "Right roundhouse recovery",
+    "category": "Recoveries",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": false,
+    "fps": 60,
+    "duration": 1.05,
+    "frameCount": 64,
+    "highlight": 17,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Chamber"
+      },
+      {
+        "frame": 53,
+        "label": "Reset"
+      }
+    ]
+  }
+]

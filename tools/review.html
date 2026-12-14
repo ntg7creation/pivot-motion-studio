@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Pivot · Motion review</title>
+<link rel="icon" href="../public/pivot.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#17212a;background:#f5f7f9;font:14px/1.45 system-ui,Arial,sans-serif;font-variant-numeric:tabular-nums;--accent:#de4316;--line:#dde3e9;--muted:#5a6876;--teal:#007960}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,main{max-width:1210px;padding:0 32px;margin:auto}
+nav,.row,.links,.player,.keys,.jump{display:flex;align-items:center;gap:10px}
+nav{min-height:66px}
+.brand{display:flex;gap:6px;align-items:center;font-size:23px;font-weight:800;letter-spacing:-1px;border-right:1px solid var(--line);padding-right:18px;margin-right:6px}
+.fill{flex:1}
+button,select,a{font:inherit;font-weight:550;color:inherit;cursor:pointer}
+a{color:#176689;text-underline-offset:3px}
+button,select,.links a{border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 11px;text-decoration:none;font-size:13px}
+button:hover,select:hover,.links a:hover{background:#f1f5f8;border-color:#b7c3cf}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav select{max-width:40vw}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(23px,3vw,34px);letter-spacing:-1.2px;font-weight:720}
+h2{font-size:18px;font-weight:670;letter-spacing:-.55px}
+h3,.overline{font-size:10.5px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase;color:var(--muted)}
+.overline{color:var(--accent)}
+p,small,nav>span{color:var(--muted)}
+small{font-size:12px}
+.intro{justify-content:space-between;flex-wrap:wrap;margin:26px 0 21px}
+.links{gap:6px;flex-wrap:wrap}
+.links a{color:#293440}
+.links a:first-child,#play{background:#222c35;color:white;border-color:#222c35}
+main{padding-bottom:42px}
+.content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:21px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+video{display:block;width:100%;aspect-ratio:1;cursor:pointer;background:#e9eef2}
+.player{padding:0 14px 15px;gap:7px}
+.player button,.player select{font-size:12px;height:35px;padding:0 9px}
+#play{min-width:63px}
+#counter{font:600 12px ui-monospace,Consolas,monospace}
+#scrub{display:block;accent-color:var(--accent);width:calc(100% - 28px);height:18px;cursor:pointer;margin:10px 14px}
+.info{padding:22px 24px}
+#speed{font-weight:700;letter-spacing:-.75px;font-size:25px;color:#07689b}
+.plot{margin:12px 0 0}
+canvas{width:100%;height:160px;display:block;cursor:crosshair;touch-action:none}
+.keys{font-size:11px;color:var(--muted);gap:12px;flex-wrap:wrap}
+.keys span::before{content:'';display:inline-block;background:var(--key);width:9px;height:9px;border-radius:2px;margin-right:4px}
+#phases{flex-wrap:wrap;gap:5px;margin:8px 0 3px}
+#phases button{font-size:12px;padding:6px 9px;color:#293646}
+#phases button:hover, #phases button[aria-current=true]{color:var(--accent);background:#fff1ec;border-color:#f7c3af}
+#phases em{font:500 11px ui-monospace,Consolas,monospace;color:#657482;margin-right:6px}
+.rule{margin:18px 0 13px;border-top:1px solid var(--line)}
+.metrics,.peaks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 13px}
+.metrics b,.peaks b{font-size:16px;letter-spacing:-.5px;display:block;font-weight:650}
+.peaks button{text-align:left;font-size:12px;padding:9px;border-radius:10px}
+.peaks b{margin:4px 0}
+.peaks span,.metrics span{display:block;font-size:11px;color:var(--muted)}
+#values{display:flex;flex-wrap:wrap;gap:4px 13px;font-size:12px;margin:12px 0 0;color:var(--muted)}
+#values b{font-weight:650;color:#203043}
+#checks{font-size:12px;border-radius:7px;padding:9px 11px;background:#ebf7f3;color:#076551;margin-top:10px}
+#checks[data-issues=true]{background:#fff5e4;color:#8b4810}
+.audit{margin:20px 0}
+.sheet{padding:20px 22px;margin-top:20px}
+.sheet img{display:block;width:100%;height:auto}
+.sheet .row{flex-wrap:wrap;margin-bottom:10px}
+.sheet .row a{font-size:12px}
+.notes{margin-top:11px;font-size:12px;max-width:86ch}
+details{margin-top:14px}
+summary{cursor:pointer;color:#126689}
+footer{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:20px auto}
+@media(max-width:950px){.content{grid-template-columns:1fr}nav,main{max-width:700px;padding:0 18px}.intro{margin:18px 0}nav>span{display:none}nav select{max-width:55vw}}
+@media(max-width:520px){nav,main{padding:0 10px}.brand{padding:0;border:0;margin:0}.brand strong{display:none}nav{gap:5px;min-height:58px}.player{gap:4px;padding:0 9px 10px}.player button,.player select{padding:0 6px}.info,.sheet{padding:14px}.content{gap:12px}.metrics,.peaks{gap:5px}.peaks button{padding:6px}.metrics b,.peaks b{font-size:13px}.peaks span{font-size:10px}.peaks button{font-size:11px}#play{min-width:51px}#counter{font-size:11px}.links a{font-size:12px;padding:6px 9px}.info .row{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><nav>
+  <div class="brand"><img src="../public/pivot.svg" width="27" alt=""><strong>Pivot</strong></div>
+  <span>Motion review</span>
+  <div class="fill"></div>
+  <button id="prev" aria-label="Previous clip">←</button>
+  <select id="clip" aria-label="Choose a motion"></select>
+  <button id="next" aria-label="Next clip">→</button>
+</nav></header>
+<main>
+<section class="row intro">
+  <div><div id="category" class="overline"></div><h1 id="name"></h1><p id="meta"></p></div>
+  <div class="links" id="files"></div>
+</section>
+<section class="content">
+  <div class="card">
+    <video id="movie" muted playsinline preload="auto" aria-label="Motion recording"></video>
+    <input id="scrub" type="range" min="0" value="0" aria-label="Seek to frame">
+    <div class="player">
+      <button id="play">Play</button>
+      <button id="back" aria-label="Previous frame">−1</button>
+      <button id="forward" aria-label="Next frame">+1</button>
+      <span class="fill"></span><span id="counter"></span>
+      <select id="rate" aria-label="Playback speed"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+    </div>
+  </div>
+  <div class="card info">
+    <div class="row"><div><h3>Joint speed</h3><div id="speed"></div></div><div class="fill"></div><select id="joint" aria-label="Joint to plot"></select></div>
+    <div class="plot"><canvas id="plot" aria-label="Joint speed and left and right foot contact over time"></canvas></div>
+    <div class="keys">
+      <span style="--key:#00856f">Flat</span><span style="--key:#5987a9">Forefoot</span><span style="--key:#e3e8ed">Air</span>
+      <div class="fill"></div>Click the plot to seek
+    </div>
+    <div id="values"></div>
+    <div class="rule"></div><h3>Jump to phase</h3>
+    <div id="phases" class="jump"></div>
+    <div class="rule"></div><h3>Peak across all joints</h3>
+    <div id="peaks" class="peaks"></div>
+    <h3>Contact and balance</h3>
+    <div id="stats" class="metrics"></div>
+    <div id="checks"></div>
+  </div>
+</section>
+<section class="card sheet">
+  <div class="row"><h2>Frame review</h2><div class="fill"></div><a id="full" target="_blank" rel="noopener">Full size ↗</a></div>
+  <img id="sheet" alt="Seven moments of the clip from three fixed camera angles">
+  <details><summary>Show twelve frames from the decoded recording</summary><img id="sequence" alt="Samples from the encoded video"></details>
+  <p class="notes" id="note"></p>
+</section>
+<footer><a href="NUMBERS.md">Numerical index</a><a href="REPORT.md">Methods and findings</a><a href="../public/reports/summary.csv">All clips · CSV</a><a href="validation/interop.json">Import validation</a><a href="validation/surfaces.json">Surface audit</a><span id="summary"></span></footer>
+</main>
+<script type="text/plain" id="data">__PIVOT_DATA__</script>
+<script>
+const $=id=>document.getElementById(id)
+const {clips,joints,aggregate}=JSON.parse($('data').textContent)
+const movie=$('movie'),clip=$('clip'),plot=$('plot'),scrub=$('scrub'),joint=$('joint')
+const labels=['Left hand','Right hand','Left foot','Right foot','Hips']
+const groups=new Map()
+for(const {m} of clips){
+  if(!groups.has(m.category)){
+    const g=document.createElement('optgroup')
+    g.label=m.category
+    groups.set(m.category,g)
+    clip.append(g)
+  }
+  groups.get(m.category).append(new Option(m.name,m.id))
+}
+const order=Array.from(clip.options,o=>o.value)
+labels.forEach((name,i)=>joint.add(new Option(name,String(i))))
+$('summary').textContent=aggregate.clips+' clips · '+aggregate.frames.toLocaleString('en-US')+' frames · 60 fps'
+let take,frame=0,pending=true
+function draw(){
+  if(!take)return
+  const w=plot.clientWidth,h=plot.clientHeight,ratio=Math.min(2,devicePixelRatio)
+  const width=Math.round(w*ratio),height=Math.round(h*ratio)
+  if(plot.width!==width||plot.height!==height){plot.width=width;plot.height=height}
+  const ctx=plot.getContext('2d')
+  ctx.setTransform(ratio,0,0,ratio,0,0)
+  ctx.clearRect(0,0,w,h)
+  const speed=take.speed[+joint.value]
+  const max=Math.max(.1,Math.ceil(Math.max(...speed)*10)/10)
+  const x=i=>25+i/(speed.length-1)*(w-31)
+  const y=v=>h-56-(h-66)*v/max
+  ctx.strokeStyle='#e4e9ed'
+  ctx.fillStyle='#5e6d7d'
+  ctx.font='10px system-ui'
+  for(let i=0;i<=2;i++){
+    const v=i*max/2
+    ctx.beginPath();ctx.moveTo(25,y(v));ctx.lineTo(w-6,y(v));ctx.stroke()
+    ctx.fillText(v.toFixed(max<.3?2:1),0,y(v)+3)
+  }
+  ctx.beginPath()
+  for(let i=1;i<speed.length;i++){
+    if(i===1)ctx.moveTo(x(i),y(speed[i]))
+    else ctx.lineTo(x(i),y(speed[i]))
+  }
+  ctx.strokeStyle='#0876a7';ctx.lineWidth=2;ctx.stroke()
+  ctx.lineTo(x(speed.length-1),y(0));ctx.lineTo(x(1),y(0));ctx.closePath()
+  ctx.fillStyle='#0876a712';ctx.fill()
+  const color={f:'#00856f',b:'#5987a9',a:'#e3e8ed'}
+  for(let k=0;k<2;k++){
+    ctx.fillStyle='#39485a';ctx.fillText(k?'R':'L',6,h-29+k*17)
+    for(let i=0;i<take.contact.length;){
+      const state=take.contact[i][k]
+      const a=x(Math.max(0,i-.5))
+      do{i++}while(i<take.contact.length&&take.contact[i][k]===state)
+      const b=x(Math.min(i-.5,take.contact.length-1))
+      ctx.fillStyle=color[state]
+      ctx.fillRect(Math.round(a),h-38+k*17,Math.max(1,Math.round(b)-Math.round(a)),11)
+    }
+  }
+  ctx.strokeStyle='#db4618';ctx.lineWidth=1.5
+  ctx.beginPath();ctx.moveTo(x(frame),3);ctx.lineTo(x(frame),h-6);ctx.stroke()
+  if(frame){
+    ctx.beginPath();ctx.arc(x(frame),y(speed[frame]),4.3,0,Math.PI*2)
+    ctx.fillStyle='#df4f1a';ctx.fill();ctx.strokeStyle='#ffffff';ctx.stroke()
+  }
+}
+function show(i){
+  if(!take)return
+  frame=Math.max(0,Math.min(take.m.frameCount-1,i))
+  const v=take.speed[+joint.value][frame],load=take.weight[frame]
+  $('speed').textContent=(v==null?'—':v.toFixed(2))+' m/s'
+  $('counter').textContent='F '+frame+' / '+(take.m.frameCount-1)
+  scrub.value=frame
+  $('values').innerHTML='<span>Time <b>'+(frame/60).toFixed(3)+' s</b></span><span>COM height <b>'+take.com[frame].toFixed(3)+' m</b></span><span>Vertical load <b>'+(load==null?'—':load.toFixed(2))+' BW</b></span>'
+  for(const b of $('phases').children)b.setAttribute('aria-current',String(+b.dataset.frame===frame))
+  draw()
+}
+function seek(i){
+  pending=false
+  movie.pause()
+  show(i)
+  movie.currentTime=(frame+.15)/60
+}
+function activate(){
+  const id=location.hash.slice(1)
+  take=clips.find(c=>c.m.id===id)||clips.find(c=>c.m.id==='shadow-flow')||clips[0]
+  const {m,s,a,video,peaks,check}=take
+  pending=true
+  clip.value=m.id
+  joint.value=String(Math.max(0,joints.indexOf(m.focus==='Chest'?'Hips':m.focus)))
+  $('category').textContent=m.category+'  /  '+String(order.indexOf(m.id)+1).padStart(2,'0')+' of '+clips.length
+  $('name').textContent=m.name
+  $('meta').textContent=m.frameCount+' frames · '+m.duration.toFixed(2)+' s · '+m.fps+' fps · '+video.recordingSize+' × '+video.recordingSize
+  document.title=m.name+' · Pivot review'
+  const name='validation/'+m.id
+  const prefix='../public/motions/'+m.id
+  const files=[['GLB',prefix+'.glb'],['BVH',prefix+'.bvh'],['JSON',prefix+'.json'],['MP4',name+'.mp4'],['Evaluation','../public/reports/'+m.id+'.json']]
+  $('files').replaceChildren(...files.map(([title,url])=>{
+    const a=document.createElement('a')
+    a.textContent=title;a.href=url;a.download=''
+    return a
+  }))
+  $('sheet').src=$('full').href=name+'.jpg'
+  $('sequence').src=name+'-sequence.jpg'
+  $('phases').replaceChildren(...m.markers.map(mark=>{
+    const b=document.createElement('button'),em=document.createElement('em')
+    em.textContent='F'+mark.frame;b.append(em,mark.label)
+    b.dataset.frame=mark.frame;b.onclick=()=>seek(mark.frame)
+    return b
+  }))
+  $('peaks').replaceChildren(...peaks.map((peak,i)=>{
+    const b=document.createElement('button')
+    b.innerHTML=['Speed','Acceleration','Jerk'][i]+'<b>'+peak.value.toFixed(i===2?0:2)+'</b><span>'+['m/s','m/s²','m/s³'][i]+' · F'+peak.frame+'</span>'
+    b.title=peak.joint+' · Jump to frame '+peak.frame
+    b.onclick=()=>seek(peak.frame)
+    return b
+  }))
+  $('stats').innerHTML=[
+    ['Peak slide',s.maxSlideMM.toFixed(3)+' mm'],
+    ['Floor depth¹',Math.max(s.maxPenetrationMM,s.maxBetweenFramePenetrationMM).toFixed(3)+' mm'],
+    ['Moment RMS',s.rmsResidualMM.toFixed(3)+' mm']
+  ].map(([label,value])=>'<div><span>'+label+'</span><b>'+value+'</b></div>').join('')
+  const issues=s.limitViolations+s.discontinuityFrames+s.collisionFrames+a.crossingSamples+check.numErrors+check.numWarnings
+  $('checks').dataset.issues=String(issues>0)
+  $('checks').textContent=issues?issues+' flags · see evaluation':'No joint limit, continuity or collision flags in the tested regions'
+  $('note').textContent='¹ Maximum sole penetration over '+a.sampleCount+' poses at 240 Hz. COM is the estimated center of mass. Vertical load is a model estimate in body weights (BW). Moment RMS measures the unsupported ground moment divided by body weight. Endpoint derivatives without enough samples are blank. GLB and BVH checks covered '+check.glb.checks.toLocaleString('en-US')+' joint poses each.'
+  movie.pause()
+  movie.src=name+'.mp4'
+  movie.loop=m.loop
+  movie.playbackRate=+$('rate').value
+  scrub.max=m.frameCount-1
+  show(m.highlight)
+}
+
+movie.addEventListener('loadedmetadata',()=>{
+  if(pending)movie.currentTime=(take.m.highlight+.15)/60
+  movie.playbackRate=+$('rate').value
+})
+function toggle(){
+  if(movie.paused){
+    if(pending||movie.ended||frame===take.m.frameCount-1)movie.currentTime=0
+    pending=false
+    movie.play().catch(e=>{if(e.name!=='AbortError')$('counter').textContent='Open the MP4'})
+  }else movie.pause()
+}
+function tick(){
+  if(!movie.paused){
+    const i=Math.floor(movie.currentTime*60+.0001)
+    if(frame!==i)show(i)
+  }
+  requestAnimationFrame(tick)
+}
+movie.onplay=()=>$('play').textContent='Pause'
+movie.onpause=()=>$('play').textContent='Play'
+movie.onended=()=>show(take.m.frameCount-1)
+movie.onclick=$('play').onclick=toggle
+$('rate').onchange=()=>movie.playbackRate=+$('rate').value
+$('back').onclick=()=>seek(frame-1)
+$('forward').onclick=()=>seek(frame+1)
+$('prev').onclick=()=>location.hash=order[(order.indexOf(clip.value)+order.length-1)%order.length]
+$('next').onclick=()=>location.hash=order[(order.indexOf(clip.value)+1)%order.length]
+clip.onchange=()=>location.hash=clip.value
+joint.onchange=()=>show(frame)
+scrub.oninput=()=>seek(+scrub.value)
+const point=e=>seek(Math.round((e.clientX-plot.getBoundingClientRect().left-25)/(plot.clientWidth-31)*(take.m.frameCount-1)))
+plot.onpointerdown=e=>{plot.setPointerCapture(e.pointerId);point(e)}
+plot.onpointermove=e=>{if(plot.hasPointerCapture(e.pointerId))point(e)}
+window.addEventListener('hashchange',activate)
+window.addEventListener('resize',draw)
+window.addEventListener('keydown',e=>{
+  if(e.target.matches('input,select,button,a,summary')||e.ctrlKey||e.metaKey||e.altKey)return
+  if(e.key===' '){e.preventDefault();toggle()}
+  else if(e.key==='ArrowRight')seek(frame+1)
+  else if(e.key==='ArrowLeft')seek(frame-1)
+})
+activate()
+tick()
+</script>
+</body>
+</html>

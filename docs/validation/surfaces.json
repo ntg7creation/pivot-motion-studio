@@ -1,0 +1,377 @@
+{
+  "pairs": [
+    [
+      "leftArm",
+      "head"
+    ],
+    [
+      "leftArm",
+      "torso"
+    ],
+    [
+      "leftArm",
+      "shorts"
+    ],
+    [
+      "leftArm",
+      "leftLeg"
+    ],
+    [
+      "leftArm",
+      "rightLeg"
+    ],
+    [
+      "leftLeg",
+      "head"
+    ],
+    [
+      "leftLeg",
+      "torso"
+    ],
+    [
+      "rightArm",
+      "head"
+    ],
+    [
+      "rightArm",
+      "torso"
+    ],
+    [
+      "rightArm",
+      "shorts"
+    ],
+    [
+      "rightArm",
+      "leftLeg"
+    ],
+    [
+      "rightArm",
+      "rightLeg"
+    ],
+    [
+      "rightLeg",
+      "head"
+    ],
+    [
+      "rightLeg",
+      "torso"
+    ],
+    [
+      "leftArm",
+      "rightArm"
+    ],
+    [
+      "leftLeg",
+      "rightLeg"
+    ]
+  ],
+  "vertices": 26172,
+  "triangles": {
+    "head": 19786,
+    "rightArm": 4443,
+    "rightLeg": 2960,
+    "leftArm": 4443,
+    "leftLeg": 2960,
+    "torso": 7669,
+    "shorts": 4759
+  },
+  "sampleRate": 240,
+  "results": [
+    {
+      "id": "idle",
+      "frames": 259,
+      "sampleCount": 1033,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "ready",
+      "frames": 143,
+      "sampleCount": 569,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "straight-left",
+      "frames": 67,
+      "sampleCount": 265,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "straight-right",
+      "frames": 73,
+      "sampleCount": 289,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "hook-left",
+      "frames": 77,
+      "sampleCount": 305,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "hook-right",
+      "frames": 83,
+      "sampleCount": 329,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "uppercut-left",
+      "frames": 81,
+      "sampleCount": 321,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "uppercut-right",
+      "frames": 87,
+      "sampleCount": 345,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "front-kick-left",
+      "frames": 111,
+      "sampleCount": 441,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "front-kick-right",
+      "frames": 117,
+      "sampleCount": 465,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "side-kick-left",
+      "frames": 134,
+      "sampleCount": 533,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "side-kick-right",
+      "frames": 148,
+      "sampleCount": 589,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "roundhouse-left",
+      "frames": 125,
+      "sampleCount": 497,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "roundhouse-right",
+      "frames": 131,
+      "sampleCount": 521,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "turn-left-cross",
+      "frames": 260,
+      "sampleCount": 1037,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "turn-right-kick",
+      "frames": 290,
+      "sampleCount": 1157,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "shadow-flow",
+      "frames": 558,
+      "sampleCount": 2229,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "one-two-hook",
+      "frames": 133,
+      "sampleCount": 529,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "rising-turn",
+      "frames": 209,
+      "sampleCount": 833,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "straight-right-p35",
+      "frames": 73,
+      "sampleCount": 289,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "hook-left-m45",
+      "frames": 77,
+      "sampleCount": 305,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "front-kick-left-p45",
+      "frames": 111,
+      "sampleCount": 441,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "roundhouse-right-m35",
+      "frames": 131,
+      "sampleCount": 521,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "enter",
+      "frames": 107,
+      "sampleCount": 425,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "exit",
+      "frames": 114,
+      "sampleCount": 453,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-straight-left",
+      "frames": 36,
+      "sampleCount": 141,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-straight-right",
+      "frames": 40,
+      "sampleCount": 157,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-hook-left",
+      "frames": 42,
+      "sampleCount": 165,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-hook-right",
+      "frames": 45,
+      "sampleCount": 177,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-uppercut-left",
+      "frames": 44,
+      "sampleCount": 173,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-uppercut-right",
+      "frames": 47,
+      "sampleCount": 185,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-front-kick-left",
+      "frames": 56,
+      "sampleCount": 221,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-front-kick-right",
+      "frames": 59,
+      "sampleCount": 233,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-side-kick-left",
+      "frames": 63,
+      "sampleCount": 249,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-side-kick-right",
+      "frames": 69,
+      "sampleCount": 273,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-roundhouse-left",
+      "frames": 61,
+      "sampleCount": 241,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    },
+    {
+      "id": "recover-roundhouse-right",
+      "frames": 64,
+      "sampleCount": 253,
+      "crossingSamples": 0,
+      "crossingFrames": 0,
+      "crossings": []
+    }
+  ]
+}

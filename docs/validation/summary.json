@@ -1,0 +1,22 @@
+{
+  "clips": 37,
+  "frames": 4325,
+  "channels": 61,
+  "looping": 23,
+  "durationSeconds": 71.46666666666668,
+  "motionBytes": 139681344,
+  "glbErrors": 0,
+  "glbWarnings": 0,
+  "globalChecksPerFormat": 263825,
+  "maxGlbMicrometers": 1.5282699037977712,
+  "maxBvhMicrometers": 1.537957824017843,
+  "maxRotationDegrees": 0.00018896770983264056,
+  "crossingSamples": 0,
+  "testedSurfacePoses": 17189,
+  "sampledImages": 777,
+  "decodedImages": 444,
+  "recordedFrames": 4325,
+  "viewerChecks": 9,
+  "maxRootJerk": 162.95876075210418,
+  "maxRootAcceleration": 7.442265527369362
+}

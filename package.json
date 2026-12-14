@@ -1,0 +1,44 @@
+{
+  "name": "pivot-motion-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "generate": "tsx tools/generate.ts",
+    "evaluate": "tsx tools/evaluate.ts",
+    "test": "tsx --test --test-skip-pattern=\"triangle audit|contact, limits|evaluator catches\" tests/*.test.ts",
+    "thumbs": "tsx tools/thumbs.ts",
+    "interop": "tsx tools/interop.ts",
+    "surfaces": "tsx tools/surfaces.ts",
+    "smoke": "tsx tools/smoke.ts",
+    "capture": "tsx tools/capture.ts",
+    "report": "tsx tools/report.ts",
+    "test:review": "tsx tools/review-test.ts",
+    "verify": "npm run generate && npm test && npm run build",
+    "qa": "npm run verify && npm run interop && npm run thumbs && npm run build && npm run smoke && npm run portable && npm run test:portable",
+    "portable": "tsx tools/portable.ts",
+    "test:portable": "tsx tools/smoke.ts --portable",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.6",
+    "@fontsource/ibm-plex-mono": "^5.2.6",
+    "lucide": "^0.544.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@types/node": "^24.6.0",
+    "@types/three": "^0.180.0",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright-core": "^1.56.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.34.4",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}

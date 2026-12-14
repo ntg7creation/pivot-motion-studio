@@ -1,0 +1,15 @@
+{
+  "recordings": 37,
+  "checks": [
+    "offline media loading",
+    "all frame counts and dimensions",
+    "film strips",
+    "phase and derivative markers",
+    "frame navigation",
+    "speed control",
+    "interactive graph",
+    "five links per motion",
+    "responsive width"
+  ],
+  "issues": []
+}

@@ -1,0 +1,6138 @@
+{
+  "summary": {
+    "id": "rising-turn",
+    "name": "Uppercut · Hook · Roundhouse",
+    "frameCount": 209,
+    "fps": 60,
+    "duration": 3.466666666666667,
+    "maxBoneErrorMM": 5.551115123125783e-13,
+    "maxPositionErrorMM": 0.0000468641162370884,
+    "limitViolations": 0,
+    "maxPenetrationMM": 0.000009986072140086813,
+    "maxSoleLiftMM": 0.7567252189375068,
+    "maxSlideMM": 0.10328426419965898,
+    "maxDriftMM": 0.00004204041976314731,
+    "maxSpeedMps": 8.249059033666683,
+    "maxBetweenFramePenetrationMM": 0.04461940913618136,
+    "maxBetweenFrameDriftMM": 0.36259292641041446,
+    "maxAccelerationMps2": 85.45070029319736,
+    "maxJerkMps3": 2018.3846448780648,
+    "maxAngularStepDeg": 10.535628527877172,
+    "maxStepChangeDeg": 3.6667416548413536,
+    "discontinuityFrames": 0,
+    "collisionFrames": 0,
+    "maxCollisionMM": 0,
+    "maxLoopGapMM": 0,
+    "maxLoopGapDeg": 0.0000024148365394514667,
+    "minForceBW": 0.6502227941817138,
+    "maxForceBW": 1.4055747655680957,
+    "maxHorizontalMps2": 2.8171267394917217,
+    "rmsResidualMM": 0.7308352183509824,
+    "maxResidualMM": 3.398765243205944,
+    "meanRaisedFootComOffsetMM": 45.6807037581823
+  },
+  "units": {
+    "position": "mm",
+    "velocity": "m/s",
+    "acceleration": "m/s²",
+    "jerk": "m/s³",
+    "angle": "deg",
+    "angularSpeed": "deg/s",
+    "frame": "zero based, derivative stamped at last sample"
+  },
+  "ranges": {
+    "elbow": [
+      6,
+      146
+    ],
+    "knee": [
+      5,
+      150
+    ],
+    "kneeAxisError": [
+      0,
+      2
+    ],
+    "elbowPlaneError": [
+      0,
+      2
+    ],
+    "hipSwing": [
+      0,
+      125
+    ],
+    "shoulderElevation": [
+      0,
+      164
+    ],
+    "hipFlexion": [
+      -25,
+      122
+    ],
+    "hipAbduction": [
+      -26,
+      68
+    ],
+    "hipRotation": [
+      -55,
+      52
+    ],
+    "shoulderTwist": [
+      -80,
+      95
+    ],
+    "forearmRoll": [
+      -92,
+      102
+    ],
+    "fingerMCP": [
+      -20,
+      92
+    ],
+    "fingerPIP": [
+      0,
+      110
+    ],
+    "fingerDIP": [
+      -10,
+      85
+    ],
+    "thumbMCP": [
+      0,
+      65
+    ],
+    "thumbIP": [
+      0,
+      85
+    ],
+    "toeBend": [
+      -57,
+      18
+    ],
+    "anklePitch": [
+      -30,
+      54
+    ],
+    "ankleTilt": [
+      -25,
+      25
+    ],
+    "ankleYaw": [
+      -20,
+      20
+    ],
+    "wrist": [
+      0,
+      32
+    ],
+    "spine": [
+      0,
+      53
+    ],
+    "neck": [
+      0,
+      73
+    ]
+  },
+  "tolerances": {
+    "jumpDeg": 20,
+    "linearStepM": 0.2,
+    "secondDifferenceDeg": 10,
+    "contactSlipMM": 1,
+    "groundMM": 1,
+    "soleLiftMM": 2
+  },
+  "limits": [
+    {
+      "joint": "Chest",
+      "metric": "spine",
+      "min": 6.383651981139308,
+      "max": 39.42888565374472,
+      "violations": 0
+    },
+    {
+      "joint": "Head",
+      "metric": "neck",
+      "min": 3.178436829984739,
+      "max": 48.433638350258995,
+      "violations": 0
+    },
+    {
+      "joint": "LeftLeg",
+      "metric": "knee",
+      "min": 25.58107580525377,
+      "max": 59.75999584762935,
+      "violations": 0
+    },
+    {
+      "joint": "LeftLeg",
+      "metric": "kneeAxisError",
+      "min": 5.1386489804883345e-8,
+      "max": 8.610478596178231e-7,
+      "violations": 0
+    },
+    {
+      "joint": "LeftForeArm",
+      "metric": "elbow",
+      "min": 97.20615230158833,
+      "max": 143.3429060400989,
+      "violations": 0
+    },
+    {
+      "joint": "LeftForeArm",
+      "metric": "elbowPlaneError",
+      "min": 1.3781832445063694e-9,
+      "max": 7.051477906322346e-7,
+      "violations": 0
+    },
+    {
+      "joint": "LeftUpLeg",
+      "metric": "hipSwing",
+      "min": 23.499844073782775,
+      "max": 45.358019567396646,
+      "violations": 0
+    },
+    {
+      "joint": "LeftUpLeg",
+      "metric": "hipFlexion",
+      "min": 16.65233044939123,
+      "max": 44.61651864403021,
+      "violations": 0
+    },
+    {
+      "joint": "LeftUpLeg",
+      "metric": "hipAbduction",
+      "min": -0.741166381096503,
+      "max": 31.643422823760563,
+      "violations": 0
+    },
+    {
+      "joint": "LeftUpLeg",
+      "metric": "hipRotation",
+      "min": -45.46113796141111,
+      "max": 2.761576001989041,
+      "violations": 0
+    },
+    {
+      "joint": "LeftFoot",
+      "metric": "anklePitch",
+      "min": -21.7719109323605,
+      "max": 0.19571285044057163,
+      "violations": 0
+    },
+    {
+      "joint": "LeftFoot",
+      "metric": "ankleTilt",
+      "min": -15.391133631335652,
+      "max": 10.881836840018424,
+      "violations": 0
+    },
+    {
+      "joint": "LeftFoot",
+      "metric": "ankleYaw",
+      "min": -11.652935008517673,
+      "max": 16.210346435872488,
+      "violations": 0
+    },
+    {
+      "joint": "LeftArm",
+      "metric": "shoulderElevation",
+      "min": 32.01002468634151,
+      "max": 103.05228978015069,
+      "violations": 0
+    },
+    {
+      "joint": "LeftArm",
+      "metric": "shoulderTwist",
+      "min": -32.40376237468092,
+      "max": 80.86477644531294,
+      "violations": 0
+    },
+    {
+      "joint": "LeftForeArmTwist",
+      "metric": "forearmRoll",
+      "min": 4.989752204484148,
+      "max": 40.7261432795716,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHand",
+      "metric": "wrist",
+      "min": 1.9999989078513847,
+      "max": 2.0000011693697117,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandThumb2",
+      "metric": "thumbMCP",
+      "min": 36.65708662904164,
+      "max": 38.45354382046908,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandThumb3",
+      "metric": "thumbIP",
+      "min": 63.87602431191804,
+      "max": 64.65192413609229,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandIndex1",
+      "metric": "fingerMCP",
+      "min": 63.81725523020512,
+      "max": 65.0558633657458,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandIndex2",
+      "metric": "fingerPIP",
+      "min": 78.34489136886373,
+      "max": 79.77273062362349,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandIndex3",
+      "metric": "fingerDIP",
+      "min": 48.63818058525078,
+      "max": 49.58433974697675,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandMiddle1",
+      "metric": "fingerMCP",
+      "min": 70.5488387574246,
+      "max": 71.93682378153669,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandMiddle2",
+      "metric": "fingerPIP",
+      "min": 84.88868467092186,
+      "max": 86.46173344233398,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandMiddle3",
+      "metric": "fingerDIP",
+      "min": 51.86914863474294,
+      "max": 52.88700438129513,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandRing1",
+      "metric": "fingerMCP",
+      "min": 66.2903177516212,
+      "max": 67.58380416481957,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandRing2",
+      "metric": "fingerPIP",
+      "min": 79.01612326779161,
+      "max": 80.45885820510387,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandRing3",
+      "metric": "fingerDIP",
+      "min": 47.10214677439387,
+      "max": 48.014221035283356,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandPinky1",
+      "metric": "fingerMCP",
+      "min": 63.227880455022934,
+      "max": 64.45340959349855,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandPinky2",
+      "metric": "fingerPIP",
+      "min": 74.68248592247005,
+      "max": 76.02905544079044,
+      "violations": 0
+    },
+    {
+      "joint": "LeftHandPinky3",
+      "metric": "fingerDIP",
+      "min": 43.50041254272912,
+      "max": 44.332562110561696,
+      "violations": 0
+    },
+    {
+      "joint": "LeftToeBase",
+      "metric": "toeBend",
+      "min": -19.000000496900043,
+      "max": 0,
+      "violations": 0
+    },
+    {
+      "joint": "RightLeg",
+      "metric": "knee",
+      "min": 14.314823971705547,
+      "max": 116.30093795523835,
+      "violations": 0
+    },
+    {
+      "joint": "RightLeg",
+      "metric": "kneeAxisError",
+      "min": 4.2036394946240536e-8,
+      "max": 7.711866610140915e-7,
+      "violations": 0
+    },
+    {
+      "joint": "RightForeArm",
+      "metric": "elbow",
+      "min": 44.62348249317306,
+      "max": 137.89365268647742,
+      "violations": 0
+    },
+    {
+      "joint": "RightForeArm",
+      "metric": "elbowPlaneError",
+      "min": 1.7781765599259193e-9,
+      "max": 7.631991347339007e-7,
+      "violations": 0
+    },
+    {
+      "joint": "RightUpLeg",
+      "metric": "hipSwing",
+      "min": 15.642005282303074,
+      "max": 88.7514277356851,
+      "violations": 0
+    },
+    {
+      "joint": "RightUpLeg",
+      "metric": "hipFlexion",
+      "min": 5.6022309729525315,
+      "max": 88.1741645767025,
+      "violations": 0
+    },
+    {
+      "joint": "RightUpLeg",
+      "metric": "hipAbduction",
+      "min": 2.5429287855217564,
+      "max": 57.83652840876353,
+      "violations": 0
+    },
+    {
+      "joint": "RightUpLeg",
+      "metric": "hipRotation",
+      "min": -20.454292020517496,
+      "max": 49.08086429244825,
+      "violations": 0
+    },
+    {
+      "joint": "RightFoot",
+      "metric": "anklePitch",
+      "min": -22.31144651326413,
+      "max": 49.66886404713554,
+      "violations": 0
+    },
+    {
+      "joint": "RightFoot",
+      "metric": "ankleTilt",
+      "min": -22.72477645218059,
+      "max": 6.159782969621177e-7,
+      "violations": 0
+    },
+    {
+      "joint": "RightFoot",
+      "metric": "ankleYaw",
+      "min": -12.778758503198913,
+      "max": 0.004857625544857489,
+      "violations": 0
+    },
+    {
+      "joint": "RightArm",
+      "metric": "shoulderElevation",
+      "min": 21.61941546246442,
+      "max": 68.11508471500838,
+      "violations": 0
+    },
+    {
+      "joint": "RightArm",
+      "metric": "shoulderTwist",
+      "min": -56.19876816303599,
+      "max": 42.32999408159276,
+      "violations": 0
+    },
+    {
+      "joint": "RightForeArmTwist",
+      "metric": "forearmRoll",
+      "min": -49.98376668095318,
+      "max": 40.36895259561197,
+      "violations": 0
+    },
+    {
+      "joint": "RightHand",
+      "metric": "wrist",
+      "min": 1.9999991315461616,
+      "max": 2.0000008858095693,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandThumb2",
+      "metric": "thumbMCP",
+      "min": 36.32049896030437,
+      "max": 38.45354382046887,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandThumb3",
+      "metric": "thumbIP",
+      "min": 63.87613687788498,
+      "max": 64.84002725534548,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandIndex1",
+      "metric": "fingerMCP",
+      "min": 63.665612631763636,
+      "max": 65.05586336574578,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandIndex2",
+      "metric": "fingerPIP",
+      "min": 78.17008135317803,
+      "max": 79.77273062362337,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandIndex3",
+      "metric": "fingerDIP",
+      "min": 48.522343267607084,
+      "max": 49.58433976118647,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandMiddle1",
+      "metric": "fingerMCP",
+      "min": 70.3789083087678,
+      "max": 71.93682378153669,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandMiddle2",
+      "metric": "fingerPIP",
+      "min": 84.6960965176371,
+      "max": 86.46173344233398,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandMiddle3",
+      "metric": "fingerDIP",
+      "min": 51.74453297238017,
+      "max": 52.887004381295185,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandRing1",
+      "metric": "fingerMCP",
+      "min": 66.13195659996403,
+      "max": 67.5838041648196,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandRing2",
+      "metric": "fingerPIP",
+      "min": 78.83949048883915,
+      "max": 80.45885820510387,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandRing3",
+      "metric": "fingerDIP",
+      "min": 46.99048220004033,
+      "max": 48.01422103528341,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandPinky1",
+      "metric": "fingerMCP",
+      "min": 63.07783902789883,
+      "max": 64.45340959349859,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandPinky2",
+      "metric": "fingerPIP",
+      "min": 74.51762631181464,
+      "max": 76.02905544079033,
+      "violations": 0
+    },
+    {
+      "joint": "RightHandPinky3",
+      "metric": "fingerDIP",
+      "min": 43.39853227860527,
+      "max": 44.33256238671078,
+      "violations": 0
+    },
+    {
+      "joint": "RightToeBase",
+      "metric": "toeBend",
+      "min": -35.00000007995959,
+      "max": 0,
+      "violations": 0
+    }
+  ],
+  "contacts": {
+    "flat": 64,
+    "ball": 272,
+    "air": 82
+  },
+  "penetrationFrames": 0,
+  "minClearanceMM": -0.000009986072140086813,
+  "balance": {
+    "samples": 60,
+    "peakOffsetMM": 129.2205628452655,
+    "reference": "Projected COM to support MTP with other sole higher than 100 mm",
+    "method": "27 weighted particles. BW = body weight. Moment divided by body weight about nearest point on approximate contact hull. No reaction measurements.",
+    "maxResidual": {
+      "value": 3.398765243205944,
+      "frame": 207,
+      "joint": "COM"
+    },
+    "trace": [
+      {
+        "frame": 0,
+        "centerM": [
+          -0.020576592688661036,
+          1.0400017573117715,
+          0.044984557295249694
+        ],
+        "single": false
+      },
+      {
+        "frame": 1,
+        "centerM": [
+          -0.020576592688661036,
+          1.0400017573117715,
+          0.044984557295249694
+        ],
+        "single": false,
+        "verticalForceBW": 0.8434003120316553,
+        "horizontalAccelerationMps2": 0.4422038764173415,
+        "momentMM": 0,
+        "supportPointM": [
+          0.03335473953265713,
+          0,
+          0.045597961610591875
+        ],
+        "horizontalForceBW": 0.04507684774896447
+      },
+      {
+        "frame": 2,
+        "centerM": [
+          -0.020691891858612216,
+          1.0395750231620577,
+          0.04502691757991703
+        ],
+        "single": false,
+        "verticalForceBW": 0.8389140220207325,
+        "horizontalAccelerationMps2": 0.43922225716463026,
+        "momentMM": 0,
+        "supportPointM": [
+          0.03370932685354268,
+          0,
+          0.04797333432465845
+        ],
+        "horizontalForceBW": 0.044772911025956194
+      },
+      {
+        "frame": 3,
+        "centerM": [
+          -0.020923037086585505,
+          1.0387093297223509,
+          0.045107555787988314
+        ],
+        "single": false,
+        "verticalForceBW": 0.8320838358524137,
+        "horizontalAccelerationMps2": 0.4335790434837853,
+        "momentMM": 3.469446951953614e-15,
+        "supportPointM": [
+          0.03413709432088845,
+          0,
+          0.05229648935098141
+        ],
+        "horizontalForceBW": 0.04419765988621664
+      },
+      {
+        "frame": 4,
+        "centerM": [
+          -0.021270711055453553,
+          1.0373860647353417,
+          0.04521863269677712
+        ],
+        "single": false,
+        "verticalForceBW": 0.8248994580628514,
+        "horizontalAccelerationMps2": 0.4254059406216398,
+        "momentMM": 7.757919228897728e-15,
+        "supportPointM": [
+          0.03415473215469077,
+          0,
+          0.05800703934679273
+        ],
+        "horizontalForceBW": 0.04336451994104381
+      },
+      {
+        "frame": 5,
+        "centerM": [
+          -0.02173494139653498,
+          1.0355856507715537,
+          0.04534916116594299
+        ],
+        "single": false,
+        "verticalForceBW": 0.8192665884734325,
+        "horizontalAccelerationMps2": 0.4127735894612446,
+        "momentMM": 0,
+        "supportPointM": [
+          0.032947577355726856,
+          0,
+          0.06444064850267882
+        ],
+        "horizontalForceBW": 0.042076818497578446
+      },
+      {
+        "frame": 6,
+        "centerM": [
+          -0.022313667492428114,
+          1.033292738261356,
+          0.04548581206756867
+        ],
+        "single": false,
+        "verticalForceBW": 0.8169760359948413,
+        "horizontalAccelerationMps2": 0.39258187205718675,
+        "momentMM": 0,
+        "supportPointM": [
+          0.031186951618861702,
+          0,
+          0.06963063363101835
+        ],
+        "horizontalForceBW": 0.04001853945537072
+      },
+      {
+        "frame": 7,
+        "centerM": [
+          -0.023001111139137827,
+          1.0305010854492433,
+          0.04561394768527781
+        ],
+        "single": false,
+        "verticalForceBW": 0.8197289818256105,
+        "horizontalAccelerationMps2": 0.3606702263310787,
+        "momentMM": 0,
+        "supportPointM": [
+          0.03429296976611914,
+          0,
+          0.06815345345190486
+        ],
+        "horizontalForceBW": 0.036765568433341354
+      },
+      {
+        "frame": 8,
+        "centerM": [
+          -0.023786004273407286,
+          1.0272181941126062,
+          0.0457188267591494
+        ],
+        "single": false,
+        "verticalForceBW": 0.8290609310147807,
+        "horizontalAccelerationMps2": 0.31354953171590966,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          0.04129933807442712,
+          0,
+          0.05958341863008228
+        ],
+        "horizontalForceBW": 0.03196223564892045
+      },
+      {
+        "frame": 9,
+        "centerM": [
+          -0.02464976703497315,
+          1.0234694938129845,
+          0.045786753358815005
+        ],
+        "single": false,
+        "verticalForceBW": 0.8462157838554202,
+        "horizontalAccelerationMps2": 0.2545313427047829,
+        "momentMM": 0,
+        "supportPointM": [
+          0.04712280065699873,
+          0,
+          0.04684426513406592
+        ],
+        "horizontalForceBW": 0.02594611036746003
+      },
+      {
+        "frame": 10,
+        "centerM": [
+          -0.025565045486665213,
+          1.0193017315243684,
+          0.04580625404396175
+        ],
+        "single": false,
+        "verticalForceBW": 0.8720968502446412,
+        "horizontalAccelerationMps2": 0.21102192206951245,
+        "momentMM": 0,
+        "supportPointM": [
+          0.04370408115603025,
+          0,
+          0.035439073291167016
+        ],
+        "horizontalForceBW": 0.02151089929352828
+      },
+      {
+        "frame": 11,
+        "centerM": [
+          -0.026494598295850057,
+          1.0147854331526691,
+          0.04576890212211986
+        ],
+        "single": false,
+        "verticalForceBW": 0.9067966486838456,
+        "horizontalAccelerationMps2": 0.1829576688123667,
+        "momentMM": 0.0061049273496420805,
+        "supportPointM": [
+          0.02573118890777526,
+          0,
+          0.025540350632905495
+        ],
+        "horizontalForceBW": 0.018650119144991508
+      },
+      {
+        "frame": 12,
+        "centerM": [
+          -0.027400160091178016,
+          1.010015155648633,
+          0.045686747703628065
+        ],
+        "single": false,
+        "verticalForceBW": 0.9498028034897773,
+        "horizontalAccelerationMps2": 0.20275899338729897,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.004761690571782087,
+          0,
+          0.014158246628336809
+        ],
+        "horizontalForceBW": 0.020668602791773596
+      },
+      {
+        "frame": 13,
+        "centerM": [
+          -0.028249400077722267,
+          1.005108090784107,
+          0.04560447050718987
+        ],
+        "single": false,
+        "verticalForceBW": 1.0003519803182106,
+        "horizontalAccelerationMps2": 0.39055459789171515,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.03921974784062128,
+          0,
+          0.004095303390828343
+        ],
+        "horizontalForceBW": 0.0398118856158731
+      },
+      {
+        "frame": 14,
+        "centerM": [
+          -0.029001144904770373,
+          1.0002019850659478,
+          0.04556977699803713
+        ],
+        "single": false,
+        "verticalForceBW": 1.0567111733835288,
+        "horizontalAccelerationMps2": 0.6303016576237199,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.07375344341512766,
+          0,
+          -0.00502845401944111
+        ],
+        "horizontalForceBW": 0.06425093349885014
+      },
+      {
+        "frame": 15,
+        "centerM": [
+          -0.029607333177074785,
+          0.9954504172952585,
+          0.04563238520632593
+        ],
+        "single": false,
+        "verticalForceBW": 1.1166099015291509,
+        "horizontalAccelerationMps2": 0.8879793927353262,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.10646376510255834,
+          0,
+          -0.012973216164668195
+        ],
+        "horizontalForceBW": 0.09051777703724018
+      },
+      {
+        "frame": 16,
+        "centerM": [
+          -0.03001579656792366,
+          0.9910166115062364,
+          0.04584246033216611
+        ],
+        "single": false,
+        "verticalForceBW": 1.1773535462542764,
+        "horizontalAccelerationMps2": 1.1460633244417462,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.13606293093832383,
+          0,
+          -0.020812414538427068
+        ],
+        "horizontalForceBW": 0.11682602695634517
+      },
+      {
+        "frame": 17,
+        "centerM": [
+          -0.030173581154140743,
+          0.9870660941307572,
+          0.04624876860345756
+        ],
+        "single": false,
+        "verticalForceBW": 1.2360371427636612,
+        "horizontalAccelerationMps2": 1.3882868855348118,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.1611727455624089,
+          0,
+          -0.028464649184798237
+        ],
+        "horizontalForceBW": 0.14151752146124483
+      },
+      {
+        "frame": 18,
+        "centerM": [
+          -0.030030591412966507,
+          0.9837587779693093,
+          0.046896425889509395
+        ],
+        "single": false,
+        "verticalForceBW": 1.2896310342146542,
+        "horizontalAccelerationMps2": 1.5990979257789009,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.17006531163579122,
+          0,
+          -0.02978789502024716
+        ],
+        "horizontalForceBW": 0.16300692413648327
+      },
+      {
+        "frame": 19,
+        "centerM": [
+          -0.029543276472119427,
+          0.9812407063760955,
+          0.047824704538754856
+        ],
+        "single": false,
+        "verticalForceBW": 1.3353179888277347,
+        "horizontalAccelerationMps2": 1.7641062417519935,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.16583708586281587,
+          0,
+          -0.027310238703228316
+        ],
+        "horizontalForceBW": 0.17982734370560585
+      },
+      {
+        "frame": 20,
+        "centerM": [
+          -0.028678051653741172,
+          0.9796363763024377,
+          0.0490649335794107
+        ],
+        "single": false,
+        "verticalForceBW": 1.3709895857275622,
+        "horizontalAccelerationMps2": 1.8712579211886913,
+        "momentMM": 2.8609792490763985e-14,
+        "supportPointM": [
+          -0.15801795829208978,
+          0,
+          -0.027415190762499667
+        ],
+        "horizontalForceBW": 0.19075004293462702
+      },
+      {
+        "frame": 21,
+        "centerM": [
+          -0.027414106604897,
+          0.9790429928498874,
+          0.05063864101814472
+        ],
+        "single": false,
+        "verticalForceBW": 1.394856740127436,
+        "horizontalAccelerationMps2": 1.9117414802350525,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.15018976096963926,
+          0,
+          -0.029420998750480713
+        ],
+        "horizontalForceBW": 0.19487680736341004
+      },
+      {
+        "frame": 22,
+        "centerM": [
+          -0.025745432252444408,
+          0.9795255940141843,
+          0.05255614625939422
+        ],
+        "single": false,
+        "verticalForceBW": 1.4055747655680957,
+        "horizontalAccelerationMps2": 1.88032019621554,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          -0.1395153039890649,
+          0,
+          -0.034797181100567225
+        ],
+        "horizontalForceBW": 0.1916738222441937
+      },
+      {
+        "frame": 23,
+        "centerM": [
+          -0.02368198743829333,
+          0.981113386414654,
+          0.054815653308090545
+        ],
+        "single": false,
+        "verticalForceBW": 1.4023460750623307,
+        "horizontalAccelerationMps2": 1.776281017598385,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.12762849253644926,
+          0,
+          -0.03946918961372745
+        ],
+        "horizontalForceBW": 0.18106840138617583
+      },
+      {
+        "frame": 24,
+        "centerM": [
+          -0.021249682731256048,
+          0.9837975718696685,
+          0.05740287545093004
+        ],
+        "single": false,
+        "verticalForceBW": 1.3849051862395985,
+        "horizontalAccelerationMps2": 1.6036406371431673,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.13893790008365178,
+          0,
+          -0.022031896897376543
+        ],
+        "horizontalForceBW": 0.16346999359257566
+      },
+      {
+        "frame": 25,
+        "centerM": [
+          -0.018489329458246325,
+          0.9875306239571865,
+          0.06029145277958185
+        ],
+        "single": false,
+        "verticalForceBW": 1.3531874802687203,
+        "horizontalAccelerationMps2": 1.3703518280364992,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.14928897469952507,
+          0,
+          -0.0025505142986510976
+        ],
+        "horizontalForceBW": 0.13968927910667678
+      },
+      {
+        "frame": 26,
+        "centerM": [
+          -0.015454496906721436,
+          0.9922261119284365,
+          0.063443768708893
+        ],
+        "single": false,
+        "verticalForceBW": 1.3079381994375265,
+        "horizontalAccelerationMps2": 1.0896555496545854,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.15189711609883935,
+          0,
+          0.01348490344045008
+        ],
+        "horizontalForceBW": 0.11107599894542154
+      },
+      {
+        "frame": 27,
+        "centerM": [
+          -0.012208185841612446,
+          0.997760731493154,
+          0.06681263322446833
+        ],
+        "single": false,
+        "verticalForceBW": 1.2507981940844743,
+        "horizontalAccelerationMps2": 0.7781474827873438,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.14663667926886045,
+          0,
+          0.02789366342694345
+        ],
+        "horizontalForceBW": 0.07932186368882199
+      },
+      {
+        "frame": 28,
+        "centerM": [
+          -0.00881877065196425,
+          1.0039787761367516,
+          0.07034349443939968
+        ],
+        "single": false,
+        "verticalForceBW": 1.1842413717972935,
+        "horizontalAccelerationMps2": 0.4565755946334092,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          -0.13223935281084728,
+          0,
+          0.04234433898926817
+        ],
+        "horizontalForceBW": 0.046541854702692065
+      },
+      {
+        "frame": 29,
+        "centerM": [
+          -0.00535515573535643,
+          1.0106988785184967,
+          0.07397721174474411
+        ],
+        "single": false,
+        "verticalForceBW": 1.1114322252079216,
+        "horizontalAccelerationMps2": 0.15569595748306986,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.10667555342210473,
+          0,
+          0.058488630839798335
+        ],
+        "horizontalForceBW": 0.015871147551791014
+      },
+      {
+        "frame": 30,
+        "centerM": [
+          -0.0018816955576206214,
+          1.0177226337139336,
+          0.07765304242328387
+        ],
+        "single": false,
+        "verticalForceBW": 1.0359037514028702,
+        "horizontalAccelerationMps2": 0.17348595724005733,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.06660391444134661,
+          0,
+          0.07656876086928228
+        ],
+        "horizontalForceBW": 0.01768460318451145
+      },
+      {
+        "frame": 31,
+        "centerM": [
+          0.0015467131840374423,
+          1.024844226631943,
+          0.08131176472354584
+        ],
+        "single": false,
+        "verticalForceBW": 0.9611042376845901,
+        "horizontalAccelerationMps2": 0.4047834560270246,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.010076132089099068,
+          0,
+          0.09467247211666913
+        ],
+        "horizontalForceBW": 0.04126232987023696
+      },
+      {
+        "frame": 32,
+        "centerM": [
+          0.004888853252587899,
+          1.0318598285976435,
+          0.08489837297760254
+        ],
+        "single": false,
+        "verticalForceBW": 0.8901341012675978,
+        "horizontalAccelerationMps2": 0.5894983264101632,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          0.05799306894419653,
+          0,
+          0.1106624554254657
+        ],
+        "horizontalForceBW": 0.06009157251887494
+      },
+      {
+        "frame": 33,
+        "centerM": [
+          0.00812027213642482,
+          1.038576045989298,
+          0.08836433824800217
+        ],
+        "single": false,
+        "verticalForceBW": 0.8255713401055664,
+        "horizontalAccelerationMps2": 0.7173292689702652,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          0.12661192981165204,
+          0,
+          0.12252491306463786
+        ],
+        "horizontalForceBW": 0.07312224964019012
+      },
+      {
+        "frame": 34,
+        "centerM": [
+          0.011234684074070756,
+          1.0448169452827398,
+          0.09166901750840238
+        ],
+        "single": false,
+        "verticalForceBW": 0.7697019629440501,
+        "horizontalAccelerationMps2": 0.7928376436753716,
+        "momentMM": 3.1031676915590914e-14,
+        "supportPointM": [
+          0.18355194409380451,
+          0,
+          0.13544338010233242
+        ],
+        "horizontalForceBW": 0.08081933166925295
+      },
+      {
+        "frame": 35,
+        "centerM": [
+          0.014243884528259507,
+          1.0504302824252052,
+          0.09478022073266475
+        ],
+        "single": false,
+        "verticalForceBW": 0.7244277422032251,
+        "horizontalAccelerationMps2": 0.8305511113503053,
+        "momentMM": 0,
+        "supportPointM": [
+          0.2193890010548115,
+          0,
+          0.15515899921503729
+        ],
+        "horizontalForceBW": 0.08466372185018403
+      },
+      {
+        "frame": 36,
+        "centerM": [
+          0.01717593543752007,
+          1.0552926851651734,
+          0.09767399712962621
+        ],
+        "single": false,
+        "verticalForceBW": 0.690654254484938,
+        "horizontalAccelerationMps2": 0.8526228828407195,
+        "momentMM": 0,
+        "supportPointM": [
+          0.22477913594610133,
+          0,
+          0.18236354582500522
+        ],
+        "horizontalForceBW": 0.08691364758824867
+      },
+      {
+        "frame": 37,
+        "centerM": [
+          0.020061936587818532,
+          1.0593121207486131,
+          0.10033545379366281
+        ],
+        "single": false,
+        "verticalForceBW": 0.6679797600061148,
+        "horizontalAccelerationMps2": 0.8957528903766867,
+        "momentMM": 0,
+        "supportPointM": [
+          0.23181260576391122,
+          0,
+          0.2221875381007528
+        ],
+        "horizontalForceBW": 0.09131018250526877
+      },
+      {
+        "frame": 38,
+        "centerM": [
+          0.022836540462769186,
+          1.0624268011780695,
+          0.10277441964322637
+        ],
+        "single": false,
+        "verticalForceBW": 0.6550793978501653,
+        "horizontalAccelerationMps2": 0.9853160842635194,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.2199105513290242,
+          0,
+          0.26408953830853943
+        ],
+        "horizontalForceBW": 0.10043996781483377
+      },
+      {
+        "frame": 39,
+        "centerM": [
+          0.025432812264541808,
+          1.0646015729666682,
+          0.10500575898613017
+        ],
+        "single": false,
+        "verticalForceBW": 0.6502227941817138,
+        "horizontalAccelerationMps2": 1.0826826301151702,
+        "momentMM": 0,
+        "supportPointM": [
+          0.21674262239233957,
+          0,
+          0.2871882263671791
+        ],
+        "horizontalForceBW": 0.11036520184660246
+      },
+      {
+        "frame": 40,
+        "centerM": [
+          0.027798839203983655,
+          1.0658232018694114,
+          0.10704361715766245
+        ],
+        "single": false,
+        "verticalForceBW": 0.6528988243765939,
+        "horizontalAccelerationMps2": 1.163982339245388,
+        "momentMM": 0,
+        "supportPointM": [
+          0.2303886768716249,
+          0,
+          0.29225553572812796
+        ],
+        "horizontalForceBW": 0.1186526339699682
+      },
+      {
+        "frame": 41,
+        "centerM": [
+          0.029898108779027946,
+          1.0660989800685816,
+          0.10889876851319331
+        ],
+        "single": false,
+        "verticalForceBW": 0.6637069493186838,
+        "horizontalAccelerationMps2": 1.217872032387789,
+        "momentMM": 0,
+        "supportPointM": [
+          0.24222589364376407,
+          0,
+          0.2814882427114662
+        ],
+        "horizontalForceBW": 0.12414597679793975
+      },
+      {
+        "frame": 42,
+        "centerM": [
+          0.031709476390241784,
+          1.0654583597046452,
+          0.11057627457112525
+        ],
+        "single": false,
+        "verticalForceBW": 0.6829052101344633,
+        "horizontalAccelerationMps2": 1.3038584426511677,
+        "momentMM": 3.925231146709438e-14,
+        "supportPointM": [
+          0.23749780883181146,
+          0,
+          0.25308645776993444
+        ],
+        "horizontalForceBW": 0.1329111562335543
+      },
+      {
+        "frame": 43,
+        "centerM": [
+          0.03320537467508827,
+          1.063953656038325,
+          0.11207586054107604
+        ],
+        "single": false,
+        "verticalForceBW": 0.7106839677030139,
+        "horizontalAccelerationMps2": 1.409755485255873,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.23329977411223346,
+          0,
+          0.229745942208883
+        ],
+        "horizontalForceBW": 0.14370596179978318
+      },
+      {
+        "frame": 44,
+        "centerM": [
+          0.03435565411826398,
+          1.061660566183995,
+          0.11339133460463292
+        ],
+        "single": false,
+        "verticalForceBW": 0.7459984284550117,
+        "horizontalAccelerationMps2": 1.5196315607663515,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.23140509517493726,
+          0,
+          0.2191236239032194
+        ],
+        "horizontalForceBW": 0.1549063772442764
+      },
+      {
+        "frame": 45,
+        "centerM": [
+          0.0351332391648974,
+          1.0586753220472056,
+          0.1145086065537186
+        ],
+        "single": false,
+        "verticalForceBW": 0.7874457898922186,
+        "horizontalAccelerationMps2": 1.6351488465498196,
+        "momentMM": 0,
+        "supportPointM": [
+          0.2319312108582107,
+          0,
+          0.2220108736554992
+        ],
+        "horizontalForceBW": 0.16668183960752492
+      },
+      {
+        "frame": 46,
+        "centerM": [
+          0.035513648326746236,
+          1.0551108676878718,
+          0.11540552370808474
+        ],
+        "single": false,
+        "verticalForceBW": 0.8336644790487717,
+        "horizontalAccelerationMps2": 1.7581167311723345,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.2343461527663412,
+          0,
+          0.23559185400998253
+        ],
+        "horizontalForceBW": 0.17921679216843367
+      },
+      {
+        "frame": 47,
+        "centerM": [
+          0.035474544775878136,
+          1.0510931490339466,
+          0.11605242046708397
+        ],
+        "single": false,
+        "verticalForceBW": 0.8833779002015549,
+        "horizontalAccelerationMps2": 1.8709356576588363,
+        "momentMM": 0,
+        "supportPointM": [
+          0.23303761140038706,
+          0,
+          0.24955889800540254
+        ],
+        "horizontalForceBW": 0.19071719242189972
+      },
+      {
+        "frame": 48,
+        "centerM": [
+          0.035002499470491194,
+          1.0467576351580703,
+          0.11641182105580071
+        ],
+        "single": false,
+        "verticalForceBW": 0.9351785899171804,
+        "horizontalAccelerationMps2": 1.9589598642768813,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.22544039778241917,
+          0,
+          0.26296018240480706
+        ],
+        "horizontalForceBW": 0.1996900982952988
+      },
+      {
+        "frame": 49,
+        "centerM": [
+          0.03409953908609469,
+          1.0422454829397176,
+          0.11643893047356361
+        ],
+        "single": false,
+        "verticalForceBW": 0.9875861618828015,
+        "horizontalAccelerationMps2": 2.02904749289948,
+        "momentMM": 6.206335383118183e-14,
+        "supportPointM": [
+          0.22436083838557008,
+          0,
+          0.26188115098590004
+        ],
+        "horizontalForceBW": 0.20683460681951887
+      },
+      {
+        "frame": 50,
+        "centerM": [
+          0.032751997867849894,
+          1.037699503012497,
+          0.1161196005203474
+        ],
+        "single": false,
+        "verticalForceBW": 1.039110829705775,
+        "horizontalAccelerationMps2": 2.066161551587775,
+        "momentMM": 0,
+        "supportPointM": [
+          0.22005301651887627,
+          0,
+          0.258196543431799
+        ],
+        "horizontalForceBW": 0.21061789516694954
+      },
+      {
+        "frame": 51,
+        "centerM": [
+          0.030952322026250947,
+          1.0332601000962236,
+          0.11544675359695522
+        ],
+        "single": false,
+        "verticalForceBW": 1.0882186540690926,
+        "horizontalAccelerationMps2": 2.0657418053134706,
+        "momentMM": 0,
+        "supportPointM": [
+          0.21539187370470303,
+          0,
+          0.2542544464841392
+        ],
+        "horizontalForceBW": 0.2105751075752773
+      },
+      {
+        "frame": 52,
+        "centerM": [
+          0.028707337735836332,
+          1.0290610930122888,
+          0.11441201369508934
+        ],
+        "single": false,
+        "verticalForceBW": 1.133120423181061,
+        "horizontalAccelerationMps2": 2.0281963055646113,
+        "momentMM": 0,
+        "supportPointM": [
+          0.20645107127297566,
+          0,
+          0.24676246267857876
+        ],
+        "horizontalForceBW": 0.20674783950709594
+      },
+      {
+        "frame": 53,
+        "centerM": [
+          0.02602406535437156,
+          1.0252248390815224,
+          0.1130232830687226
+        ],
+        "single": false,
+        "verticalForceBW": 1.1723255647397712,
+        "horizontalAccelerationMps2": 1.9538809260096761,
+        "momentMM": 0,
+        "supportPointM": [
+          0.1912525805026146,
+          0,
+          0.23485128745081
+        ],
+        "horizontalForceBW": 0.1991723675850842
+      },
+      {
+        "frame": 54,
+        "centerM": [
+          0.022907229259215293,
+          1.021858172314672,
+          0.1113080645905754
+        ],
+        "single": false,
+        "verticalForceBW": 1.2049678696997823,
+        "horizontalAccelerationMps2": 1.8384038704462984,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.17253815579270937,
+          0,
+          0.22175632941039558
+        ],
+        "horizontalForceBW": 0.18740100616170216
+      },
+      {
+        "frame": 55,
+        "centerM": [
+          0.01937875485063205,
+          1.0190500429927527,
+          0.109290628572526
+        ],
+        "single": false,
+        "verticalForceBW": 1.2301205283976633,
+        "horizontalAccelerationMps2": 1.6817529672601512,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.1528520233461521,
+          0,
+          0.2059763591236566
+        ],
+        "horizontalForceBW": 0.17143251450154445
+      },
+      {
+        "frame": 56,
+        "centerM": [
+          0.015477317445863472,
+          1.0168689921107181,
+          0.10699189006363509
+        ],
+        "single": false,
+        "verticalForceBW": 1.2470930206325126,
+        "horizontalAccelerationMps2": 1.4881701101162834,
+        "momentMM": 0,
+        "supportPointM": [
+          0.13312001084820488,
+          0,
+          0.18604539347773677
+        ],
+        "horizontalForceBW": 0.15169929766730716
+      },
+      {
+        "frame": 57,
+        "centerM": [
+          0.011257464094667732,
+          1.0153612697099066,
+          0.10442953290202556
+        ],
+        "single": false,
+        "verticalForceBW": 1.255651908838353,
+        "horizontalAccelerationMps2": 1.2687272388038977,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.10685508458726083,
+          0,
+          0.1646460082341494
+        ],
+        "horizontalForceBW": 0.12932999376186521
+      },
+      {
+        "frame": 58,
+        "centerM": [
+          0.0067884873521952905,
+          1.0145501987606798,
+          0.10161789602618886
+        ],
+        "single": false,
+        "verticalForceBW": 1.2554814507018341,
+        "horizontalAccelerationMps2": 1.0329789314586915,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          0.08986141324629755,
+          0,
+          0.1513490996294636
+        ],
+        "horizontalForceBW": 0.10529856589792981
+      },
+      {
+        "frame": 59,
+        "centerM": [
+          0.0021417554526148275,
+          1.014435314764615,
+          0.09858101071030945
+        ],
+        "single": false,
+        "verticalForceBW": 1.2468894289202,
+        "horizontalAccelerationMps2": 0.7885537674259633,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          0.07484660509708131,
+          0,
+          0.1399233066797946
+        ],
+        "horizontalForceBW": 0.08038264703628575
+      },
+      {
+        "frame": 60,
+        "centerM": [
+          -0.002611292117264463,
+          1.0149932044623582,
+          0.0953526138061553
+        ],
+        "single": false,
+        "verticalForceBW": 1.2304068949623186,
+        "horizontalAccelerationMps2": 0.5552919920760258,
+        "momentMM": 0,
+        "supportPointM": [
+          0.05641155134626888,
+          0,
+          0.12578446834325283
+        ],
+        "horizontalForceBW": 0.05660468828501791
+      },
+      {
+        "frame": 61,
+        "centerM": [
+          -0.007399915815737497,
+          1.0161789529488738,
+          0.09197412787727041
+        ],
+        "single": false,
+        "verticalForceBW": 1.2068577550095552,
+        "horizontalAccelerationMps2": 0.3850673473905808,
+        "momentMM": 0,
+        "supportPointM": [
+          0.035880110136633586,
+          0,
+          0.1099669717457576
+        ],
+        "horizontalForceBW": 0.03925253286346389
+      },
+      {
+        "frame": 62,
+        "centerM": [
+          -0.012156123723472507,
+          1.0179283888177904,
+          0.08849370896840396
+        ],
+        "single": false,
+        "verticalForceBW": 1.1772682200267726,
+        "horizontalAccelerationMps2": 0.3763742121525424,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          0.013458220166989264,
+          0,
+          0.09260421451369352
+        ],
+        "horizontalForceBW": 0.038366382482420226
+      },
+      {
+        "frame": 63,
+        "centerM": [
+          -0.016818556250190367,
+          1.0201608805862799,
+          0.0849670672919851
+        ],
+        "single": false,
+        "verticalForceBW": 1.1429589896629506,
+        "horizontalAccelerationMps2": 0.5203959669228923,
+        "momentMM": 1.734723475976807e-15,
+        "supportPointM": [
+          -0.011363641010724628,
+          0,
+          0.07323019008242729
+        ],
+        "horizontalForceBW": 0.05304749917664549
+      },
+      {
+        "frame": 64,
+        "centerM": [
+          -0.02133773239850308,
+          1.022782935601601,
+          0.08145975421609822
+        ],
+        "single": false,
+        "verticalForceBW": 1.105455446117094,
+        "horizontalAccelerationMps2": 0.7262127497977944,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          -0.03996180733161454,
+          0,
+          0.051744652642304434
+        ],
+        "horizontalForceBW": 0.07402780324136538
+      },
+      {
+        "frame": 65,
+        "centerM": [
+          -0.025677943069054646,
+          1.0256923567075908,
+          0.07804552519665292
+        ],
+        "single": false,
+        "verticalForceBW": 1.0665909853912068,
+        "horizontalAccelerationMps2": 0.9530931442287821,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.07815599955237314,
+          0,
+          0.030084688932651392
+        ],
+        "horizontalForceBW": 0.09715526444737839
+      },
+      {
+        "frame": 66,
+        "centerM": [
+          -0.029804460034554888,
+          1.028783238248772,
+          0.07478758614667273
+        ],
+        "single": false,
+        "verticalForceBW": 1.0281766855545955,
+        "horizontalAccelerationMps2": 1.1595236265845235,
+        "momentMM": 8.673617379884035e-16,
+        "supportPointM": [
+          -0.12279349552197368,
+          0,
+          0.0043011702786889755
+        ],
+        "horizontalForceBW": 0.11819812707283622
+      },
+      {
+        "frame": 67,
+        "centerM": [
+          -0.033685121620267405,
+          1.0319509012580899,
+          0.07173772648901879
+        ],
+        "single": false,
+        "verticalForceBW": 0.9917887265812958,
+        "horizontalAccelerationMps2": 1.3311487197811176,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.16919992705574582,
+          0,
+          -0.022703103382001984
+        ],
+        "horizontalForceBW": 0.1356930397330395
+      },
+      {
+        "frame": 68,
+        "centerM": [
+          -0.037291621834748746,
+          1.0350961885473413,
+          0.06893598094435091
+        ],
+        "single": false,
+        "verticalForceBW": 0.9586621874143284,
+        "horizontalAccelerationMps2": 1.4635024603910811,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.21671069734415502,
+          0,
+          -0.05105404117774923
+        ],
+        "horizontalForceBW": 0.1491847564109155
+      },
+      {
+        "frame": 69,
+        "centerM": [
+          -0.040600360042646715,
+          1.0381288302972969,
+          0.06641100818956149
+        ],
+        "single": false,
+        "verticalForceBW": 0.9296849621241039,
+        "horizontalAccelerationMps2": 1.5567194591861395,
+        "momentMM": 3.1031676915590914e-14,
+        "supportPointM": [
+          -0.2612037597564788,
+          0,
+          -0.07651621890017844
+        ],
+        "horizontalForceBW": 0.15868699889766966
+      },
+      {
+        "frame": 70,
+        "centerM": [
+          -0.043592883654669956,
+          1.0409698635690405,
+          0.06418098827457067
+        ],
+        "single": false,
+        "verticalForceBW": 0.9053738580177196,
+        "horizontalAccelerationMps2": 1.6145809843311878,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.2942493050594996,
+          0,
+          -0.09457167493920421
+        ],
+        "horizontalForceBW": 0.16458521756688968
+      },
+      {
+        "frame": 71,
+        "centerM": [
+          -0.04625569096321088,
+          1.0435530406038827,
+          0.06225499906719838
+        ],
+        "single": false,
+        "verticalForceBW": 0.8859674323542541,
+        "horizontalAccelerationMps2": 1.6425759694918871,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.30182959151487004,
+          0,
+          -0.09304339902448486
+        ],
+        "horizontalForceBW": 0.1674389367473891
+      },
+      {
+        "frame": 72,
+        "centerM": [
+          -0.048579793921088806,
+          1.0458254788918904,
+          0.060634726529216545
+        ],
+        "single": false,
+        "verticalForceBW": 0.8714253779771202,
+        "horizontalAccelerationMps2": 1.6475642420966783,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.2865474833322843,
+          0,
+          -0.07318934617077771
+        ],
+        "horizontalForceBW": 0.16794742529018125
+      },
+      {
+        "frame": 73,
+        "centerM": [
+          -0.05056001941344634,
+          1.0477475513348853,
+          0.05931644401558269
+        ],
+        "single": false,
+        "verticalForceBW": 0.8614432763071467,
+        "horizontalAccelerationMps2": 1.636698120266143,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.2705978333184963,
+          0,
+          -0.061040455352665154
+        ],
+        "horizontalForceBW": 0.16683976761122762
+      },
+      {
+        "frame": 74,
+        "centerM": [
+          -0.052194087266617915,
+          1.0492920567058168,
+          0.058292900256349714
+        ],
+        "single": false,
+        "verticalForceBW": 0.855481647076151,
+        "horizontalAccelerationMps2": 1.6165380005058312,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.26059978119898936,
+          0,
+          -0.05921826561419423
+        ],
+        "horizontalForceBW": 0.16478470953168511
+      },
+      {
+        "frame": 75,
+        "centerM": [
+          -0.05348184419743658,
+          1.0504427495650317,
+          0.0575551959100535
+        ],
+        "single": false,
+        "verticalForceBW": 0.8530243582319089,
+        "horizontalAccelerationMps2": 1.5936204485568712,
+        "momentMM": 2.8609792490763985e-14,
+        "supportPointM": [
+          -0.2589545134067218,
+          0,
+          -0.0673848596106493
+        ],
+        "horizontalForceBW": 0.16244856764086352
+      },
+      {
+        "frame": 76,
+        "centerM": [
+          -0.05442430119473231,
+          1.0511929338004282,
+          0.057094487525008265
+        ],
+        "single": false,
+        "verticalForceBW": 0.8534526031347697,
+        "horizontalAccelerationMps2": 1.572653087926583,
+        "momentMM": 3.1031676915590914e-14,
+        "supportPointM": [
+          -0.25528000656910566,
+          0,
+          -0.07746469807485924
+        ],
+        "horizontalForceBW": 0.16031122201086473
+      },
+      {
+        "frame": 77,
+        "centerM": [
+          -0.05502301170787454,
+          1.0515437763793671,
+          0.05690336140869375
+        ],
+        "single": false,
+        "verticalForceBW": 0.8562067535948242,
+        "horizontalAccelerationMps2": 1.5583553491187858,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.24835169809254135,
+          0,
+          -0.08314393845930187
+        ],
+        "horizontalForceBW": 0.15885375628122178
+      },
+      {
+        "frame": 78,
+        "centerM": [
+          -0.05527930235624789,
+          1.051502782361851,
+          0.05697705728585339
+        ],
+        "single": false,
+        "verticalForceBW": 0.8607515129532435,
+        "horizontalAccelerationMps2": 1.5534041600724844,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.23911136994112767,
+          0,
+          -0.08112993044895121
+        ],
+        "horizontalForceBW": 0.15834904791768442
+      },
+      {
+        "frame": 79,
+        "centerM": [
+          -0.055193823326889054,
+          1.0510823362171329,
+          0.057314166781958616
+        ],
+        "single": false,
+        "verticalForceBW": 0.8665603319802221,
+        "horizontalAccelerationMps2": 1.5604651190837242,
+        "momentMM": 2.8609792490763985e-14,
+        "supportPointM": [
+          -0.2300832436866372,
+          0,
+          -0.07044732913467938
+        ],
+        "horizontalForceBW": 0.1590688194784632
+      },
+      {
+        "frame": 80,
+        "centerM": [
+          -0.054765988679565177,
+          1.0502982669770613,
+          0.057917137893252764
+        ],
+        "single": false,
+        "verticalForceBW": 0.8731642599599282,
+        "horizontalAccelerationMps2": 1.580960737275421,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.2227269590179944,
+          0,
+          -0.05566796158247505
+        ],
+        "horizontalForceBW": 0.16115807719423253
+      },
+      {
+        "frame": 81,
+        "centerM": [
+          -0.05399351066182914,
+          1.0491685703453801,
+          0.0587922830831865
+        ],
+        "single": false,
+        "verticalForceBW": 0.8801446620105435,
+        "horizontalAccelerationMps2": 1.615716591924574,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.21892864125898812,
+          0,
+          -0.04466905008266915
+        ],
+        "horizontalForceBW": 0.16470097777008907
+      },
+      {
+        "frame": 82,
+        "centerM": [
+          -0.052872030639085604,
+          1.047712267917678,
+          0.05994961290096266
+        ],
+        "single": false,
+        "verticalForceBW": 0.887267047577329,
+        "horizontalAccelerationMps2": 1.6647164855439274,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.21845673885079028,
+          0,
+          -0.044313815058438
+        ],
+        "horizontalForceBW": 0.16969587008602724
+      },
+      {
+        "frame": 83,
+        "centerM": [
+          -0.05139470324300503,
+          1.0459487681946236,
+          0.06140224943323569
+        ],
+        "single": false,
+        "verticalForceBW": 0.8944401759641393,
+        "horizontalAccelerationMps2": 1.7268506401949857,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.220250560655735,
+          0,
+          -0.052700286759995066
+        ],
+        "horizontalForceBW": 0.1760296269311912
+      },
+      {
+        "frame": 84,
+        "centerM": [
+          -0.04955195911425088,
+          1.0438976179510724,
+          0.06316563380132632
+        ],
+        "single": false,
+        "verticalForceBW": 0.9017155724874257,
+        "horizontalAccelerationMps2": 1.8001359939474324,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.2231683825504282,
+          0,
+          -0.0650211487456341
+        ],
+        "horizontalForceBW": 0.1835001013198198
+      },
+      {
+        "frame": 85,
+        "centerM": [
+          -0.04733146280657425,
+          1.0415786426425488,
+          0.06525664763824245
+        ],
+        "single": false,
+        "verticalForceBW": 0.9093059119091259,
+        "horizontalAccelerationMps2": 1.8814881159148487,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.22559629637746798,
+          0,
+          -0.08020675684529795
+        ],
+        "horizontalForceBW": 0.19179287624004573
+      },
+      {
+        "frame": 86,
+        "centerM": [
+          -0.04471820417242874,
+          1.039012525943978,
+          0.06769245955011527
+        ],
+        "single": false,
+        "verticalForceBW": 0.9175135824133104,
+        "horizontalAccelerationMps2": 1.9668596890963639,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.23024039365923946,
+          0,
+          -0.08807251188191113
+        ],
+        "horizontalForceBW": 0.20049538115151516
+      },
+      {
+        "frame": 87,
+        "centerM": [
+          -0.041694978519388824,
+          1.0362216337574832,
+          0.07048941585354214
+        ],
+        "single": false,
+        "verticalForceBW": 0.9267608903541824,
+        "horizontalAccelerationMps2": 2.051060383523039,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.23495737697974217,
+          0,
+          -0.09558335599447584
+        ],
+        "horizontalForceBW": 0.20907853043048308
+      },
+      {
+        "frame": 88,
+        "centerM": [
+          -0.038243284000154976,
+          1.0332311649972028,
+          0.07366189439813217
+        ],
+        "single": false,
+        "verticalForceBW": 0.9376211067087199,
+        "horizontalAccelerationMps2": 2.128505396231985,
+        "momentMM": 3.1031676915590914e-14,
+        "supportPointM": [
+          -0.23821484208856245,
+          0,
+          -0.10237288836017455
+        ],
+        "horizontalForceBW": 0.2169730271388364
+      },
+      {
+        "frame": 89,
+        "centerM": [
+          -0.03434438397691162,
+          1.0300707137527045,
+          0.07722113588329196
+        ],
+        "single": false,
+        "verticalForceBW": 0.9506768119599098,
+        "horizontalAccelerationMps2": 2.1926608524463167,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.2382095036284245,
+          0,
+          -0.10631520694376802
+        ],
+        "horizontalForceBW": 0.22351282899554706
+      },
+      {
+        "frame": 90,
+        "centerM": [
+          -0.02998087865195017,
+          1.0267758568207972,
+          0.08117421892789334
+        ],
+        "single": false,
+        "verticalForceBW": 0.9664196830884362,
+        "horizontalAccelerationMps2": 2.2365371826044735,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.23346461823737993,
+          0,
+          -0.1065682294021779
+        ],
+        "horizontalForceBW": 0.22798544165183215
+      },
+      {
+        "frame": 91,
+        "centerM": [
+          -0.025138398138138295,
+          1.0233894935253058,
+          0.08552296238779449
+        ],
+        "single": false,
+        "verticalForceBW": 0.9852431758730377,
+        "horizontalAccelerationMps2": 2.2536812198900202,
+        "momentMM": 3.1031676915590914e-14,
+        "supportPointM": [
+          -0.22672258170975432,
+          0,
+          -0.10170883625301674
+        ],
+        "horizontalForceBW": 0.2297330499378206
+      },
+      {
+        "frame": 92,
+        "centerM": [
+          -0.019807423409338477,
+          1.0199629178840683,
+          0.09026321274278841
+        ],
+        "single": false,
+        "verticalForceBW": 1.0072002127935136,
+        "horizontalAccelerationMps2": 2.238355085001053,
+        "momentMM": 0.017759289277758075,
+        "supportPointM": [
+          -0.21609006073612594,
+          0,
+          -0.09358089014266653
+        ],
+        "horizontalForceBW": 0.22817075280336932
+      },
+      {
+        "frame": 93,
+        "centerM": [
+          -0.013989490480669721,
+          1.016555962822693,
+          0.09539006858350643
+        ],
+        "single": false,
+        "verticalForceBW": 1.0322399788345733,
+        "horizontalAccelerationMps2": 2.1829402499229347,
+        "momentMM": 0.0013917135336286262,
+        "supportPointM": [
+          -0.2001672075389633,
+          0,
+          -0.08052028663572043
+        ],
+        "horizontalForceBW": 0.22252194188816865
+      },
+      {
+        "frame": 94,
+        "centerM": [
+          -0.0076960986724925965,
+          1.0132368617036425,
+          0.1008932570031646
+        ],
+        "single": false,
+        "verticalForceBW": 1.059805950309876,
+        "horizontalAccelerationMps2": 2.0827123740372695,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.17937687759494136,
+          0,
+          -0.06350909820235329
+        ],
+        "horizontalForceBW": 0.21230503303132206
+      },
+      {
+        "frame": 95,
+        "centerM": [
+          -0.0009563188344150608,
+          1.0100807317991856,
+          0.10676446185384594
+        ],
+        "single": false,
+        "verticalForceBW": 1.0893353173191664,
+        "horizontalAccelerationMps2": 1.9369307524713322,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.15570622782564872,
+          0,
+          -0.04383006164538852
+        ],
+        "horizontalForceBW": 0.19744452114896352
+      },
+      {
+        "frame": 96,
+        "centerM": [
+          0.006186825530172257,
+          1.007168040634424,
+          0.1129917286942616
+        ],
+        "single": false,
+        "verticalForceBW": 1.1199507572690246,
+        "horizontalAccelerationMps2": 1.7452419782970807,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          -0.1270740050883792,
+          0,
+          -0.020846451845802354
+        ],
+        "horizontalForceBW": 0.1779043810700388
+      },
+      {
+        "frame": 97,
+        "centerM": [
+          0.013681906856618216,
+          1.0045822152832202,
+          0.1195524039546028
+        ],
+        "single": false,
+        "verticalForceBW": 1.1505817619286356,
+        "horizontalAccelerationMps2": 1.5089598711644683,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.09767537747966097,
+          0,
+          0.005597608160921403
+        ],
+        "horizontalForceBW": 0.15381853936436984
+      },
+      {
+        "frame": 98,
+        "centerM": [
+          0.0214697591899923,
+          1.0024067252332725,
+          0.12641304002447457
+        ],
+        "single": false,
+        "verticalForceBW": 1.1799805308239595,
+        "horizontalAccelerationMps2": 1.2313775319361866,
+        "momentMM": 1.3877787807814457e-14,
+        "supportPointM": [
+          -0.06735549218715275,
+          0,
+          0.03512847918923384
+        ],
+        "horizontalForceBW": 0.12552268419329118
+      },
+      {
+        "frame": 99,
+        "centerM": [
+          0.029484521491038744,
+          1.0007216821298197,
+          0.1335296245267907
+        ],
+        "single": false,
+        "verticalForceBW": 1.206808640902404,
+        "horizontalAccelerationMps2": 0.9184152790365638,
+        "momentMM": 6.938893903907228e-15,
+        "supportPointM": [
+          -0.03473194024697792,
+          0,
+          0.06719171075080882
+        ],
+        "horizontalForceBW": 0.09362031386713189
+      },
+      {
+        "frame": 100,
+        "centerM": [
+          0.03765534806721571,
+          0.9996001925728258,
+          0.14084802029373703
+        ],
+        "single": false,
+        "verticalForceBW": 1.2298843153454755,
+        "horizontalAccelerationMps2": 0.5786895079268273,
+        "momentMM": 0,
+        "supportPointM": [
+          -0.0008984201428741004,
+          0,
+          0.10077600018977988
+        ],
+        "horizontalForceBW": 0.058989756159717355
+      },
+      {
+        "frame": 101,
+        "centerM": [
+          0.04590823141797252,
+          0.9991051377751486,
+          0.1483046416417225
+        ],
+        "single": false,
+        "verticalForceBW": 1.248183525344157,
+        "horizontalAccelerationMps2": 0.2400064173694773,
+        "momentMM": 0,
+        "supportPointM": [
+          0.033132687004953,
+          0,
+          0.13495194928333631
+        ],
+        "horizontalForceBW": 0.024465485970385045
+      },
+      {
+        "frame": 102,
+        "centerM": [
+          0.0541680654273121,
+          0.9992863830840342,
+          0.1558275681212836
+        ],
+        "single": false,
+        "verticalForceBW": 1.260832056294259,
+        "horizontalAccelerationMps2": 0.2466507560339283,
+        "momentMM": 0,
+        "supportPointM": [
+          0.06693096624209986,
+          0,
+          0.16965376789340936
+        ],
+        "horizontalForceBW": 0.025142788586537033
+      },
+      {
+        "frame": 103,
+        "centerM": [
+          0.06236059536380817,
+          1.0001783957463215,
+          0.16333767494692855
+        ],
+        "single": false,
+        "verticalForceBW": 1.26713602306872,
+        "horizontalAccelerationMps2": 0.61162787417413,
+        "momentMM": 0,
+        "supportPointM": [
+          0.10188935018622933,
+          0,
+          0.20499942561754375
+        ],
+        "horizontalForceBW": 0.06234738778533435
+      },
+      {
+        "frame": 104,
+        "centerM": [
+          0.07041403981703773,
+          1.0017983540714712,
+          0.17075021080449068
+        ],
+        "single": false,
+        "verticalForceBW": 1.2666075071818015,
+        "horizontalAccelerationMps2": 1.0038377910764824,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.13447333349020396,
+          0,
+          0.2423516193836488
+        ],
+        "horizontalForceBW": 0.10232801132278108
+      },
+      {
+        "frame": 105,
+        "centerM": [
+          0.078260094404571,
+          1.0041448178536914,
+          0.177976351046192
+        ],
+        "single": true,
+        "verticalForceBW": 1.2589355646060443,
+        "horizontalAccelerationMps2": 1.398992060109623,
+        "momentMM": 0.29707792680752093,
+        "supportPointM": [
+          0.15445719827892312,
+          0,
+          0.28585045484414673
+        ],
+        "horizontalForceBW": 0.14260877269211245
+      },
+      {
+        "frame": 106,
+        "centerM": [
+          0.0858341020650594,
+          1.0071968810494631,
+          0.1849249893041415
+        ],
+        "single": true,
+        "verticalForceBW": 1.2439631556463269,
+        "horizontalAccelerationMps2": 1.3892611105761936,
+        "momentMM": 0,
+        "supportPointM": [
+          0.16819633376948254,
+          0,
+          0.3033854929728237
+        ],
+        "horizontalForceBW": 0.14161683084364868
+      },
+      {
+        "frame": 107,
+        "centerM": [
+          0.09310990644889043,
+          1.0109137438443707,
+          0.19162868238108466
+        ],
+        "single": true,
+        "verticalForceBW": 1.2229711921801387,
+        "horizontalAccelerationMps2": 1.3780921259302177,
+        "momentMM": 0,
+        "supportPointM": [
+          0.1927997362875959,
+          0,
+          0.3347818712331027
+        ],
+        "horizontalForceBW": 0.140478300298697
+      },
+      {
+        "frame": 108,
+        "centerM": [
+          0.10006721981482582,
+          1.0152382031379692,
+          0.1981200034016921
+        ],
+        "single": true,
+        "verticalForceBW": 1.1966113879887625,
+        "horizontalAccelerationMps2": 1.3548742707372605,
+        "momentMM": 0,
+        "supportPointM": [
+          0.21335740983521256,
+          0,
+          0.3563362372402779
+        ],
+        "horizontalForceBW": 0.1381115464563976
+      },
+      {
+        "frame": 109,
+        "centerM": [
+          0.10669360353437912,
+          1.0200984284638375,
+          0.2044320819177578
+        ],
+        "single": true,
+        "verticalForceBW": 1.1657037274285837,
+        "horizontalAccelerationMps2": 1.3131360651003692,
+        "momentMM": 0.00167851458488107,
+        "supportPointM": [
+          0.2303390003905612,
+          0,
+          0.3624914694048526
+        ],
+        "horizontalForceBW": 0.1338568873700682
+      },
+      {
+        "frame": 110,
+        "centerM": [
+          0.11298521859764975,
+          1.025410196446948,
+          0.2105993163191245
+        ],
+        "single": true,
+        "verticalForceBW": 1.131474977353865,
+        "horizontalAccelerationMps2": 1.2899586637848397,
+        "momentMM": 0.013934816596877161,
+        "supportPointM": [
+          0.2428685694389287,
+          0,
+          0.361174547910934
+        ],
+        "horizontalForceBW": 0.13149425726654837
+      },
+      {
+        "frame": 111,
+        "centerM": [
+          0.118944023549925,
+          1.031080233743348,
+          0.21663376525833458
+        ],
+        "single": true,
+        "verticalForceBW": 1.095316566205349,
+        "horizontalAccelerationMps2": 1.3073296509363324,
+        "momentMM": 0.013528973891907796,
+        "supportPointM": [
+          0.2504733507493152,
+          0,
+          0.36036793879221846
+        ],
+        "horizontalForceBW": 0.13326500009544673
+      },
+      {
+        "frame": 112,
+        "centerM": [
+          0.12457533890533032,
+          1.037010008682658,
+          0.22251128619326696
+        ],
+        "single": true,
+        "verticalForceBW": 1.0583996041912367,
+        "horizontalAccelerationMps2": 1.3631332014346644,
+        "momentMM": 0.004268248041788384,
+        "supportPointM": [
+          0.25071477826773425,
+          0,
+          0.360219824969506
+        ],
+        "horizontalForceBW": 0.1389534354163776
+      },
+      {
+        "frame": 113,
+        "centerM": [
+          0.12988639511325561,
+          1.0430989225433887,
+          0.22818679606215284
+        ],
+        "single": true,
+        "verticalForceBW": 1.0218635421934001,
+        "horizontalAccelerationMps2": 1.4681907012281508,
+        "momentMM": 0,
+        "supportPointM": [
+          0.25029967760455607,
+          0,
+          0.3543462111913662
+        ],
+        "horizontalForceBW": 0.14966266067565245
+      },
+      {
+        "frame": 114,
+        "centerM": [
+          0.13486841429979693,
+          1.0492474145565964,
+          0.2336213483424831
+        ],
+        "single": true,
+        "verticalForceBW": 0.987273607999539,
+        "horizontalAccelerationMps2": 1.589941995304393,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.24859719435511954,
+          0,
+          0.3478676195561032
+        ],
+        "horizontalForceBW": 0.16207359789035605
+      },
+      {
+        "frame": 115,
+        "centerM": [
+          0.13950185852006544,
+          1.055361227151603,
+          0.238784698290673
+        ],
+        "single": true,
+        "verticalForceBW": 0.9560977971577156,
+        "horizontalAccelerationMps2": 1.6727515792515282,
+        "momentMM": 0,
+        "supportPointM": [
+          0.2396030349847294,
+          0,
+          0.34346999940668727
+        ],
+        "horizontalForceBW": 0.17051494181972762
+      },
+      {
+        "frame": 116,
+        "centerM": [
+          0.14377491700451162,
+          1.0613554062438646,
+          0.24365474850653898
+        ],
+        "single": true,
+        "verticalForceBW": 0.9294951295158447,
+        "horizontalAccelerationMps2": 1.7111063756792808,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.22940187582452373,
+          0,
+          0.3414938688443754
+        ],
+        "horizontalForceBW": 0.17442470700094606
+      },
+      {
+        "frame": 117,
+        "centerM": [
+          0.14768434320573845,
+          1.0671574595640565,
+          0.24821871275850102
+        ],
+        "single": true,
+        "verticalForceBW": 0.9082764672882286,
+        "horizontalAccelerationMps2": 1.701289864939845,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.2236406173778892,
+          0,
+          0.34351578592359416
+        ],
+        "horizontalForceBW": 0.17342404331700761
+      },
+      {
+        "frame": 118,
+        "centerM": [
+          0.15123590995917774,
+          1.072709566257609,
+          0.2524740203052727
+        ],
+        "single": true,
+        "verticalForceBW": 0.8927346385540447,
+        "horizontalAccelerationMps2": 1.6408556179077727,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.22616643158382152,
+          0,
+          0.3466487415677401
+        ],
+        "horizontalForceBW": 0.16726356961343247
+      },
+      {
+        "frame": 119,
+        "centerM": [
+          0.1544446810876127,
+          1.0779693748412218,
+          0.2564289304062559
+        ],
+        "single": true,
+        "verticalForceBW": 0.8828043508511714,
+        "horizontalAccelerationMps2": 1.5283527921599311,
+        "momentMM": 5.551115123125783e-14,
+        "supportPointM": [
+          0.23746038005678552,
+          0,
+          0.3487122931472737
+        ],
+        "horizontalForceBW": 0.15579539165748532
+      },
+      {
+        "frame": 120,
+        "centerM": [
+          0.15733502606136965,
+          1.0829098252809037,
+          0.2601030539881489
+        ],
+        "single": true,
+        "verticalForceBW": 0.8781614303626326,
+        "horizontalAccelerationMps2": 1.3638626840531567,
+        "momentMM": 2.7755575615628914e-14,
+        "supportPointM": [
+          0.25210134419682334,
+          0,
+          0.34821029653051716
+        ],
+        "horizontalForceBW": 0.13902779653956746
+      },
+      {
+        "frame": 121,
+        "centerM": [
+          0.15994025762913908,
+          1.0875182656183235,
+          0.26352770165307743
+        ],
+        "single": true,
+        "verticalForceBW": 0.8782797016723692,
+        "horizontalAccelerationMps2": 1.1475857814018553,
+        "momentMM": 0.026048014393897003,
+        "supportPointM": [
+          0.2629551273374298,
+          0,
+          0.34386891672706793
+        ],
+        "horizontalForceBW": 0.11698122134575487
+      },
+      {
+        "frame": 122,
+        "centerM": [
+          0.16230220051404953,
+          1.0917950181428007,
+          0.26674637026490305
+        ],
+        "single": true,
+        "verticalForceBW": 0.8825390648673993,
+        "horizontalAccelerationMps2": 0.9197482120456173,
+        "momentMM": 0.04752919443024803,
+        "supportPointM": [
+          0.2651321951924272,
+          0,
+          0.33950266042841604
+        ],
+        "horizontalForceBW": 0.09375618879160216
+      },
+      {
+        "frame": 123,
+        "centerM": [
+          0.16446458892891244,
+          1.095751689619042,
+          0.26980550545490556
+        ],
+        "single": true,
+        "verticalForceBW": 0.8899470369544751,
+        "horizontalAccelerationMps2": 0.7216057506126271,
+        "momentMM": 0.04726720015814899,
+        "supportPointM": [
+          0.256099150860226,
+          0,
+          0.3412800574788204
+        ],
+        "horizontalForceBW": 0.0735581804905838
+      },
+      {
+        "frame": 124,
+        "centerM": [
+          0.16646787503916338,
+          1.0994084667709831,
+          0.27274271824190033
+        ],
+        "single": true,
+        "verticalForceBW": 0.9006035988670733,
+        "horizontalAccelerationMps2": 0.5517711916360138,
+        "momentMM": 0.053781152093437784,
+        "supportPointM": [
+          0.2339825128142362,
+          0,
+          0.35436542574660457
+        ],
+        "horizontalForceBW": 0.0562457891575957
+      },
+      {
+        "frame": 125,
+        "centerM": [
+          0.1683478113924539,
+          1.1027943887298375,
+          0.27558895596898497
+        ],
+        "single": true,
+        "verticalForceBW": 0.9115526989394119,
+        "horizontalAccelerationMps2": 0.42890201392175126,
+        "momentMM": 0.050971130313337616,
+        "supportPointM": [
+          0.20909376350879513,
+          0,
+          0.37589756244870626
+        ],
+        "horizontalForceBW": 0.043720898462971586
+      },
+      {
+        "frame": 126,
+        "centerM": [
+          0.17013076512785186,
+          1.1059392917933022,
+          0.27836599412980856
+        ],
+        "single": true,
+        "verticalForceBW": 0.9243726075570642,
+        "horizontalAccelerationMps2": 0.3890737247527147,
+        "momentMM": 0.06681640925447617,
+        "supportPointM": [
+          0.20973246755406774,
+          0,
+          0.3801652211286105
+        ],
+        "horizontalForceBW": 0.03966093014808508
+      },
+      {
+        "frame": 127,
+        "centerM": [
+          0.17182511978709258,
+          1.1088781102123593,
+          0.28108114018313435
+        ],
+        "single": true,
+        "verticalForceBW": 0.9374224297460362,
+        "horizontalAccelerationMps2": 0.36642845023138665,
+        "momentMM": 0.06834360261727099,
+        "supportPointM": [
+          0.21598081439732317,
+          0,
+          0.3791073862807303
+        ],
+        "horizontalForceBW": 0.03735254334672647
+      },
+      {
+        "frame": 128,
+        "centerM": [
+          0.1734367032733028,
+          1.1116464047524748,
+          0.28373704724850135
+        ],
+        "single": true,
+        "verticalForceBW": 0.9497310928736326,
+        "horizontalAccelerationMps2": 0.3527665414212262,
+        "momentMM": 0.062123613548368685,
+        "supportPointM": [
+          0.22216488329360495,
+          0,
+          0.37747464810902515
+        ],
+        "horizontalForceBW": 0.03595989209186811
+      },
+      {
+        "frame": 129,
+        "centerM": [
+          0.17497107322556443,
+          1.114277716520671,
+          0.2863326198409045
+        ],
+        "single": true,
+        "verticalForceBW": 0.9606717755258255,
+        "horizontalAccelerationMps2": 0.3564324377867828,
+        "momentMM": 0.0742614848250043,
+        "supportPointM": [
+          0.22815227493320694,
+          0,
+          0.375297260384564
+        ],
+        "horizontalForceBW": 0.036333581833515066
+      },
+      {
+        "frame": 130,
+        "centerM": [
+          0.176431234620097,
+          1.1168018588771744,
+          0.28886264951516066
+        ],
+        "single": true,
+        "verticalForceBW": 0.9697552689080796,
+        "horizontalAccelerationMps2": 0.38084964419511513,
+        "momentMM": 0.07109005843984496,
+        "supportPointM": [
+          0.2338225501908916,
+          0,
+          0.37263815309068726
+        ],
+        "horizontalForceBW": 0.03882259369980786
+      },
+      {
+        "frame": 131,
+        "centerM": [
+          0.1778141842847418,
+          1.119243584341453,
+          0.2913203590359873
+        ],
+        "single": true,
+        "verticalForceBW": 0.9766370675649757,
+        "horizontalAccelerationMps2": 0.40624631162443875,
+        "momentMM": 0.0646650124467239,
+        "supportPointM": [
+          0.23907475809238768,
+          0,
+          0.36958817386877757
+        ],
+        "horizontalForceBW": 0.0414114486875065
+      },
+      {
+        "frame": 132,
+        "centerM": [
+          0.17911534261552634,
+          1.1216216458148462,
+          0.2937003225470465
+        ],
+        "single": true,
+        "verticalForceBW": 0.9810759965789284,
+        "horizontalAccelerationMps2": 0.4271165198809042,
+        "momentMM": 0.08228253830906176,
+        "supportPointM": [
+          0.2438328533179956,
+          0,
+          0.3662593099836916
+        ],
+        "horizontalForceBW": 0.04353889091548463
+      },
+      {
+        "frame": 133,
+        "centerM": [
+          0.18032873016999373,
+          1.1239481393789164,
+          0.2960004577070265
+        ],
+        "single": true,
+        "verticalForceBW": 0.9829497362207922,
+        "horizontalAccelerationMps2": 0.4376197211774339,
+        "momentMM": 0.3368864060353893,
+        "supportPointM": [
+          0.24804857520562942,
+          0,
+          0.36277613119014085
+        ],
+        "horizontalForceBW": 0.044609553636843415
+      },
+      {
+        "frame": 134,
+        "centerM": [
+          0.18144934283741737,
+          1.1262281709741886,
+          0.29822204412265885
+        ],
+        "single": true,
+        "verticalForceBW": 0.9822682313007072,
+        "horizontalAccelerationMps2": 0.43156766769956595,
+        "momentMM": 0.39905933984988057,
+        "supportPointM": [
+          0.25170143848453647,
+          0,
+          0.3592670103682444
+        ],
+        "horizontalForceBW": 0.043992626676816096
+      },
+      {
+        "frame": 135,
+        "centerM": [
+          0.18247673021946986,
+          1.1284598834997557,
+          0.3003682631817216
+        ],
+        "single": true,
+        "verticalForceBW": 0.9791417167397957,
+        "horizontalAccelerationMps2": 0.40813184385255946,
+        "momentMM": 0.06963849955759788,
+        "supportPointM": [
+          0.25426809107378445,
+          0,
+          0.3558401571041682
+        ],
+        "horizontalForceBW": 0.04160365380760035
+      },
+      {
+        "frame": 136,
+        "centerM": [
+          0.18341694146043963,
+          1.1306347572034379,
+          0.30244200419244377
+        ],
+        "single": true,
+        "verticalForceBW": 0.9738799942230539,
+        "horizontalAccelerationMps2": 0.39658413975198664,
+        "momentMM": 0.0923888903552376,
+        "supportPointM": [
+          0.2563156953849723,
+          0,
+          0.3526839435790357
+        ],
+        "horizontalForceBW": 0.04042651781365817
+      },
+      {
+        "frame": 137,
+        "centerM": [
+          0.18427988609665566,
+          1.1327384538913787,
+          0.30443722389683614
+        ],
+        "single": true,
+        "verticalForceBW": 0.966802120250273,
+        "horizontalAccelerationMps2": 0.41444450692783597,
+        "momentMM": 0.09449892286774084,
+        "supportPointM": [
+          0.25833084948879076,
+          0,
+          0.34984298925893037
+        ],
+        "horizontalForceBW": 0.042247146475824254
+      },
+      {
+        "frame": 138,
+        "centerM": [
+          0.18507729324242966,
+          1.1347516863570009,
+          0.30633779556032886
+        ],
+        "single": true,
+        "verticalForceBW": 0.9583882867051452,
+        "horizontalAccelerationMps2": 0.5109831920932436,
+        "momentMM": 0.11281542434849856,
+        "supportPointM": [
+          0.2608546533571415,
+          0,
+          0.3472578573002191
+        ],
+        "horizontalForceBW": 0.052087991039066625
+      },
+      {
+        "frame": 139,
+        "centerM": [
+          0.1858211534728853,
+          1.1366515269038946,
+          0.3081069152259211
+        ],
+        "single": true,
+        "verticalForceBW": 0.9491206899214124,
+        "horizontalAccelerationMps2": 0.6757123000306416,
+        "momentMM": 0.321623300001795,
+        "supportPointM": [
+          0.2623073546339974,
+          0,
+          0.34513234708800467
+        ],
+        "horizontalForceBW": 0.06887994903472391
+      },
+      {
+        "frame": 140,
+        "centerM": [
+          0.18652481106522614,
+          1.138412721330824,
+          0.30969269303879715
+        ],
+        "single": true,
+        "verticalForceBW": 0.939571185917753,
+        "horizontalAccelerationMps2": 0.9004823569009603,
+        "momentMM": 0.07365720793366622,
+        "supportPointM": [
+          0.263221628059117,
+          0,
+          0.34347661082020353
+        ],
+        "horizontalForceBW": 0.0917922891846035
+      },
+      {
+        "frame": 141,
+        "centerM": [
+          0.18719933360950136,
+          1.1400092472393795,
+          0.31103003945079727
+        ],
+        "single": true,
+        "verticalForceBW": 0.9303233910665889,
+        "horizontalAccelerationMps2": 1.118013090599556,
+        "momentMM": 0.05193692880607307,
+        "supportPointM": [
+          0.2638570365771985,
+          0,
+          0.34226009896050186
+        ],
+        "horizontalForceBW": 0.1139666759020954
+      },
+      {
+        "frame": 142,
+        "centerM": [
+          0.18784423375835668,
+          1.1414159043885919,
+          0.3120582426511274
+        ],
+        "single": true,
+        "verticalForceBW": 0.9218970941007016,
+        "horizontalAccelerationMps2": 1.2932037123057845,
+        "momentMM": 0.0761004627006997,
+        "supportPointM": [
+          0.2642630752174266,
+          0,
+          0.3414511099454963
+        ],
+        "horizontalForceBW": 0.1318250471259719
+      },
+      {
+        "frame": 143,
+        "centerM": [
+          0.18844962982418217,
+          1.1426097311192283,
+          0.3127294013539221
+        ],
+        "single": true,
+        "verticalForceBW": 0.9146572650432261,
+        "horizontalAccelerationMps2": 1.406452055166336,
+        "momentMM": 0.17741863911941755,
+        "supportPointM": [
+          0.2644879437518998,
+          0,
+          0.3409916772670519
+        ],
+        "horizontalForceBW": 0.14336922071012598
+      },
+      {
+        "frame": 144,
+        "centerM": [
+          0.1889989727057972,
+          1.1435709988971077,
+          0.3130139209703682
+        ],
+        "single": true,
+        "verticalForceBW": 0.9089528131354805,
+        "horizontalAccelerationMps2": 1.4676631263659738,
+        "momentMM": 0.13606114800054814,
+        "supportPointM": [
+          0.26458152006132785,
+          0,
+          0.3407978869748189
+        ],
+        "horizontalForceBW": 0.14960888138287196
+      },
+      {
+        "frame": 145,
+        "centerM": [
+          0.18947246434414702,
+          1.1442841630907812,
+          0.31289787474045855
+        ],
+        "single": true,
+        "verticalForceBW": 0.9049847007502488,
+        "horizontalAccelerationMps2": 1.4620698798609209,
+        "momentMM": 0.14274422611185764,
+        "supportPointM": [
+          0.26459950036016894,
+          0,
+          0.34076053680449475
+        ],
+        "horizontalForceBW": 0.14903872373709692
+      },
+      {
+        "frame": 146,
+        "centerM": [
+          0.189846374244661,
+          1.1447384105939993,
+          0.3123880957604017
+        ],
+        "single": true,
+        "verticalForceBW": 0.903005797128152,
+        "horizontalAccelerationMps2": 1.4321611014819078,
+        "momentMM": 0.07666850396041032,
+        "supportPointM": [
+          0.26459954594504637,
+          0,
+          0.3407604333440351
+        ],
+        "horizontalForceBW": 0.14598991860162158
+      },
+      {
+        "frame": 147,
+        "centerM": [
+          0.19009640250577753,
+          1.1449283488943913,
+          0.31150027431797406
+        ],
+        "single": true,
+        "verticalForceBW": 0.9029609421608681,
+        "horizontalAccelerationMps2": 1.3724569441912808,
+        "momentMM": 0.11389018537543949,
+        "supportPointM": [
+          0.2645995248489089,
+          0,
+          0.34076042709487914
+        ],
+        "horizontalForceBW": 0.13990386790940681
+      },
+      {
+        "frame": 148,
+        "centerM": [
+          0.1902031088400909,
+          1.1448538557621715,
+          0.3102591806455579
+        ],
+        "single": true,
+        "verticalForceBW": 0.9046719313188326,
+        "horizontalAccelerationMps2": 1.3200428129561308,
+        "momentMM": 0.11674379095514448,
+        "supportPointM": [
+          0.2645995452369935,
+          0,
+          0.3407604233672067
+        ],
+        "horizontalForceBW": 0.13456093913925898
+      },
+      {
+        "frame": 149,
+        "centerM": [
+          0.19015623911599946,
+          1.1445195936427957,
+          0.3086851191668476
+        ],
+        "single": true,
+        "verticalForceBW": 0.907977450207502,
+        "horizontalAccelerationMps2": 1.2624415384452918,
+        "momentMM": 0.13885072665936446,
+        "supportPointM": [
+          0.2645995387486136,
+          0,
+          0.3407604274725653
+        ],
+        "horizontalForceBW": 0.12868924958667602
+      },
+      {
+        "frame": 150,
+        "centerM": [
+          0.18994653640934736,
+          1.1439345700752346,
+          0.3068004765822419
+        ],
+        "single": true,
+        "verticalForceBW": 0.9125024074749813,
+        "horizontalAccelerationMps2": 1.2108710351461982,
+        "momentMM": 0.1299823582661066,
+        "supportPointM": [
+          0.2645995473273188,
+          0,
+          0.3407604389983286
+        ],
+        "horizontalForceBW": 0.12343231754803242
+      },
+      {
+        "frame": 151,
+        "centerM": [
+          0.189564782391858,
+          1.1431111155680442,
+          0.3046268154325088
+        ],
+        "single": true,
+        "verticalForceBW": 0.9177499996047647,
+        "horizontalAccelerationMps2": 1.1767142731959332,
+        "momentMM": 0.142614344275942,
+        "supportPointM": [
+          0.26459953846025547,
+          0,
+          0.3407604262272515
+        ],
+        "horizontalForceBW": 0.11995048656431531
+      },
+      {
+        "frame": 152,
+        "centerM": [
+          0.18901516732707724,
+          1.1420635298097763,
+          0.30217268423689336
+        ],
+        "single": true,
+        "verticalForceBW": 0.9232502636511924,
+        "horizontalAccelerationMps2": 1.1611817725146678,
+        "momentMM": 0.12225675103026766,
+        "supportPointM": [
+          0.26459953816865434,
+          0,
+          0.3407604398089126
+        ],
+        "horizontalForceBW": 0.11836715316153595
+      },
+      {
+        "frame": 153,
+        "centerM": [
+          0.18830919896621467,
+          1.1408068010199575,
+          0.29943643167213074
+        ],
+        "single": true,
+        "verticalForceBW": 0.9284910528278856,
+        "horizontalAccelerationMps2": 1.1615619190243764,
+        "momentMM": 0.13363949086097368,
+        "supportPointM": [
+          0.2645995472427863,
+          0,
+          0.340760437516372
+        ],
+        "horizontalForceBW": 0.11840590407995681
+      },
+      {
+        "frame": 154,
+        "centerM": [
+          0.18746052945013764,
+          1.1393552103490951,
+          0.29641079470588366
+        ],
+        "single": true,
+        "verticalForceBW": 0.9329413720032622,
+        "horizontalAccelerationMps2": 1.1723444081332275,
+        "momentMM": 0.09011957146823812,
+        "supportPointM": [
+          0.264274708641038,
+          0,
+          0.3393533901726635
+        ],
+        "horizontalForceBW": 0.11950503650695489
+      },
+      {
+        "frame": 155,
+        "centerM": [
+          0.1864838998936397,
+          1.137720884916942,
+          0.29308569998291306
+        ],
+        "single": true,
+        "verticalForceBW": 0.9360663006246306,
+        "horizontalAccelerationMps2": 1.1516881496739513,
+        "momentMM": 0.1008822200999813,
+        "supportPointM": [
+          0.26355078973756746,
+          0,
+          0.3362177753249338
+        ],
+        "horizontalForceBW": 0.1173994036364884
+      },
+      {
+        "frame": 156,
+        "centerM": [
+          0.18538847720603158,
+          1.1359123401539903,
+          0.28946356526356676
+        ],
+        "single": true,
+        "verticalForceBW": 0.937457013095819,
+        "horizontalAccelerationMps2": 1.09934160024965,
+        "momentMM": 0.11197990676815749,
+        "supportPointM": [
+          0.2628599518323413,
+          0,
+          0.3332254181645777
+        ],
+        "horizontalForceBW": 0.11206336393982162
+      },
+      {
+        "frame": 157,
+        "centerM": [
+          0.1841819966696891,
+          1.133933365751725,
+          0.2855569685611296
+        ],
+        "single": true,
+        "verticalForceBW": 0.9369477127480351,
+        "horizontalAccelerationMps2": 1.0193057543947135,
+        "momentMM": 0.11175021475712586,
+        "supportPointM": [
+          0.26243647090480327,
+          0,
+          0.33140009788280317
+        ],
+        "horizontalForceBW": 0.1039047659933449
+      },
+      {
+        "frame": 158,
+        "centerM": [
+          0.18286986258359167,
+          1.1317825738666982,
+          0.28138768218818605
+        ],
+        "single": true,
+        "verticalForceBW": 0.934396517990669,
+        "horizontalAccelerationMps2": 0.916589704391373,
+        "momentMM": 0.13061554407981707,
+        "supportPointM": [
+          0.2620641504079099,
+          0,
+          0.3300285240955112
+        ],
+        "horizontalForceBW": 0.09343422063112874
+      },
+      {
+        "frame": 159,
+        "centerM": [
+          0.18145472335493917,
+          1.1294530124931963,
+          0.27698555401874464
+        ],
+        "single": true,
+        "verticalForceBW": 0.9296461785449307,
+        "horizontalAccelerationMps2": 0.7970190506451356,
+        "momentMM": 0.14172118799639197,
+        "supportPointM": [
+          0.26127347547890156,
+          0,
+          0.32737962831234585
+        ],
+        "horizontalForceBW": 0.08124557091183848
+      },
+      {
+        "frame": 160,
+        "centerM": [
+          0.17993725535803878,
+          1.126931736956228,
+          0.27238709906444664
+        ],
+        "single": true,
+        "verticalForceBW": 0.9229169348968895,
+        "horizontalAccelerationMps2": 0.6684356394774815,
+        "momentMM": 0.15409400358109596,
+        "supportPointM": [
+          0.25981495842338087,
+          0,
+          0.3222222465153388
+        ],
+        "horizontalForceBW": 0.06813818954918262
+      },
+      {
+        "frame": 161,
+        "centerM": [
+          0.1783169403024233,
+          1.1242004100668541,
+          0.2676340534575564
+        ],
+        "single": true,
+        "verticalForceBW": 0.9145758283606268,
+        "horizontalAccelerationMps2": 0.5451320511797718,
+        "momentMM": 0.1803178150754332,
+        "supportPointM": [
+          0.2578378579491001,
+          0,
+          0.3143128989297348
+        ],
+        "horizontalForceBW": 0.05556901643015003
+      },
+      {
+        "frame": 162,
+        "centerM": [
+          0.17659190947627457,
+          1.121236302309764,
+          0.2627716263596249
+        ],
+        "single": true,
+        "verticalForceBW": 0.9052170596174179,
+        "horizontalAccelerationMps2": 0.45829603878545616,
+        "momentMM": 0.19114691257298705,
+        "supportPointM": [
+          0.255752684474562,
+          0,
+          0.30368379061098283
+        ],
+        "horizontalForceBW": 0.046717231272727436
+      },
+      {
+        "frame": 163,
+        "centerM": [
+          0.17475586587049205,
+          1.118013911040131,
+          0.25784688885263973
+        ],
+        "single": true,
+        "verticalForceBW": 0.8955756115420739,
+        "horizontalAccelerationMps2": 0.422069864749789,
+        "momentMM": 0.20692548699172295,
+        "supportPointM": [
+          0.2543529737034325,
+          0,
+          0.29194511141786506
+        ],
+        "horizontalForceBW": 0.043024451044830686
+      },
+      {
+        "frame": 164,
+        "centerM": [
+          0.17280394090128684,
+          1.1145069633119495,
+          0.2529043437853335
+        ],
+        "single": true,
+        "verticalForceBW": 0.8866029920632966,
+        "horizontalAccelerationMps2": 0.4315696171744119,
+        "momentMM": 0.21115426777182852,
+        "supportPointM": [
+          0.2543140392323685,
+          0,
+          0.28100102983095643
+        ],
+        "horizontalForceBW": 0.043992825400041985
+      },
+      {
+        "frame": 165,
+        "centerM": [
+          0.17073365372145666,
+          1.1106910087371409,
+          0.2479808173720288
+        ],
+        "single": true,
+        "verticalForceBW": 0.8793371068283156,
+        "horizontalAccelerationMps2": 0.44768342791526416,
+        "momentMM": 0.18813013964340472,
+        "supportPointM": [
+          0.25594275989619303,
+          0,
+          0.2760183175338799
+        ],
+        "horizontalForceBW": 0.04563541568962937
+      },
+      {
+        "frame": 166,
+        "centerM": [
+          0.16854587969133944,
+          1.1065462477784391,
+          0.24309805100080498
+        ],
+        "single": true,
+        "verticalForceBW": 0.8750560215008073,
+        "horizontalAccelerationMps2": 0.4522749715815561,
+        "momentMM": 0.17298502088515488,
+        "supportPointM": [
+          0.25800387505652983,
+          0,
+          0.28298506815085556
+        ],
+        "horizontalForceBW": 0.046103462954287064
+      },
+      {
+        "frame": 167,
+        "centerM": [
+          0.1662380164493075,
+          1.1020610144783274,
+          0.2382521894350014
+        ],
+        "single": true,
+        "verticalForceBW": 0.880331062345643,
+        "horizontalAccelerationMps2": 0.4694159279694922,
+        "momentMM": 0.10235132155435928,
+        "supportPointM": [
+          0.26150467386259457,
+          0,
+          0.2769549748326599
+        ],
+        "horizontalForceBW": 0.04785075718343448
+      },
+      {
+        "frame": 168,
+        "centerM": [
+          0.16379998697989176,
+          1.0972496833231071,
+          0.23339863570379765
+        ],
+        "single": true,
+        "verticalForceBW": 0.889474126495326,
+        "horizontalAccelerationMps2": 0.631012648240609,
+        "momentMM": 0.8910823253047935,
+        "supportPointM": [
+          0.2646971822148826,
+          0,
+          0.2799645492306979
+        ],
+        "horizontalForceBW": 0.06432340960658603
+      },
+      {
+        "frame": 169,
+        "centerM": [
+          0.16122642882093616,
+          1.092137169162587,
+          0.22843392665176485
+        ],
+        "single": true,
+        "verticalForceBW": 0.9011393793768342,
+        "horizontalAccelerationMps2": 0.7881244386599159,
+        "momentMM": 0.2712853624874169,
+        "supportPointM": [
+          0.26722976217170535,
+          0,
+          0.28598380077505603
+        ],
+        "horizontalForceBW": 0.08033888263607705
+      },
+      {
+        "frame": 170,
+        "centerM": [
+          0.15851489481514103,
+          1.0867552598108683,
+          0.22329924658773806
+        ],
+        "single": true,
+        "verticalForceBW": 0.9146107402480266,
+        "horizontalAccelerationMps2": 0.8720390658735718,
+        "momentMM": 0.2876576622971743,
+        "supportPointM": [
+          0.26928180263242546,
+          0,
+          0.29254639737268767
+        ],
+        "horizontalForceBW": 0.08889287113899814
+      },
+      {
+        "frame": 171,
+        "centerM": [
+          0.15565164245480947,
+          1.0811406647263258,
+          0.21797573219694452
+        ],
+        "single": true,
+        "verticalForceBW": 0.9301265132216394,
+        "horizontalAccelerationMps2": 0.9376319915768015,
+        "momentMM": 0.2967450314267742,
+        "supportPointM": [
+          0.27037267307345936,
+          0,
+          0.29930913131588543
+        ],
+        "horizontalForceBW": 0.09557920403433247
+      },
+      {
+        "frame": 172,
+        "centerM": [
+          0.15260502238718368,
+          1.0753356643903125,
+          0.212467252345734
+        ],
+        "single": true,
+        "verticalForceBW": 0.9475969310284612,
+        "horizontalAccelerationMps2": 0.907038826193373,
+        "momentMM": 0.34969526413208846,
+        "supportPointM": [
+          0.25739340146324785,
+          0,
+          0.2965696726029717
+        ],
+        "horizontalForceBW": 0.09246063467822353
+      },
+      {
+        "frame": 173,
+        "centerM": [
+          0.14935586990031183,
+          1.0693878656913514,
+          0.20680889902513747
+        ],
+        "single": true,
+        "verticalForceBW": 0.9677173121567858,
+        "horizontalAccelerationMps2": 0.8630706326973214,
+        "momentMM": 0.3837635012053483,
+        "supportPointM": [
+          0.23925848036263211,
+          0,
+          0.28529939817432226
+        ],
+        "horizontalForceBW": 0.08797865776731105
+      },
+      {
+        "frame": 174,
+        "centerM": [
+          0.14588668408530325,
+          1.0633520966680174,
+          0.20105535386920792
+        ],
+        "single": true,
+        "verticalForceBW": 0.9915738447899362,
+        "horizontalAccelerationMps2": 0.890688287442987,
+        "momentMM": 0.368648475891003,
+        "supportPointM": [
+          0.2242033892303684,
+          0,
+          0.270365593085962
+        ],
+        "horizontalForceBW": 0.09079391309306697
+      },
+      {
+        "frame": 175,
+        "centerM": [
+          0.14217302005077315,
+          1.057293366371736,
+          0.19526381138178894
+        ],
+        "single": true,
+        "verticalForceBW": 1.0201437492596954,
+        "horizontalAccelerationMps2": 1.0209857444099613,
+        "momentMM": 0.5538665189975549,
+        "supportPointM": [
+          0.21878315908497473,
+          0,
+          0.2606146321799018
+        ],
+        "horizontalForceBW": 0.10407601879816118
+      },
+      {
+        "frame": 176,
+        "centerM": [
+          0.13817574891151288,
+          1.0512895277921874,
+          0.1894721064984369
+        ],
+        "single": true,
+        "verticalForceBW": 1.053765800919788,
+        "horizontalAccelerationMps2": 1.2146116080479485,
+        "momentMM": 0.4909520799479799,
+        "supportPointM": [
+          0.22328106013425442,
+          0,
+          0.26245351007844797
+        ],
+        "horizontalForceBW": 0.12381361957675316
+      },
+      {
+        "frame": 177,
+        "centerM": [
+          0.1338410909987677,
+          1.0454322010201458,
+          0.18368229983163478
+        ],
+        "single": true,
+        "verticalForceBW": 1.0909229014615403,
+        "horizontalAccelerationMps2": 1.3547336771602907,
+        "momentMM": 0.5327662069704053,
+        "supportPointM": [
+          0.2272939165886945,
+          0,
+          0.26452781785833507
+        ],
+        "horizontalForceBW": 0.1380972147971754
+      },
+      {
+        "frame": 178,
+        "centerM": [
+          0.1291301224234033,
+          1.039822639154586,
+          0.1778942811608855
+        ],
+        "single": true,
+        "verticalForceBW": 1.1294432765549887,
+        "horizontalAccelerationMps2": 1.4214460428839297,
+        "momentMM": 0.5858852135853927,
+        "supportPointM": [
+          0.23077688744564503,
+          0,
+          0.2667063984558534
+        ],
+        "horizontalForceBW": 0.14489765982506927
+      },
+      {
+        "frame": 179,
+        "centerM": [
+          0.12402431841147304,
+          1.0345658102176387,
+          0.17210335751192954
+        ],
+        "single": true,
+        "verticalForceBW": 1.166225188744825,
+        "horizontalAccelerationMps2": 1.4193532786900473,
+        "momentMM": 0.6337366623753089,
+        "supportPointM": [
+          0.23371555797251298,
+          0,
+          0.2688603777664022
+        ],
+        "horizontalForceBW": 0.14468433014169696
+      },
+      {
+        "frame": 180,
+        "centerM": [
+          0.11852432547851323,
+          1.0297619449200213,
+          0.16630469908633377
+        ],
+        "single": true,
+        "verticalForceBW": 1.1980716863392467,
+        "horizontalAccelerationMps2": 1.422505762749267,
+        "momentMM": 0.6812484060542354,
+        "supportPointM": [
+          0.2361213089755965,
+          0,
+          0.27087387229443366
+        ],
+        "horizontalForceBW": 0.145005684276174
+      },
+      {
+        "frame": 181,
+        "centerM": [
+          0.1126292190287476,
+          1.0254978249676778,
+          0.16050142380030552
+        ],
+        "single": true,
+        "verticalForceBW": 1.2225226353163232,
+        "horizontalAccelerationMps2": 1.4418827334418614,
+        "momentMM": 0.730009393983638,
+        "supportPointM": [
+          0.23802515052265483,
+          0,
+          0.2726523263513401
+        ],
+        "horizontalForceBW": 0.14698091064646904
+      },
+      {
+        "frame": 182,
+        "centerM": [
+          0.10633420123237436,
+          1.0218400791965725,
+          0.1546760222047468
+        ],
+        "single": true,
+        "verticalForceBW": 1.2381972874050857,
+        "horizontalAccelerationMps2": 1.4793453281925595,
+        "momentMM": 0.779974979450399,
+        "supportPointM": [
+          0.23947115004588174,
+          0,
+          0.27412841661451326
+        ],
+        "horizontalForceBW": 0.15079972764450147
+      },
+      {
+        "frame": 183,
+        "centerM": [
+          0.09963490869371336,
+          1.018831421033645,
+          0.14877696745114335
+        ],
+        "single": true,
+        "verticalForceBW": 1.2456203264068972,
+        "horizontalAccelerationMps2": 1.619461424316868,
+        "momentMM": 0.8429184939369757,
+        "supportPointM": [
+          0.24051131046905191,
+          0,
+          0.27526555271029834
+        ],
+        "horizontalForceBW": 0.165082713997642
+      },
+      {
+        "frame": 184,
+        "centerM": [
+          0.09251797111389778,
+          1.016492078260177,
+          0.1427107660611405
+        ],
+        "single": true,
+        "verticalForceBW": 1.2460230996974129,
+        "horizontalAccelerationMps2": 1.9572212236856306,
+        "momentMM": 0.8682115594547752,
+        "supportPointM": [
+          0.24120249103351382,
+          0,
+          0.2760595788960595
+        ],
+        "horizontalForceBW": 0.19951286683849445
+      },
+      {
+        "frame": 185,
+        "centerM": [
+          0.08494852637297644,
+          1.0148231484333838,
+          0.13634320587507173
+        ],
+        "single": true,
+        "verticalForceBW": 1.2405556272611933,
+        "horizontalAccelerationMps2": 2.362220462812895,
+        "momentMM": 1.1548508684516454,
+        "supportPointM": [
+          0.24160621406165195,
+          0,
+          0.2765385988134918
+        ],
+        "horizontalForceBW": 0.24079719294728794
+      },
+      {
+        "frame": 186,
+        "centerM": [
+          0.07687920188860094,
+          1.0138097326908775,
+          0.12955057816964385
+        ],
+        "single": true,
+        "verticalForceBW": 1.2298380439439511,
+        "horizontalAccelerationMps2": 2.4063687767698134,
+        "momentMM": 0.9271393041899225,
+        "supportPointM": [
+          0.23070472078730586,
+          0,
+          0.27794321500742486
+        ],
+        "horizontalForceBW": 0.24529753076144886
+      },
+      {
+        "frame": 187,
+        "centerM": [
+          0.06833267954126335,
+          1.0134226256181191,
+          0.12228988147360526
+        ],
+        "single": false,
+        "verticalForceBW": 1.2128201993146064,
+        "horizontalAccelerationMps2": 0.9079352987045591,
+        "momentMM": 1.2961677701933993,
+        "supportPointM": [
+          0.11921412376375021,
+          0,
+          0.1776160423039817
+        ],
+        "horizontalForceBW": 0.09255201821657075
+      },
+      {
+        "frame": 188,
+        "centerM": [
+          0.059618689101060954,
+          1.0136154535884925,
+          0.11484060741569964
+        ],
+        "single": false,
+        "verticalForceBW": 1.1910877732860023,
+        "horizontalAccelerationMps2": 0.3871321021476754,
+        "momentMM": 1.1377662174045313,
+        "supportPointM": [
+          0.015702362397809227,
+          0,
+          0.09387514625016102
+        ],
+        "horizontalForceBW": 0.039463007354503095
+      },
+      {
+        "frame": 189,
+        "centerM": [
+          0.051001796438932205,
+          1.0143289957410704,
+          0.10743755199335894
+        ],
+        "single": false,
+        "verticalForceBW": 1.165091166182967,
+        "horizontalAccelerationMps2": 1.4070976337416892,
+        "momentMM": 1.2316946983014672,
+        "supportPointM": [
+          -0.07259076517463706,
+          0,
+          0.02244582967633449
+        ],
+        "horizontalForceBW": 0.1434350289237196
+      },
+      {
+        "frame": 190,
+        "centerM": [
+          0.04269496724210869,
+          1.015492411321497,
+          0.10027247249803839
+        ],
+        "single": false,
+        "verticalForceBW": 1.1362044503312516,
+        "horizontalAccelerationMps2": 2.1754533816895942,
+        "momentMM": 1.3107705045366964,
+        "supportPointM": [
+          -0.14400299360015464,
+          0,
+          -0.03532678275687778
+        ],
+        "horizontalForceBW": 0.22175875450454577
+      },
+      {
+        "frame": 191,
+        "centerM": [
+          0.0348554719579592,
+          1.017026984029076,
+          0.09349049686299743
+        ],
+        "single": false,
+        "verticalForceBW": 1.105719720374631,
+        "horizontalAccelerationMps2": 2.657091879415271,
+        "momentMM": 1.3716139954605735,
+        "supportPointM": [
+          -0.19522704241045732,
+          0,
+          -0.07676711426388472
+        ],
+        "horizontalForceBW": 0.27085544132673506
+      },
+      {
+        "frame": 192,
+        "centerM": [
+          0.027579958675411288,
+          1.0188496429746758,
+          0.08718463883843035
+        ],
+        "single": false,
+        "verticalForceBW": 1.0749058235437696,
+        "horizontalAccelerationMps2": 2.8171267394917217,
+        "momentMM": 1.5407949868110584,
+        "supportPointM": [
+          -0.2215513050611213,
+          0,
+          -0.09799399814540925
+        ],
+        "horizontalForceBW": 0.28716888272086866
+      },
+      {
+        "frame": 193,
+        "centerM": [
+          0.02089790470338188,
+          1.0208764202894323,
+          0.08138884688259534
+        ],
+        "single": false,
+        "verticalForceBW": 1.0446791937363802,
+        "horizontalAccelerationMps2": 2.7390586104528554,
+        "momentMM": 1.5957554964327523,
+        "supportPointM": [
+          -0.22107069363550044,
+          0,
+          -0.11016093306956506
+        ],
+        "horizontalForceBW": 0.2792108675283237
+      },
+      {
+        "frame": 194,
+        "centerM": [
+          0.014774584150392556,
+          1.023024948407121,
+          0.07610949379206196
+        ],
+        "single": false,
+        "verticalForceBW": 1.016413897811332,
+        "horizontalAccelerationMps2": 2.653117198136161,
+        "momentMM": 1.6765936065558136,
+        "supportPointM": [
+          -0.22594328302208974,
+          0,
+          -0.11284008514346497
+        ],
+        "horizontalForceBW": 0.27045027503936403
+      },
+      {
+        "frame": 195,
+        "centerM": [
+          0.009197404788052694,
+          1.0252182043963451,
+          0.07132497895554897
+        ],
+        "single": false,
+        "verticalForceBW": 0.9908881777375106,
+        "horizontalAccelerationMps2": 2.5687316577893573,
+        "momentMM": 1.7682901282850696,
+        "supportPointM": [
+          -0.22924780850007476,
+          0,
+          -0.11465704985042313
+        ],
+        "horizontalForceBW": 0.26184828315895586
+      },
+      {
+        "frame": 196,
+        "centerM": [
+          0.004159665579298874,
+          1.0273866306699038,
+          0.0670075173919303
+        ],
+        "single": false,
+        "verticalForceBW": 0.9689185935839996,
+        "horizontalAccelerationMps2": 2.4812801608228905,
+        "momentMM": 1.8769517276630379,
+        "supportPointM": [
+          -0.23011770248079114,
+          0,
+          -0.11513533203326623
+        ],
+        "horizontalForceBW": 0.25293375747430075
+      },
+      {
+        "frame": 197,
+        "centerM": [
+          -0.00034362200163937274,
+          1.0294703601109791,
+          0.06312527924599973
+        ],
+        "single": false,
+        "verticalForceBW": 0.9509540107654331,
+        "horizontalAccelerationMps2": 2.3979214550431736,
+        "momentMM": 1.9805183084340185,
+        "supportPointM": [
+          -0.22936555684977059,
+          0,
+          -0.11472179296872556
+        ],
+        "horizontalForceBW": 0.24443643782295346
+      },
+      {
+        "frame": 198,
+        "centerM": [
+          -0.004326951103106694,
+          1.0314204392313902,
+          0.05965935603610378
+        ],
+        "single": false,
+        "verticalForceBW": 0.9372201673639649,
+        "horizontalAccelerationMps2": 2.3104960080246464,
+        "momentMM": 2.0984627401662865,
+        "supportPointM": [
+          -0.2274525521240583,
+          0,
+          -0.11366995256857607
+        ],
+        "horizontalForceBW": 0.23552456758661022
+      },
+      {
+        "frame": 199,
+        "centerM": [
+          -0.0078114474850028036,
+          1.0331994433078677,
+          0.05659726306981906
+        ],
+        "single": false,
+        "verticalForceBW": 0.9276749397449114,
+        "horizontalAccelerationMps2": 2.214351668158274,
+        "momentMM": 2.219292786142468,
+        "supportPointM": [
+          -0.22308542130060482,
+          0,
+          -0.11126874490729206
+        ],
+        "horizontalForceBW": 0.22572392132092495
+      },
+      {
+        "frame": 200,
+        "centerM": [
+          -0.010820732779806738,
+          1.034781361595151,
+          0.05392570766323191
+        ],
+        "single": false,
+        "verticalForceBW": 0.922067673794758,
+        "horizontalAccelerationMps2": 2.1110725146627947,
+        "momentMM": 2.3348754947981467,
+        "supportPointM": [
+          -0.21677207284093955,
+          0,
+          -0.10779741257204628
+        ],
+        "horizontalForceBW": 0.21519597499111057
+      },
+      {
+        "frame": 201,
+        "centerM": [
+          -0.013379208122232816,
+          1.0361509142935241,
+          0.051629180174903214
+        ],
+        "single": false,
+        "verticalForceBW": 0.9199094220436335,
+        "horizontalAccelerationMps2": 2.0060055791911555,
+        "momentMM": 2.4683209819610363,
+        "supportPointM": [
+          -0.2086154006466382,
+          0,
+          -0.10331255042701451
+        ],
+        "horizontalForceBW": 0.20448578788900668
+      },
+      {
+        "frame": 202,
+        "centerM": [
+          -0.015511932634451135,
+          1.0373022201669668,
+          0.04969214477641314
+        ],
+        "single": false,
+        "verticalForceBW": 0.920591136067554,
+        "horizontalAccelerationMps2": 1.905371801798197,
+        "momentMM": 2.6057012130179764,
+        "supportPointM": [
+          -0.19928845699899905,
+          0,
+          -0.09818423590079808
+        ],
+        "horizontalForceBW": 0.19422750273172243
+      },
+      {
+        "frame": 203,
+        "centerM": [
+          -0.017243822517994327,
+          1.0382371368861933,
+          0.04810073674240087
+        ],
+        "single": false,
+        "verticalForceBW": 0.9233556346453947,
+        "horizontalAccelerationMps2": 1.8140163947313728,
+        "momentMM": 2.747899945788554,
+        "supportPointM": [
+          -0.1898329169866066,
+          0,
+          -0.09298520604323052
+        ],
+        "horizontalForceBW": 0.1849150249471328
+      },
+      {
+        "frame": 204,
+        "centerM": [
+          -0.018598259061131515,
+          1.038963197709828,
+          0.04684315138241706
+        ],
+        "single": false,
+        "verticalForceBW": 0.9274052480356427,
+        "horizontalAccelerationMps2": 1.735919224040938,
+        "momentMM": 2.891605780926369,
+        "supportPointM": [
+          -0.18130325012561355,
+          0,
+          -0.08829526989525575
+        ],
+        "horizontalForceBW": 0.17695404934158387
+      },
+      {
+        "frame": 205,
+        "centerM": [
+          -0.019595510035695332,
+          1.0394914378343603,
+          0.045909502901673886
+        ],
+        "single": false,
+        "verticalForceBW": 0.9318836047394882,
+        "horizontalAccelerationMps2": 1.6746539710013544,
+        "momentMM": 3.0539332511983375,
+        "supportPointM": [
+          -0.17449752493170134,
+          0,
+          -0.08455322181687067
+        ],
+        "horizontalForceBW": 0.17070886554549994
+      },
+      {
+        "frame": 206,
+        "centerM": [
+          -0.020251404426264497,
+          1.0398340607818075,
+          0.04529187603106524
+        ],
+        "single": false,
+        "verticalForceBW": 0.9358521998594568,
+        "horizontalAccelerationMps2": 1.6323937014085974,
+        "momentMM": 3.2161436360632476,
+        "supportPointM": [
+          -0.169821317214811,
+          0,
+          -0.08198204806488384
+        ],
+        "horizontalForceBW": 0.16640098893054
+      },
+      {
+        "frame": 207,
+        "centerM": [
+          -0.020576653318524245,
+          1.0400018809738718,
+          0.04498454552193641
+        ],
+        "single": false,
+        "verticalForceBW": 0.9383692278296707,
+        "horizontalAccelerationMps2": 1.6111179057838088,
+        "momentMM": 3.398765243205944,
+        "supportPointM": [
+          -0.16749039775932317,
+          0,
+          -0.08070041833946637
+        ],
+        "horizontalForceBW": 0.16423220242444533
+      },
+      {
+        "frame": 208,
+        "centerM": [
+          -0.020576592688661036,
+          1.0400017573117715,
+          0.044984557295249694
+        ],
+        "single": false
+      }
+    ]
+  },
+  "maxima": {
+    "lengthError": {
+      "value": 5.551115123125783e-13,
+      "frame": 59,
+      "joint": "RightHand"
+    },
+    "positionError": {
+      "value": 0.0000468641162370884,
+      "frame": 43,
+      "joint": "RightHandIndex2"
+    },
+    "floor": {
+      "value": 0.000009986072140086813,
+      "frame": 205,
+      "joint": "LeftFoot"
+    },
+    "lift": {
+      "value": 0.7567252189375068,
+      "frame": 74,
+      "joint": "LeftFoot"
+    },
+    "slide": {
+      "value": 0.10328426419965898,
+      "frame": 47,
+      "joint": "LeftFoot"
+    },
+    "drift": {
+      "value": 0.00004204041976314731,
+      "frame": 179,
+      "joint": "LeftToeBase"
+    },
+    "subfloor": {
+      "value": 0.04461940913618136,
+      "frame": 26.5,
+      "joint": "LeftFoot"
+    },
+    "subdrift": {
+      "value": 0.36259292641041446,
+      "frame": 28.5,
+      "joint": "RightToeBase"
+    },
+    "speed": {
+      "value": 8.249059033666683,
+      "frame": 140,
+      "joint": "RightToeBase"
+    },
+    "acceleration": {
+      "value": 85.45070029319736,
+      "frame": 141,
+      "joint": "RightToeBase"
+    },
+    "jerk": {
+      "value": 2018.3846448780648,
+      "frame": 32,
+      "joint": "RightForeArm"
+    },
+    "angular": {
+      "value": 10.535628527877172,
+      "frame": 57,
+      "joint": "LeftArm"
+    },
+    "angularChange": {
+      "value": 3.6667416548413536,
+      "frame": 80,
+      "joint": "LeftUpperLid"
+    },
+    "collision": {
+      "value": 0,
+      "frame": 0,
+      "joint": ""
+    },
+    "loopPosition": {
+      "value": 0,
+      "frame": 0,
+      "joint": ""
+    },
+    "loopRotation": {
+      "value": 0.0000024148365394514667,
+      "frame": 0,
+      "joint": "LeftHandMiddle2"
+    }
+  },
+  "joints": [
+    {
+      "joint": "Hips",
+      "velocity": {
+        "value": 0.7323571655910248,
+        "frame": 103,
+        "joint": "Hips"
+      },
+      "acceleration": {
+        "value": 7.442265527369362,
+        "frame": 36,
+        "joint": "Hips"
+      },
+      "jerk": {
+        "value": 162.95876075210418,
+        "frame": 33,
+        "joint": "Hips"
+      },
+      "angularSpeed": {
+        "value": 299.1034500047192,
+        "frame": 63,
+        "joint": "Hips"
+      },
+      "rms": {
+        "velocity": 0.41581085930395406,
+        "acceleration": 3.0559757252015625,
+        "jerk": 47.779964811932025
+      }
+    },
+    {
+      "joint": "Spine",
+      "velocity": {
+        "value": 0.7504394975227803,
+        "frame": 32,
+        "joint": "Spine"
+      },
+      "acceleration": {
+        "value": 8.243307099714059,
+        "frame": 36,
+        "joint": "Spine"
+      },
+      "jerk": {
+        "value": 177.97811397762354,
+        "frame": 33,
+        "joint": "Spine"
+      },
+      "angularSpeed": {
+        "value": 40.46342218184809,
+        "frame": 32,
+        "joint": "Spine"
+      },
+      "rms": {
+        "velocity": 0.40015928869301226,
+        "acceleration": 3.036174177584614,
+        "jerk": 48.04286016112669
+      }
+    },
+    {
+      "joint": "Spine1",
+      "velocity": {
+        "value": 0.7392641703522039,
+        "frame": 104,
+        "joint": "Spine1"
+      },
+      "acceleration": {
+        "value": 7.547654021852527,
+        "frame": 36,
+        "joint": "Spine1"
+      },
+      "jerk": {
+        "value": 162.66719906073914,
+        "frame": 33,
+        "joint": "Spine1"
+      },
+      "angularSpeed": {
+        "value": 46.8521830745454,
+        "frame": 32,
+        "joint": "Spine1"
+      },
+      "rms": {
+        "velocity": 0.3877393619293472,
+        "acceleration": 2.865044075112766,
+        "jerk": 44.38576505947063
+      }
+    },
+    {
+      "joint": "Spine2",
+      "velocity": {
+        "value": 0.7524074786550262,
+        "frame": 104,
+        "joint": "Spine2"
+      },
+      "acceleration": {
+        "value": 7.279985939737874,
+        "frame": 36,
+        "joint": "Spine2"
+      },
+      "jerk": {
+        "value": 158.87631524810254,
+        "frame": 33,
+        "joint": "Spine2"
+      },
+      "angularSpeed": {
+        "value": 59.629312777926785,
+        "frame": 32,
+        "joint": "Spine2"
+      },
+      "rms": {
+        "velocity": 0.37988623008074557,
+        "acceleration": 2.8193237287227695,
+        "jerk": 43.49204484903299
+      }
+    },
+    {
+      "joint": "Chest",
+      "velocity": {
+        "value": 0.8007566071384011,
+        "frame": 104,
+        "joint": "Chest"
+      },
+      "acceleration": {
+        "value": 5.959012532203296,
+        "frame": 36,
+        "joint": "Chest"
+      },
+      "jerk": {
+        "value": 138.19622136549225,
+        "frame": 33,
+        "joint": "Chest"
+      },
+      "angularSpeed": {
+        "value": 66.01765170748233,
+        "frame": 32,
+        "joint": "Chest"
+      },
+      "rms": {
+        "velocity": 0.3744027875871513,
+        "acceleration": 2.784511522964449,
+        "jerk": 42.2181467345196
+      }
+    },
+    {
+      "joint": "Neck",
+      "velocity": {
+        "value": 0.8432618896813693,
+        "frame": 188,
+        "joint": "Neck"
+      },
+      "acceleration": {
+        "value": 7.128939519080465,
+        "frame": 26,
+        "joint": "Neck"
+      },
+      "jerk": {
+        "value": 129.36461478616258,
+        "frame": 31,
+        "joint": "Neck"
+      },
+      "angularSpeed": {
+        "value": 201.07291775114456,
+        "frame": 30,
+        "joint": "Neck"
+      },
+      "rms": {
+        "velocity": 0.4756585037350098,
+        "acceleration": 3.3642613400787025,
+        "jerk": 47.26151632271805
+      }
+    },
+    {
+      "joint": "Head",
+      "velocity": {
+        "value": 0.9914441039132432,
+        "frame": 31,
+        "joint": "Head"
+      },
+      "acceleration": {
+        "value": 9.29071925734491,
+        "frame": 26,
+        "joint": "Head"
+      },
+      "jerk": {
+        "value": 175.53438746815027,
+        "frame": 31,
+        "joint": "Head"
+      },
+      "angularSpeed": {
+        "value": 171.28577835992093,
+        "frame": 30,
+        "joint": "Head"
+      },
+      "rms": {
+        "velocity": 0.5321987242466654,
+        "acceleration": 3.907693232084317,
+        "jerk": 58.003817934399784
+      }
+    },
+    {
+      "joint": "LeftShoulder",
+      "velocity": {
+        "value": 0.8143388106999189,
+        "frame": 188,
+        "joint": "LeftShoulder"
+      },
+      "acceleration": {
+        "value": 7.275127441491768,
+        "frame": 25,
+        "joint": "LeftShoulder"
+      },
+      "jerk": {
+        "value": 141.06249196903346,
+        "frame": 30,
+        "joint": "LeftShoulder"
+      },
+      "angularSpeed": {
+        "value": 188.47904610174047,
+        "frame": 66,
+        "joint": "LeftShoulder"
+      },
+      "rms": {
+        "velocity": 0.4599623695943149,
+        "acceleration": 3.2888021164451935,
+        "jerk": 47.214175724569124
+      }
+    },
+    {
+      "joint": "LeftArm",
+      "velocity": {
+        "value": 1.9729310920008838,
+        "frame": 65,
+        "joint": "LeftArm"
+      },
+      "acceleration": {
+        "value": 20.535705667696895,
+        "frame": 70,
+        "joint": "LeftArm"
+      },
+      "jerk": {
+        "value": 494.1609167443025,
+        "frame": 30,
+        "joint": "LeftArm"
+      },
+      "angularSpeed": {
+        "value": 632.1377116726303,
+        "frame": 57,
+        "joint": "LeftArm"
+      },
+      "rms": {
+        "velocity": 0.7720352102323886,
+        "acceleration": 7.967535169095408,
+        "jerk": 160.27834573309352
+      }
+    },
+    {
+      "joint": "LeftForeArm",
+      "velocity": {
+        "value": 3.453265190659342,
+        "frame": 67,
+        "joint": "LeftForeArm"
+      },
+      "acceleration": {
+        "value": 38.39371960803532,
+        "frame": 62,
+        "joint": "LeftForeArm"
+      },
+      "jerk": {
+        "value": 1158.0430385105105,
+        "frame": 82,
+        "joint": "LeftForeArm"
+      },
+      "angularSpeed": {
+        "value": 320.4005912497116,
+        "frame": 80,
+        "joint": "LeftForeArm"
+      },
+      "rms": {
+        "velocity": 1.1069030964188227,
+        "acceleration": 14.222447063944335,
+        "jerk": 317.4763924051948
+      }
+    },
+    {
+      "joint": "LeftForeArmTwist",
+      "velocity": {
+        "value": 3.3775552587251503,
+        "frame": 67,
+        "joint": "LeftForeArmTwist"
+      },
+      "acceleration": {
+        "value": 37.20661456714323,
+        "frame": 72,
+        "joint": "LeftForeArmTwist"
+      },
+      "jerk": {
+        "value": 721.2883543060519,
+        "frame": 69,
+        "joint": "LeftForeArmTwist"
+      },
+      "angularSpeed": {
+        "value": 116.56827363045686,
+        "frame": 65,
+        "joint": "LeftForeArmTwist"
+      },
+      "rms": {
+        "velocity": 0.9884828057603493,
+        "acceleration": 11.39624038810719,
+        "jerk": 227.1121817446113
+      }
+    },
+    {
+      "joint": "LeftHand",
+      "velocity": {
+        "value": 3.3909680467202246,
+        "frame": 67,
+        "joint": "LeftHand"
+      },
+      "acceleration": {
+        "value": 37.19576610056172,
+        "frame": 72,
+        "joint": "LeftHand"
+      },
+      "jerk": {
+        "value": 809.0099255259048,
+        "frame": 86,
+        "joint": "LeftHand"
+      },
+      "angularSpeed": {
+        "value": 44.83399234843446,
+        "frame": 65,
+        "joint": "LeftHand"
+      },
+      "rms": {
+        "velocity": 0.9773060678361226,
+        "acceleration": 10.157248955767017,
+        "jerk": 186.5224296794314
+      }
+    },
+    {
+      "joint": "LeftHandThumb1",
+      "velocity": {
+        "value": 3.3219593397001095,
+        "frame": 67,
+        "joint": "LeftHandThumb1"
+      },
+      "acceleration": {
+        "value": 36.74363139052587,
+        "frame": 72,
+        "joint": "LeftHandThumb1"
+      },
+      "jerk": {
+        "value": 833.5443472598715,
+        "frame": 86,
+        "joint": "LeftHandThumb1"
+      },
+      "angularSpeed": {
+        "value": 3.099395293456967,
+        "frame": 87,
+        "joint": "LeftHandThumb1"
+      },
+      "rms": {
+        "velocity": 0.9740358524714378,
+        "acceleration": 9.805844872502382,
+        "jerk": 185.27563725634437
+      }
+    },
+    {
+      "joint": "LeftHandThumb2",
+      "velocity": {
+        "value": 3.3296912127080884,
+        "frame": 67,
+        "joint": "LeftHandThumb2"
+      },
+      "acceleration": {
+        "value": 36.81353392473618,
+        "frame": 72,
+        "joint": "LeftHandThumb2"
+      },
+      "jerk": {
+        "value": 801.3386542440091,
+        "frame": 86,
+        "joint": "LeftHandThumb2"
+      },
+      "angularSpeed": {
+        "value": 15.4124805594564,
+        "frame": 87,
+        "joint": "LeftHandThumb2"
+      },
+      "rms": {
+        "velocity": 0.9776529681991422,
+        "acceleration": 9.954082161719557,
+        "jerk": 193.20402703477242
+      }
+    },
+    {
+      "joint": "LeftHandThumb3",
+      "velocity": {
+        "value": 3.4088683491594014,
+        "frame": 67,
+        "joint": "LeftHandThumb3"
+      },
+      "acceleration": {
+        "value": 40.92290945279404,
+        "frame": 61,
+        "joint": "LeftHandThumb3"
+      },
+      "jerk": {
+        "value": 789.3708462612146,
+        "frame": 86,
+        "joint": "LeftHandThumb3"
+      },
+      "angularSpeed": {
+        "value": 8.084499718151964,
+        "frame": 88,
+        "joint": "LeftHandThumb3"
+      },
+      "rms": {
+        "velocity": 1.0126694490239176,
+        "acceleration": 10.560436583658298,
+        "jerk": 211.41474277342547
+      }
+    },
+    {
+      "joint": "LeftHandIndex1",
+      "velocity": {
+        "value": 3.3776233841822543,
+        "frame": 66,
+        "joint": "LeftHandIndex1"
+      },
+      "acceleration": {
+        "value": 37.72923626398077,
+        "frame": 61,
+        "joint": "LeftHandIndex1"
+      },
+      "jerk": {
+        "value": 901.8129260764366,
+        "frame": 86,
+        "joint": "LeftHandIndex1"
+      },
+      "angularSpeed": {
+        "value": 8.371503915351044,
+        "frame": 86,
+        "joint": "LeftHandIndex1"
+      },
+      "rms": {
+        "velocity": 1.035391175720122,
+        "acceleration": 10.437575304472514,
+        "jerk": 211.5053251650871
+      }
+    },
+    {
+      "joint": "LeftHandIndex2",
+      "velocity": {
+        "value": 3.4417991453138357,
+        "frame": 66,
+        "joint": "LeftHandIndex2"
+      },
+      "acceleration": {
+        "value": 41.29025366741913,
+        "frame": 61,
+        "joint": "LeftHandIndex2"
+      },
+      "jerk": {
+        "value": 879.2202208384933,
+        "frame": 86,
+        "joint": "LeftHandIndex2"
+      },
+      "angularSpeed": {
+        "value": 9.888672078214391,
+        "frame": 86,
+        "joint": "LeftHandIndex2"
+      },
+      "rms": {
+        "velocity": 1.0499540983138687,
+        "acceleration": 10.756069274096708,
+        "jerk": 220.2708640574163
+      }
+    },
+    {
+      "joint": "LeftHandIndex3",
+      "velocity": {
+        "value": 3.4505384168913857,
+        "frame": 66,
+        "joint": "LeftHandIndex3"
+      },
+      "acceleration": {
+        "value": 41.54423950927721,
+        "frame": 61,
+        "joint": "LeftHandIndex3"
+      },
+      "jerk": {
+        "value": 837.6851760719668,
+        "frame": 86,
+        "joint": "LeftHandIndex3"
+      },
+      "angularSpeed": {
+        "value": 6.527244537690188,
+        "frame": 86,
+        "joint": "LeftHandIndex3"
+      },
+      "rms": {
+        "velocity": 1.033958434764307,
+        "acceleration": 10.675620410248273,
+        "jerk": 214.49535697298973
+      }
+    },
+    {
+      "joint": "LeftHandMiddle1",
+      "velocity": {
+        "value": 3.4952796606234884,
+        "frame": 66,
+        "joint": "LeftHandMiddle1"
+      },
+      "acceleration": {
+        "value": 38.909132189911546,
+        "frame": 61,
+        "joint": "LeftHandMiddle1"
+      },
+      "jerk": {
+        "value": 912.1172996146101,
+        "frame": 86,
+        "joint": "LeftHandMiddle1"
+      },
+      "angularSpeed": {
+        "value": 8.257547818321605,
+        "frame": 86,
+        "joint": "LeftHandMiddle1"
+      },
+      "rms": {
+        "velocity": 1.0516664201865575,
+        "acceleration": 10.727038644587314,
+        "jerk": 212.3732212035633
+      }
+    },
+    {
+      "joint": "LeftHandMiddle2",
+      "velocity": {
+        "value": 3.5627268653620456,
+        "frame": 66,
+        "joint": "LeftHandMiddle2"
+      },
+      "acceleration": {
+        "value": 43.255137857773974,
+        "frame": 61,
+        "joint": "LeftHandMiddle2"
+      },
+      "jerk": {
+        "value": 875.279219069734,
+        "frame": 86,
+        "joint": "LeftHandMiddle2"
+      },
+      "angularSpeed": {
+        "value": 9.367755081224622,
+        "frame": 86,
+        "joint": "LeftHandMiddle2"
+      },
+      "rms": {
+        "velocity": 1.063328427500366,
+        "acceleration": 11.03770469393781,
+        "jerk": 221.0190487239385
+      }
+    },
+    {
+      "joint": "LeftHandMiddle3",
+      "velocity": {
+        "value": 3.549112017030197,
+        "frame": 66,
+        "joint": "LeftHandMiddle3"
+      },
+      "acceleration": {
+        "value": 42.71180360846813,
+        "frame": 61,
+        "joint": "LeftHandMiddle3"
+      },
+      "jerk": {
+        "value": 830.7366304855652,
+        "frame": 86,
+        "joint": "LeftHandMiddle3"
+      },
+      "angularSpeed": {
+        "value": 6.061596274271534,
+        "frame": 86,
+        "joint": "LeftHandMiddle3"
+      },
+      "rms": {
+        "velocity": 1.0416591895370588,
+        "acceleration": 10.882682638621471,
+        "jerk": 212.97440919392042
+      }
+    },
+    {
+      "joint": "LeftHandRing1",
+      "velocity": {
+        "value": 3.5805409557941794,
+        "frame": 66,
+        "joint": "LeftHandRing1"
+      },
+      "acceleration": {
+        "value": 39.76741408882152,
+        "frame": 61,
+        "joint": "LeftHandRing1"
+      },
+      "jerk": {
+        "value": 909.996135395592,
+        "frame": 86,
+        "joint": "LeftHandRing1"
+      },
+      "angularSpeed": {
+        "value": 7.752957807509629,
+        "frame": 86,
+        "joint": "LeftHandRing1"
+      },
+      "rms": {
+        "velocity": 1.0629466440407904,
+        "acceleration": 10.986207916172821,
+        "jerk": 213.51146222622333
+      }
+    },
+    {
+      "joint": "LeftHandRing2",
+      "velocity": {
+        "value": 3.639067032321974,
+        "frame": 66,
+        "joint": "LeftHandRing2"
+      },
+      "acceleration": {
+        "value": 43.628023000816775,
+        "frame": 61,
+        "joint": "LeftHandRing2"
+      },
+      "jerk": {
+        "value": 880.258550755233,
+        "frame": 86,
+        "joint": "LeftHandRing2"
+      },
+      "angularSpeed": {
+        "value": 8.673980369879434,
+        "frame": 86,
+        "joint": "LeftHandRing2"
+      },
+      "rms": {
+        "velocity": 1.0726761125993112,
+        "acceleration": 11.22618019574926,
+        "jerk": 220.5149401151956
+      }
+    },
+    {
+      "joint": "LeftHandRing3",
+      "velocity": {
+        "value": 3.6325013211153037,
+        "frame": 66,
+        "joint": "LeftHandRing3"
+      },
+      "acceleration": {
+        "value": 43.80175120226776,
+        "frame": 61,
+        "joint": "LeftHandRing3"
+      },
+      "jerk": {
+        "value": 836.6870976259772,
+        "frame": 86,
+        "joint": "LeftHandRing3"
+      },
+      "angularSpeed": {
+        "value": 5.482872255638474,
+        "frame": 86,
+        "joint": "LeftHandRing3"
+      },
+      "rms": {
+        "velocity": 1.0566807504184372,
+        "acceleration": 11.154250902301762,
+        "jerk": 215.5584850064475
+      }
+    },
+    {
+      "joint": "LeftHandPinky1",
+      "velocity": {
+        "value": 3.6649721532914574,
+        "frame": 66,
+        "joint": "LeftHandPinky1"
+      },
+      "acceleration": {
+        "value": 41.041108280906066,
+        "frame": 61,
+        "joint": "LeftHandPinky1"
+      },
+      "jerk": {
+        "value": 895.5865466034153,
+        "frame": 86,
+        "joint": "LeftHandPinky1"
+      },
+      "angularSpeed": {
+        "value": 7.9092265079154025,
+        "frame": 86,
+        "joint": "LeftHandPinky1"
+      },
+      "rms": {
+        "velocity": 1.0739368525880426,
+        "acceleration": 11.294230710932224,
+        "jerk": 215.7914636851387
+      }
+    },
+    {
+      "joint": "LeftHandPinky2",
+      "velocity": {
+        "value": 3.7043160208404915,
+        "frame": 66,
+        "joint": "LeftHandPinky2"
+      },
+      "acceleration": {
+        "value": 43.782826560832824,
+        "frame": 61,
+        "joint": "LeftHandPinky2"
+      },
+      "jerk": {
+        "value": 875.4281973976722,
+        "frame": 86,
+        "joint": "LeftHandPinky2"
+      },
+      "angularSpeed": {
+        "value": 8.84750198005231,
+        "frame": 86,
+        "joint": "LeftHandPinky2"
+      },
+      "rms": {
+        "velocity": 1.0798660477620028,
+        "acceleration": 11.434244446747922,
+        "jerk": 220.16588241414422
+      }
+    },
+    {
+      "joint": "LeftHandPinky3",
+      "velocity": {
+        "value": 3.701470563249775,
+        "frame": 66,
+        "joint": "LeftHandPinky3"
+      },
+      "acceleration": {
+        "value": 44.185227954741684,
+        "frame": 61,
+        "joint": "LeftHandPinky3"
+      },
+      "jerk": {
+        "value": 847.0801866977255,
+        "frame": 86,
+        "joint": "LeftHandPinky3"
+      },
+      "angularSpeed": {
+        "value": 5.457500161386905,
+        "frame": 86,
+        "joint": "LeftHandPinky3"
+      },
+      "rms": {
+        "velocity": 1.0711958702267488,
+        "acceleration": 11.410864137921788,
+        "jerk": 218.025607441305
+      }
+    },
+    {
+      "joint": "LeftUpLeg",
+      "velocity": {
+        "value": 0.7290023288936041,
+        "frame": 104,
+        "joint": "LeftUpLeg"
+      },
+      "acceleration": {
+        "value": 7.618668872822419,
+        "frame": 29,
+        "joint": "LeftUpLeg"
+      },
+      "jerk": {
+        "value": 206.6131836189804,
+        "frame": 33,
+        "joint": "LeftUpLeg"
+      },
+      "angularSpeed": {
+        "value": 256.53442642429957,
+        "frame": 29,
+        "joint": "LeftUpLeg"
+      },
+      "rms": {
+        "velocity": 0.3695164662243971,
+        "acceleration": 3.401116379595527,
+        "jerk": 60.18917177505544
+      }
+    },
+    {
+      "joint": "LeftLeg",
+      "velocity": {
+        "value": 0.7961327882975842,
+        "frame": 61,
+        "joint": "LeftLeg"
+      },
+      "acceleration": {
+        "value": 8.581834454579216,
+        "frame": 58,
+        "joint": "LeftLeg"
+      },
+      "jerk": {
+        "value": 173.85255666123606,
+        "frame": 71,
+        "joint": "LeftLeg"
+      },
+      "angularSpeed": {
+        "value": 134.16094067552953,
+        "frame": 33,
+        "joint": "LeftLeg"
+      },
+      "rms": {
+        "velocity": 0.4017080558021091,
+        "acceleration": 3.771143612231093,
+        "jerk": 64.25549391367065
+      }
+    },
+    {
+      "joint": "LeftFoot",
+      "velocity": {
+        "value": 0.714345317990218,
+        "frame": 173,
+        "joint": "LeftFoot"
+      },
+      "acceleration": {
+        "value": 4.344583486211652,
+        "frame": 182,
+        "joint": "LeftFoot"
+      },
+      "jerk": {
+        "value": 76.96950758627524,
+        "frame": 188,
+        "joint": "LeftFoot"
+      },
+      "angularSpeed": {
+        "value": 119.18268847623533,
+        "frame": 98,
+        "joint": "LeftFoot"
+      },
+      "rms": {
+        "velocity": 0.26947384645094,
+        "acceleration": 2.109264482208002,
+        "jerk": 29.736423021071978
+      }
+    },
+    {
+      "joint": "LeftToeBase",
+      "velocity": {
+        "value": 0.0000024675436580051934,
+        "frame": 69,
+        "joint": "LeftToeBase"
+      },
+      "acceleration": {
+        "value": 0.00027220888129729867,
+        "frame": 69,
+        "joint": "LeftToeBase"
+      },
+      "jerk": {
+        "value": 0.02742761317647377,
+        "frame": 69,
+        "joint": "LeftToeBase"
+      },
+      "angularSpeed": {
+        "value": 89.58312727235456,
+        "frame": 56,
+        "joint": "LeftToeBase"
+      },
+      "rms": {
+        "velocity": 0.0000010348124039451715,
+        "acceleration": 0.00010831239290452725,
+        "jerk": 0.01192561352052109
+      }
+    },
+    {
+      "joint": "RightShoulder",
+      "velocity": {
+        "value": 0.8152826949264983,
+        "frame": 188,
+        "joint": "RightShoulder"
+      },
+      "acceleration": {
+        "value": 6.6081529860216035,
+        "frame": 25,
+        "joint": "RightShoulder"
+      },
+      "jerk": {
+        "value": 110.59757749562569,
+        "frame": 188,
+        "joint": "RightShoulder"
+      },
+      "angularSpeed": {
+        "value": 192.26274788431533,
+        "frame": 31,
+        "joint": "RightShoulder"
+      },
+      "rms": {
+        "velocity": 0.45512474713435064,
+        "acceleration": 3.16572233305446,
+        "jerk": 43.752667014693834
+      }
+    },
+    {
+      "joint": "RightArm",
+      "velocity": {
+        "value": 2.4003891269316076,
+        "frame": 31,
+        "joint": "RightArm"
+      },
+      "acceleration": {
+        "value": 24.18257198233329,
+        "frame": 36,
+        "joint": "RightArm"
+      },
+      "jerk": {
+        "value": 652.6018413739904,
+        "frame": 33,
+        "joint": "RightArm"
+      },
+      "angularSpeed": {
+        "value": 530.7797647623044,
+        "frame": 32,
+        "joint": "RightArm"
+      },
+      "rms": {
+        "velocity": 0.7520697920798087,
+        "acceleration": 7.810450715236006,
+        "jerk": 159.405581701626
+      }
+    },
+    {
+      "joint": "RightForeArm",
+      "velocity": {
+        "value": 4.230827376905233,
+        "frame": 32,
+        "joint": "RightForeArm"
+      },
+      "acceleration": {
+        "value": 56.48933506657737,
+        "frame": 30,
+        "joint": "RightForeArm"
+      },
+      "jerk": {
+        "value": 2018.3846448780648,
+        "frame": 32,
+        "joint": "RightForeArm"
+      },
+      "angularSpeed": {
+        "value": 469.9107808620459,
+        "frame": 28,
+        "joint": "RightForeArm"
+      },
+      "rms": {
+        "velocity": 1.0264715714890065,
+        "acceleration": 12.657459375145528,
+        "jerk": 318.68522111193687
+      }
+    },
+    {
+      "joint": "RightForeArmTwist",
+      "velocity": {
+        "value": 3.8212834753479346,
+        "frame": 32,
+        "joint": "RightForeArmTwist"
+      },
+      "acceleration": {
+        "value": 40.44453699348208,
+        "frame": 29,
+        "joint": "RightForeArmTwist"
+      },
+      "jerk": {
+        "value": 1261.8020305921477,
+        "frame": 32,
+        "joint": "RightForeArmTwist"
+      },
+      "angularSpeed": {
+        "value": 240.86148250484155,
+        "frame": 48,
+        "joint": "RightForeArmTwist"
+      },
+      "rms": {
+        "velocity": 1.02318156969889,
+        "acceleration": 10.9836156522846,
+        "jerk": 215.05337311221894
+      }
+    },
+    {
+      "joint": "RightHand",
+      "velocity": {
+        "value": 3.606246233581272,
+        "frame": 31,
+        "joint": "RightHand"
+      },
+      "acceleration": {
+        "value": 46.552968230872885,
+        "frame": 27,
+        "joint": "RightHand"
+      },
+      "jerk": {
+        "value": 1028.514345275912,
+        "frame": 30,
+        "joint": "RightHand"
+      },
+      "angularSpeed": {
+        "value": 92.639064940446,
+        "frame": 48,
+        "joint": "RightHand"
+      },
+      "rms": {
+        "velocity": 1.2175003419396844,
+        "acceleration": 12.782642682096828,
+        "jerk": 238.01952866189345
+      }
+    },
+    {
+      "joint": "RightHandThumb1",
+      "velocity": {
+        "value": 3.440945997546898,
+        "frame": 30,
+        "joint": "RightHandThumb1"
+      },
+      "acceleration": {
+        "value": 51.408147162176995,
+        "frame": 27,
+        "joint": "RightHandThumb1"
+      },
+      "jerk": {
+        "value": 1311.621830884148,
+        "frame": 30,
+        "joint": "RightHandThumb1"
+      },
+      "angularSpeed": {
+        "value": 3.602920266812367,
+        "frame": 52,
+        "joint": "RightHandThumb1"
+      },
+      "rms": {
+        "velocity": 1.2725697114022065,
+        "acceleration": 13.579787989318229,
+        "jerk": 269.2695812476379
+      }
+    },
+    {
+      "joint": "RightHandThumb2",
+      "velocity": {
+        "value": 3.2099529512116183,
+        "frame": 30,
+        "joint": "RightHandThumb2"
+      },
+      "acceleration": {
+        "value": 49.66179378692016,
+        "frame": 27,
+        "joint": "RightHandThumb2"
+      },
+      "jerk": {
+        "value": 1378.994792429131,
+        "frame": 30,
+        "joint": "RightHandThumb2"
+      },
+      "angularSpeed": {
+        "value": 18.660150388376813,
+        "frame": 53,
+        "joint": "RightHandThumb2"
+      },
+      "rms": {
+        "velocity": 1.3056400839211522,
+        "acceleration": 13.984448991648378,
+        "jerk": 286.5387942181701
+      }
+    },
+    {
+      "joint": "RightHandThumb3",
+      "velocity": {
+        "value": 3.3723127739282823,
+        "frame": 29,
+        "joint": "RightHandThumb3"
+      },
+      "acceleration": {
+        "value": 52.18684186532301,
+        "frame": 26,
+        "joint": "RightHandThumb3"
+      },
+      "jerk": {
+        "value": 1576.8366052980637,
+        "frame": 30,
+        "joint": "RightHandThumb3"
+      },
+      "angularSpeed": {
+        "value": 10.058796548637247,
+        "frame": 53,
+        "joint": "RightHandThumb3"
+      },
+      "rms": {
+        "velocity": 1.407177019506341,
+        "acceleration": 15.219987997223477,
+        "jerk": 322.4646906700627
+      }
+    },
+    {
+      "joint": "RightHandIndex1",
+      "velocity": {
+        "value": 3.861567199395378,
+        "frame": 29,
+        "joint": "RightHandIndex1"
+      },
+      "acceleration": {
+        "value": 62.75953535332285,
+        "frame": 27,
+        "joint": "RightHandIndex1"
+      },
+      "jerk": {
+        "value": 1816.194524888131,
+        "frame": 30,
+        "joint": "RightHandIndex1"
+      },
+      "angularSpeed": {
+        "value": 9.374837093358554,
+        "frame": 51,
+        "joint": "RightHandIndex1"
+      },
+      "rms": {
+        "velocity": 1.4448477929842205,
+        "acceleration": 15.870868608102976,
+        "jerk": 338.9742772899182
+      }
+    },
+    {
+      "joint": "RightHandIndex2",
+      "velocity": {
+        "value": 3.926712437660677,
+        "frame": 29,
+        "joint": "RightHandIndex2"
+      },
+      "acceleration": {
+        "value": 62.517422694904404,
+        "frame": 27,
+        "joint": "RightHandIndex2"
+      },
+      "jerk": {
+        "value": 1890.9998711156775,
+        "frame": 30,
+        "joint": "RightHandIndex2"
+      },
+      "angularSpeed": {
+        "value": 11.07432606660143,
+        "frame": 51,
+        "joint": "RightHandIndex2"
+      },
+      "rms": {
+        "velocity": 1.502710586308433,
+        "acceleration": 16.51726103476133,
+        "jerk": 357.41535831992474
+      }
+    },
+    {
+      "joint": "RightHandIndex3",
+      "velocity": {
+        "value": 3.7400540051555287,
+        "frame": 29,
+        "joint": "RightHandIndex3"
+      },
+      "acceleration": {
+        "value": 58.00638168459483,
+        "frame": 27,
+        "joint": "RightHandIndex3"
+      },
+      "jerk": {
+        "value": 1746.405639983992,
+        "frame": 30,
+        "joint": "RightHandIndex3"
+      },
+      "angularSpeed": {
+        "value": 7.309856633144864,
+        "frame": 51,
+        "joint": "RightHandIndex3"
+      },
+      "rms": {
+        "velocity": 1.46797406543766,
+        "acceleration": 15.980394028428888,
+        "jerk": 340.48602905345115
+      }
+    },
+    {
+      "joint": "RightHandMiddle1",
+      "velocity": {
+        "value": 4.109382353552228,
+        "frame": 29,
+        "joint": "RightHandMiddle1"
+      },
+      "acceleration": {
+        "value": 64.08950476515669,
+        "frame": 27,
+        "joint": "RightHandMiddle1"
+      },
+      "jerk": {
+        "value": 1808.1865327354792,
+        "frame": 30,
+        "joint": "RightHandMiddle1"
+      },
+      "angularSpeed": {
+        "value": 9.389337483096531,
+        "frame": 52,
+        "joint": "RightHandMiddle1"
+      },
+      "rms": {
+        "velocity": 1.468488347739378,
+        "acceleration": 16.085920720632277,
+        "jerk": 336.9667021267489
+      }
+    },
+    {
+      "joint": "RightHandMiddle2",
+      "velocity": {
+        "value": 4.11895861260524,
+        "frame": 29,
+        "joint": "RightHandMiddle2"
+      },
+      "acceleration": {
+        "value": 62.68137776864199,
+        "frame": 27,
+        "joint": "RightHandMiddle2"
+      },
+      "jerk": {
+        "value": 1868.562262863918,
+        "frame": 30,
+        "joint": "RightHandMiddle2"
+      },
+      "angularSpeed": {
+        "value": 10.649886729107427,
+        "frame": 52,
+        "joint": "RightHandMiddle2"
+      },
+      "rms": {
+        "velocity": 1.530899202972006,
+        "acceleration": 16.744232653053675,
+        "jerk": 356.16635130677815
+      }
+    },
+    {
+      "joint": "RightHandMiddle3",
+      "velocity": {
+        "value": 3.857846222471501,
+        "frame": 29,
+        "joint": "RightHandMiddle3"
+      },
+      "acceleration": {
+        "value": 57.12173308180012,
+        "frame": 27,
+        "joint": "RightHandMiddle3"
+      },
+      "jerk": {
+        "value": 1670.5642244942092,
+        "frame": 30,
+        "joint": "RightHandMiddle3"
+      },
+      "angularSpeed": {
+        "value": 6.891197289829832,
+        "frame": 52,
+        "joint": "RightHandMiddle3"
+      },
+      "rms": {
+        "velocity": 1.4731475231498607,
+        "acceleration": 15.912766284408907,
+        "jerk": 330.8244098116899
+      }
+    },
+    {
+      "joint": "RightHandRing1",
+      "velocity": {
+        "value": 4.238854412953916,
+        "frame": 29,
+        "joint": "RightHandRing1"
+      },
+      "acceleration": {
+        "value": 63.869101033287826,
+        "frame": 27,
+        "joint": "RightHandRing1"
+      },
+      "jerk": {
+        "value": 1760.833155580175,
+        "frame": 30,
+        "joint": "RightHandRing1"
+      },
+      "angularSpeed": {
+        "value": 8.80538665912821,
+        "frame": 52,
+        "joint": "RightHandRing1"
+      },
+      "rms": {
+        "velocity": 1.4808463418533708,
+        "acceleration": 16.162277016647604,
+        "jerk": 332.50492904936704
+      }
+    },
+    {
+      "joint": "RightHandRing2",
+      "velocity": {
+        "value": 4.24972055954575,
+        "frame": 29,
+        "joint": "RightHandRing2"
+      },
+      "acceleration": {
+        "value": 62.87175121152594,
+        "frame": 27,
+        "joint": "RightHandRing2"
+      },
+      "jerk": {
+        "value": 1822.6971599832816,
+        "frame": 30,
+        "joint": "RightHandRing2"
+      },
+      "angularSpeed": {
+        "value": 9.846631829251411,
+        "frame": 52,
+        "joint": "RightHandRing2"
+      },
+      "rms": {
+        "velocity": 1.5372897650895943,
+        "acceleration": 16.756769584436245,
+        "jerk": 350.0552561188971
+      }
+    },
+    {
+      "joint": "RightHandRing3",
+      "velocity": {
+        "value": 4.017024318167146,
+        "frame": 29,
+        "joint": "RightHandRing3"
+      },
+      "acceleration": {
+        "value": 57.7616555228312,
+        "frame": 27,
+        "joint": "RightHandRing3"
+      },
+      "jerk": {
+        "value": 1655.5426701666333,
+        "frame": 30,
+        "joint": "RightHandRing3"
+      },
+      "angularSpeed": {
+        "value": 6.224136355661185,
+        "frame": 52,
+        "joint": "RightHandRing3"
+      },
+      "rms": {
+        "velocity": 1.495426098204023,
+        "acceleration": 16.11919779708121,
+        "jerk": 330.5816710843874
+      }
+    },
+    {
+      "joint": "RightHandPinky1",
+      "velocity": {
+        "value": 4.325263568439063,
+        "frame": 30,
+        "joint": "RightHandPinky1"
+      },
+      "acceleration": {
+        "value": 62.30614189248671,
+        "frame": 27,
+        "joint": "RightHandPinky1"
+      },
+      "jerk": {
+        "value": 1677.9387388529253,
+        "frame": 30,
+        "joint": "RightHandPinky1"
+      },
+      "angularSpeed": {
+        "value": 8.888046226669653,
+        "frame": 52,
+        "joint": "RightHandPinky1"
+      },
+      "rms": {
+        "velocity": 1.4918124455376993,
+        "acceleration": 16.187057561006647,
+        "jerk": 326.4554781888474
+      }
+    },
+    {
+      "joint": "RightHandPinky2",
+      "velocity": {
+        "value": 4.307461770411122,
+        "frame": 29,
+        "joint": "RightHandPinky2"
+      },
+      "acceleration": {
+        "value": 61.676790601355655,
+        "frame": 27,
+        "joint": "RightHandPinky2"
+      },
+      "jerk": {
+        "value": 1726.7119535012198,
+        "frame": 30,
+        "joint": "RightHandPinky2"
+      },
+      "angularSpeed": {
+        "value": 9.916174269067616,
+        "frame": 52,
+        "joint": "RightHandPinky2"
+      },
+      "rms": {
+        "velocity": 1.5313776279534907,
+        "acceleration": 16.6026028727295,
+        "jerk": 339.02249962193997
+      }
+    },
+    {
+      "joint": "RightHandPinky3",
+      "velocity": {
+        "value": 4.160785328009074,
+        "frame": 29,
+        "joint": "RightHandPinky3"
+      },
+      "acceleration": {
+        "value": 58.448086810990056,
+        "frame": 27,
+        "joint": "RightHandPinky3"
+      },
+      "jerk": {
+        "value": 1627.6914750770957,
+        "frame": 30,
+        "joint": "RightHandPinky3"
+      },
+      "angularSpeed": {
+        "value": 6.117869211442029,
+        "frame": 52,
+        "joint": "RightHandPinky3"
+      },
+      "rms": {
+        "velocity": 1.5093840588847676,
+        "acceleration": 16.24909902321405,
+        "jerk": 328.35733013112656
+      }
+    },
+    {
+      "joint": "RightUpLeg",
+      "velocity": {
+        "value": 1.1246568529137846,
+        "frame": 168,
+        "joint": "RightUpLeg"
+      },
+      "acceleration": {
+        "value": 9.749768367388533,
+        "frame": 35,
+        "joint": "RightUpLeg"
+      },
+      "jerk": {
+        "value": 159.7571654249122,
+        "frame": 65,
+        "joint": "RightUpLeg"
+      },
+      "angularSpeed": {
+        "value": 284.6669986963389,
+        "frame": 117,
+        "joint": "RightUpLeg"
+      },
+      "rms": {
+        "velocity": 0.5819629418989208,
+        "acceleration": 4.298150816402428,
+        "jerk": 66.63390527235957
+      }
+    },
+    {
+      "joint": "RightLeg",
+      "velocity": {
+        "value": 3.60050393487655,
+        "frame": 173,
+        "joint": "RightLeg"
+      },
+      "acceleration": {
+        "value": 23.967845163426897,
+        "frame": 182,
+        "joint": "RightLeg"
+      },
+      "jerk": {
+        "value": 509.9712546823607,
+        "frame": 169,
+        "joint": "RightLeg"
+      },
+      "angularSpeed": {
+        "value": 488.3529371878067,
+        "frame": 140,
+        "joint": "RightLeg"
+      },
+      "rms": {
+        "velocity": 1.2308744857437366,
+        "acceleration": 9.007465697709302,
+        "jerk": 160.70152642890218
+      }
+    },
+    {
+      "joint": "RightFoot",
+      "velocity": {
+        "value": 6.677929653593966,
+        "frame": 140,
+        "joint": "RightFoot"
+      },
+      "acceleration": {
+        "value": 67.41419695685416,
+        "frame": 141,
+        "joint": "RightFoot"
+      },
+      "jerk": {
+        "value": 1466.5738368287543,
+        "frame": 144,
+        "joint": "RightFoot"
+      },
+      "angularSpeed": {
+        "value": 315.0227625118919,
+        "frame": 118,
+        "joint": "RightFoot"
+      },
+      "rms": {
+        "velocity": 2.284106339416169,
+        "acceleration": 22.294209171419997,
+        "jerk": 396.0966486246646
+      }
+    },
+    {
+      "joint": "RightToeBase",
+      "velocity": {
+        "value": 8.249059033666683,
+        "frame": 140,
+        "joint": "RightToeBase"
+      },
+      "acceleration": {
+        "value": 85.45070029319736,
+        "frame": 141,
+        "joint": "RightToeBase"
+      },
+      "jerk": {
+        "value": 1855.6566957508658,
+        "frame": 144,
+        "joint": "RightToeBase"
+      },
+      "angularSpeed": {
+        "value": 160.08863582833885,
+        "frame": 176,
+        "joint": "RightToeBase"
+      },
+      "rms": {
+        "velocity": 2.6628044795964034,
+        "acceleration": 27.764843249274534,
+        "jerk": 493.2652164595845
+      }
+    },
+    {
+      "joint": "LeftEye",
+      "velocity": {
+        "value": 1.090342793149479,
+        "frame": 31,
+        "joint": "LeftEye"
+      },
+      "acceleration": {
+        "value": 10.185355813674816,
+        "frame": 26,
+        "joint": "LeftEye"
+      },
+      "jerk": {
+        "value": 191.46311947321394,
+        "frame": 31,
+        "joint": "LeftEye"
+      },
+      "angularSpeed": {
+        "value": 43.048618147289844,
+        "frame": 65,
+        "joint": "LeftEye"
+      },
+      "rms": {
+        "velocity": 0.5612148611309485,
+        "acceleration": 4.181930142862637,
+        "jerk": 62.187502148507264
+      }
+    },
+    {
+      "joint": "LeftUpperLid",
+      "velocity": {
+        "value": 1.090342793149479,
+        "frame": 31,
+        "joint": "LeftUpperLid"
+      },
+      "acceleration": {
+        "value": 10.185355813674816,
+        "frame": 26,
+        "joint": "LeftUpperLid"
+      },
+      "jerk": {
+        "value": 191.46311947321394,
+        "frame": 31,
+        "joint": "LeftUpperLid"
+      },
+      "angularSpeed": {
+        "value": 458.00041906871206,
+        "frame": 78,
+        "joint": "LeftUpperLid"
+      },
+      "rms": {
+        "velocity": 0.5612148611309485,
+        "acceleration": 4.181930142862637,
+        "jerk": 62.187502148507264
+      }
+    },
+    {
+      "joint": "LeftLowerLid",
+      "velocity": {
+        "value": 1.090342793149479,
+        "frame": 31,
+        "joint": "LeftLowerLid"
+      },
+      "acceleration": {
+        "value": 10.185355813674816,
+        "frame": 26,
+        "joint": "LeftLowerLid"
+      },
+      "jerk": {
+        "value": 191.46311947321394,
+        "frame": 31,
+        "joint": "LeftLowerLid"
+      },
+      "angularSpeed": {
+        "value": 106.86679213196926,
+        "frame": 78,
+        "joint": "LeftLowerLid"
+      },
+      "rms": {
+        "velocity": 0.5612148611309485,
+        "acceleration": 4.181930142862637,
+        "jerk": 62.187502148507264
+      }
+    },
+    {
+      "joint": "RightEye",
+      "velocity": {
+        "value": 1.0573684808435353,
+        "frame": 31,
+        "joint": "RightEye"
+      },
+      "acceleration": {
+        "value": 9.791980988287008,
+        "frame": 26,
+        "joint": "RightEye"
+      },
+      "jerk": {
+        "value": 179.60391817818325,
+        "frame": 31,
+        "joint": "RightEye"
+      },
+      "angularSpeed": {
+        "value": 43.048614609918594,
+        "frame": 65,
+        "joint": "RightEye"
+      },
+      "rms": {
+        "velocity": 0.5551306331571898,
+        "acceleration": 4.088064287838059,
+        "jerk": 60.72041675514412
+      }
+    },
+    {
+      "joint": "RightUpperLid",
+      "velocity": {
+        "value": 1.0573684808435353,
+        "frame": 31,
+        "joint": "RightUpperLid"
+      },
+      "acceleration": {
+        "value": 9.791980988287008,
+        "frame": 26,
+        "joint": "RightUpperLid"
+      },
+      "jerk": {
+        "value": 179.60391817818325,
+        "frame": 31,
+        "joint": "RightUpperLid"
+      },
+      "angularSpeed": {
+        "value": 458.00041906871206,
+        "frame": 78,
+        "joint": "RightUpperLid"
+      },
+      "rms": {
+        "velocity": 0.5551306331571898,
+        "acceleration": 4.088064287838059,
+        "jerk": 60.72041675514412
+      }
+    },
+    {
+      "joint": "RightLowerLid",
+      "velocity": {
+        "value": 1.0573684808435353,
+        "frame": 31,
+        "joint": "RightLowerLid"
+      },
+      "acceleration": {
+        "value": 9.791980988287008,
+        "frame": 26,
+        "joint": "RightLowerLid"
+      },
+      "jerk": {
+        "value": 179.60391817818325,
+        "frame": 31,
+        "joint": "RightLowerLid"
+      },
+      "angularSpeed": {
+        "value": 106.86679213196926,
+        "frame": 78,
+        "joint": "RightLowerLid"
+      },
+      "rms": {
+        "velocity": 0.5551306331571898,
+        "acceleration": 4.088064287838059,
+        "jerk": 60.72041675514412
+      }
+    }
+  ],
+  "examples": []
+}
