@@ -118,7 +118,11 @@ print(len(track), track[clip["highlight"]])
 
 ## GLB
 
-Each binary glTF 2.0 contains the complete mesh, embedded textures, inverse bind matrices and exactly one animation. It has 62 tracks, one `Hips.translation` plus a rotation per joint. Sampling uses a shared float32 time accessor. The animation extras carry the Pivot metadata and contact states. Standard glTF players can ignore the extras. The bind-only asset contains no animation.
+The character GLB for each motion contains the complete mesh, embedded textures, inverse bind matrices and exactly one animation. It has 62 tracks, one `Hips.translation` plus a rotation per joint. Sampling uses a shared float32 time accessor. The animation extras carry the Pivot metadata and contact states. Standard glTF players can ignore the extras. The bind-only asset contains no animation.
+
+The **Motion only** GLB retains the 61 rest nodes, one skin with inverse bind matrices, the animation tracks and the Pivot metadata. It omits all visual assets. The skin deliberately has no mesh reference. Some importers ignore an unused skin, so use the separate Godot library export if you already have a matching skeleton in Godot.
+
+**Godot library** writes a Godot 4 AnimationLibrary with the 62 tracks at 60 Hz. Its paths are relative to the AnimationPlayer root and use `Skeleton3D:Hips`, `Skeleton3D:Spine` and the other bone names in the hierarchy. It has no character, rest pose or dependency on an external scene. Different rigs need rest-pose alignment and retargeting.
 
 ```ts
 import { AnimationMixer, LoopOnce } from 'three'

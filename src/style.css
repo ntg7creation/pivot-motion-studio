@@ -185,7 +185,9 @@ header {
   border: 1px solid var(--border);
   padding: 7px;
   border-radius: 12px;
-  width: 245px;
+  width: min(260px, calc(100vw - 24px));
+  max-height: calc(100dvh - 80px);
+  overflow-y: auto;
 }
 .menu h4,
 .pre,

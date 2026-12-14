@@ -46,10 +46,12 @@ function pack(name: string) {
 pack('character/athlete.glb')
 pack('character/skeleton.json')
 pack('motions/index.json')
+pack('reports/index.json')
+const reports: { id: string; frameCount: number }[] = JSON.parse(asset('reports/index.json').toString())
 const manifest = JSON.parse(asset('motions/index.json').toString())
-for (const { id } of manifest) {
+for (const { id, frameCount } of manifest) {
   for (const ext of ['glb', 'bvh', 'json']) pack('motions/' + id + '.' + ext)
-  pack('reports/' + id + '.json')
+  if (reports.some((r) => r.id === id && r.frameCount === frameCount)) pack('reports/' + id + '.json')
   const path = 'thumbnails/' + id + '.webp'
   images[path] = 'data:image/webp;base64,' + asset(path).toString('base64')
 }

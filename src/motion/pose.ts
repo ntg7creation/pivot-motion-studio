@@ -21,6 +21,7 @@ import { arm, leg, sign, type ArmBlend } from '../solver/limbs'
 import { direct, kick, other, type State, type Score } from './director'
 import { centerOfMass, planar } from '../solver/mass'
 import { pulse, ramp } from './curves'
+import { isLegMove } from './leg-styles'
 
 const posture = ([pitch, yaw, roll]: V) => compose(rx(pitch), rz(roll), ry(yaw))
 
@@ -71,7 +72,7 @@ function solveArm(b: Body, state: State, side: Side) {
   goal[2] += 0.166 * Math.sin(g * Math.PI)
   let pole: V = [s * (0.19 + a.spread), mix(-0.05, -1, g), mix(-1, -0.32, g)]
   let roll = 8 * g + a.roll
-  let blend: ArmBlend | undefined
+  let blend: ArmBlend | undefined = a.shape
   if (a.strike) {
     const { kind, reach: q, travel, fan, load } = a.strike
     if (kind === 'Straight') {
@@ -163,7 +164,10 @@ export function refitLegs(b: Body, state: State) {
  * foot leaves the ground. Retain some excursion for dynamic counterbalance.
  * Re-solve the whole chain so neither planted foot moves with the pelvis. */
 export function balance(r: Rig, state: State, score: Score) {
-  const action = score.actions?.find((a) => kick(a.kind) && a.t >= 0 && a.t <= 1)
+  const action =
+    score.solo && isLegMove(score.solo.kind)
+      ? score.solo
+      : score.actions?.find((a) => kick(a.kind) && a.t >= 0 && a.t <= 1)
   const step = score.turn?.phase ?? score.transition
   const firstSupport = score.turn && score.turn.degrees > 0 ? 'Right' : 'Left'
   const support = action ? other(action.side) : (step ?? 0) < 0.48 ? firstSupport : other(firstSupport)

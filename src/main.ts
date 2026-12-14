@@ -34,6 +34,8 @@ import {
 } from 'lucide'
 import { Rig, type Clip, type ClipInfo, type Skeleton } from './core/rig'
 import { decodeFile, encodeFile, type Format } from './io/motion'
+import { encodeMotionGLB } from './io/glb'
+import { encodeGodot } from './io/godot'
 import { Player } from './playback/player'
 import { Stage } from './view/stage'
 import { cameraFor } from './view/framing'
@@ -94,10 +96,13 @@ createIcons({
 
 async function main() {
   const scene = get<HTMLCanvasElement>('scene')
-  const [skeleton, clips, base] = await Promise.all([
+  const [skeleton, clips, base, reports] = await Promise.all([
     file('character/skeleton.json').then((r) => r.json() as Promise<Skeleton>),
     file('motions/index.json').then((r) => r.json() as Promise<ClipInfo[]>),
     file('character/athlete.glb').then(async (r) => new Uint8Array(await r.arrayBuffer())),
+    file('reports/index.json')
+      .then((r) => r.json() as Promise<{ id: string; frameCount: number }[]>)
+      .catch(() => []),
   ])
   const rig = new Rig(skeleton),
     stage = new Stage(scene, rig)
@@ -245,7 +250,7 @@ async function main() {
     get('duration').textContent = c.duration.toFixed(2) + 's'
     timeline.max = frame.max = get('last').textContent = String(player.last)
     const reportLink = get<HTMLAnchorElement>('report-link')
-    reportLink.hidden = imports.has(c.id)
+    reportLink.hidden = !reports.some((r) => r.id === c.id && r.frameCount === c.frameCount)
     reportLink.href = asset('reports/' + c.id + '.json')
     reportLink.download = c.id + '-evaluation.json'
     for (const btn of buttons('.clip')) btn.setAttribute('aria-current', String(btn.dataset.id === c.id))
@@ -311,10 +316,22 @@ async function main() {
   })
   for (const b of buttons('[data-format]'))
     b.onclick = () => {
-      const type = b.dataset.format! as Format
-      const name = player.clip.id + '.' + type
-      const bytes = imports.has(player.clip.id) ? encodeFile(player.clip, type, base) : undefined
-      void download('motions/' + name, name, bytes).catch(report)
+      const type = b.dataset.format as Format | 'motion' | 'godot'
+      const clip = player.clip
+      const name = clip.id + '.' + (type === 'motion' ? 'motion.glb' : type === 'godot' ? 'tres' : type)
+      try {
+        const bytes =
+          type === 'motion'
+            ? encodeMotionGLB(clip)
+            : type === 'godot'
+              ? encodeGodot([clip])
+              : imports.has(clip.id)
+                ? encodeFile(clip, type, base)
+                : undefined
+        void download('motions/' + name, name, bytes).catch(report)
+      } catch (e) {
+        report(e)
+      }
       menuOpen(false)
     }
   get('report-link').onclick = (event) => {

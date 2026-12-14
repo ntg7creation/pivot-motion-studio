@@ -4,6 +4,8 @@ import { sign, type Flight, type Plant } from '../solver/limbs'
 import { arc, crest, pulse, ramp, wave } from './curves'
 import { kickCue } from './kicks'
 import { turnCue, type Turn } from './footwork'
+import { soloCue, type Solo } from './solo'
+import type { ArmBlend } from '../solver/limbs'
 
 export const strikes = ['Straight', 'Hook', 'Uppercut', 'Front kick', 'Side kick', 'Roundhouse'] as const
 export type Strike = (typeof strikes)[number]
@@ -18,6 +20,7 @@ export interface ArmCue {
   lift: number
   guardOffset: V
   spread: number
+  shape?: ArmBlend
   roll: number
   strike?: { kind: Strike; reach: number; travel: number; load: number; fan: number }
   sweep?: number
@@ -48,6 +51,7 @@ export interface Score {
   cycle?: number
   transition?: number
   actions?: Action[]
+  solo?: Solo
   blink?: number
   look?: number
   turn?: Turn
@@ -155,6 +159,7 @@ export function direct(rig: Rig, score: Score): State {
     }
   }
   if (score.turn) turnCue(state, score.turn)
+  if (score.solo) soloCue(state, score.solo)
   for (const action of score.actions ?? []) {
     if (action.t < 0 || action.t > 1) continue
     if (kick(action.kind)) kickCue(state, action, rig)

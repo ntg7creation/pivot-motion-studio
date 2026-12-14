@@ -11,7 +11,7 @@ const closures: Record<string, number[]> = {
   'turn-left-cross': [177],
   'turn-right-kick': [66, 222],
   'rising-turn': [80],
-  'shadow-flow': [31, 228, 493],
+  'shadow-flow': [31, 354],
 }
 export function expression(states: State[], id: string) {
   for (const [frame, s] of states.entries()) {

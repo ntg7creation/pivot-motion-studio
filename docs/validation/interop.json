@@ -224,6 +224,470 @@
     "numWarnings": 0
   },
   {
+    "id": "inward-crescent-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.858783649480959e-7,
+      "maxDegrees": 0.00001527276728333139,
+      "checks": 7869
+    },
+    "bvh": {
+      "maxM": 3.7302508949634026e-7,
+      "maxDegrees": 0.00001527276728333139,
+      "checks": 7869
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "inward-crescent-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.6269445709069986e-7,
+      "maxDegrees": 0.00001546249837520016,
+      "checks": 8296
+    },
+    "bvh": {
+      "maxM": 3.79498840701603e-7,
+      "maxDegrees": 0.00001546249837520016,
+      "checks": 8296
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "outward-crescent-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 2.831783147684352e-7,
+      "maxDegrees": 0.000010933637455190003,
+      "checks": 8174
+    },
+    "bvh": {
+      "maxM": 2.7561880750020296e-7,
+      "maxDegrees": 0.000010933637455190003,
+      "checks": 8174
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "outward-crescent-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.0173034915388766e-7,
+      "maxDegrees": 0.000016199215970291508,
+      "checks": 8601
+    },
+    "bvh": {
+      "maxM": 3.1098076486066193e-7,
+      "maxDegrees": 0.000016199215970291508,
+      "checks": 8601
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "axe-kick-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.2496428243237134e-7,
+      "maxDegrees": 0.000017908907090463308,
+      "checks": 8174
+    },
+    "bvh": {
+      "maxM": 3.297407455926863e-7,
+      "maxDegrees": 0.000017908907090463308,
+      "checks": 8174
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "axe-kick-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.4198222979189807e-7,
+      "maxDegrees": 0.000016199215970291508,
+      "checks": 8601
+    },
+    "bvh": {
+      "maxM": 3.2795922619856674e-7,
+      "maxDegrees": 0.000016199215970291508,
+      "checks": 8601
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "hook-kick-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.695157396439979e-7,
+      "maxDegrees": 0.000022329078268013682,
+      "checks": 8723
+    },
+    "bvh": {
+      "maxM": 3.60231782944283e-7,
+      "maxDegrees": 0.000022329078268013682,
+      "checks": 8723
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "hook-kick-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 3.26688566187137e-7,
+      "maxDegrees": 0.000021867274910380033,
+      "checks": 9150
+    },
+    "bvh": {
+      "maxM": 3.3892123681045775e-7,
+      "maxDegrees": 0.000021867274910380033,
+      "checks": 9150
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "knee-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 2.2663503030734495e-7,
+      "maxDegrees": 0.000020773209379101157,
+      "checks": 6161
+    },
+    "bvh": {
+      "maxM": 2.563781669835048e-7,
+      "maxDegrees": 0.000020773209379101157,
+      "checks": 6161
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "knee-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 1.842160634034818e-7,
+      "maxDegrees": 0.000018705243402217382,
+      "checks": 6588
+    },
+    "bvh": {
+      "maxM": 1.897379577759785e-7,
+      "maxDegrees": 0.000018705243402217382,
+      "checks": 6588
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "shin-check-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 1.164077599385988e-7,
+      "maxDegrees": 0.00001366037834002551,
+      "checks": 6161
+    },
+    "bvh": {
+      "maxM": 1.218010744135375e-7,
+      "maxDegrees": 0.00001366037834002551,
+      "checks": 6161
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "shin-check-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 1.9523869313474356e-7,
+      "maxDegrees": 0.00001758027537185658,
+      "checks": 6588
+    },
+    "bvh": {
+      "maxM": 2.1478472420099097e-7,
+      "maxDegrees": 0.00001758027537185658,
+      "checks": 6588
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "horizontal-elbow-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.596244883783417e-8,
+      "maxDegrees": 0.000011326587362040637,
+      "checks": 5002
+    },
+    "bvh": {
+      "maxM": 9.657699143710297e-8,
+      "maxDegrees": 0.000011326587362040637,
+      "checks": 5002
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "horizontal-elbow-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 9.19929094515544e-8,
+      "maxDegrees": 0.000021258792350482215,
+      "checks": 5246
+    },
+    "bvh": {
+      "maxM": 1.0652851584790931e-7,
+      "maxDegrees": 0.000021258792350482215,
+      "checks": 5246
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "backfist-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 9.458009507463253e-8,
+      "maxDegrees": 0.00001183023466776879,
+      "checks": 4270
+    },
+    "bvh": {
+      "maxM": 1.1059466988787524e-7,
+      "maxDegrees": 0.00001183023466776879,
+      "checks": 4270
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "backfist-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 1.0237310990932629e-7,
+      "maxDegrees": 0.000012547858734911242,
+      "checks": 4514
+    },
+    "bvh": {
+      "maxM": 1.1330986413067202e-7,
+      "maxDegrees": 0.000012547858734911242,
+      "checks": 4514
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "rising-block-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.82837140088294e-8,
+      "maxDegrees": 0.00001183023466776879,
+      "checks": 4819
+    },
+    "bvh": {
+      "maxM": 9.476556731772927e-8,
+      "maxDegrees": 0.00001183023466776879,
+      "checks": 4819
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "rising-block-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.731728277401813e-8,
+      "maxDegrees": 0.000010799477313527668,
+      "checks": 5063
+    },
+    "bvh": {
+      "maxM": 8.457141068901623e-8,
+      "maxDegrees": 0.000010799477313527668,
+      "checks": 5063
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "low-block-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 2.3511996732976768e-7,
+      "maxDegrees": 0.00002173352885506323,
+      "checks": 5185
+    },
+    "bvh": {
+      "maxM": 2.5273157673153446e-7,
+      "maxDegrees": 0.00002173352885506323,
+      "checks": 5185
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "low-block-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 2.3090945458588027e-7,
+      "maxDegrees": 0.000021121193543184324,
+      "checks": 5917
+    },
+    "bvh": {
+      "maxM": 2.43714383644296e-7,
+      "maxDegrees": 0.000021121193543184324,
+      "checks": 5917
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "parry-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 5.967258024760878e-8,
+      "maxDegrees": 0.00002737406552426384,
+      "checks": 3721
+    },
+    "bvh": {
+      "maxM": 8.356395092943546e-8,
+      "maxDegrees": 0.00002737406552426384,
+      "checks": 3721
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "parry-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.783447288330712e-8,
+      "maxDegrees": 0.00004426468493192651,
+      "checks": 3965
+    },
+    "bvh": {
+      "maxM": 8.975162913135092e-8,
+      "maxDegrees": 0.00004426468493192651,
+      "checks": 3965
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "slip-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.226711566515036e-8,
+      "maxDegrees": 0.000006389056940260397,
+      "checks": 3416
+    },
+    "bvh": {
+      "maxM": 7.652411802040961e-8,
+      "maxDegrees": 0.000006389056940260397,
+      "checks": 3416
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "slip-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.859012248002782e-8,
+      "maxDegrees": 0.000004182619578303746,
+      "checks": 3660
+    },
+    "bvh": {
+      "maxM": 8.524562275217603e-8,
+      "maxDegrees": 0.000004182619578303746,
+      "checks": 3660
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "roll-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 9.756688046298121e-8,
+      "maxDegrees": 0.000007040397847728099,
+      "checks": 5002
+    },
+    "bvh": {
+      "maxM": 8.48823479101304e-8,
+      "maxDegrees": 0.000007040397847728099,
+      "checks": 5002
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "roll-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 7.777185668931554e-8,
+      "maxDegrees": 0.000006389056940260397,
+      "checks": 5246
+    },
+    "bvh": {
+      "maxM": 9.345981977438641e-8,
+      "maxDegrees": 0.000006389056940260397,
+      "checks": 5246
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "sidestep-left",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 9.899845847358315e-8,
+      "maxDegrees": 0.000012663509647306444,
+      "checks": 6893
+    },
+    "bvh": {
+      "maxM": 1.1086388245796418e-7,
+      "maxDegrees": 0.000012663509647306444,
+      "checks": 6893
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "sidestep-right",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 1.2719711242769458e-7,
+      "maxDegrees": 0.000009956626120759427,
+      "checks": 7137
+    },
+    "bvh": {
+      "maxM": 1.2977003316354802e-7,
+      "maxDegrees": 0.000009956626120759427,
+      "checks": 7137
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
+    "id": "pull-back",
+    "skinnedMeshes": 8,
+    "glb": {
+      "maxM": 6.178599495592161e-8,
+      "maxDegrees": 0.000003818191820832845,
+      "checks": 3904
+    },
+    "bvh": {
+      "maxM": 8.368268918897523e-8,
+      "maxDegrees": 0.000003818191820832845,
+      "checks": 3904
+    },
+    "numErrors": 0,
+    "numWarnings": 0
+  },
+  {
     "id": "turn-left-cross",
     "skinnedMeshes": 8,
     "glb": {
@@ -259,14 +723,14 @@
     "id": "shadow-flow",
     "skinnedMeshes": 8,
     "glb": {
-      "maxM": 0.0000015282699037977712,
-      "maxDegrees": 0.0002130879457320449,
-      "checks": 34038
+      "maxM": 0.000001313615938939591,
+      "maxDegrees": 0.00009653307178686434,
+      "checks": 25559
     },
     "bvh": {
-      "maxM": 0.000001537957824017843,
-      "maxDegrees": 0.0002130879457320449,
-      "checks": 34038
+      "maxM": 0.0000012992252034302117,
+      "maxDegrees": 0.00009653307178686434,
+      "checks": 25559
     },
     "numErrors": 0,
     "numWarnings": 0

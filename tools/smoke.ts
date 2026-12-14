@@ -5,6 +5,8 @@ import { preview } from 'vite'
 import { pathToFileURL } from 'node:url'
 import { browser } from './browser'
 import { rig, save } from './assets'
+import { encodeMotionGLB } from '../src/io/glb'
+import { encodeGodot } from '../src/io/godot'
 import { decodeFile } from '../src/io/motion'
 import type { ClipInfo } from '../src/core/rig'
 import { dist } from '../src/core/math'
@@ -74,6 +76,9 @@ try {
   await open()
   await frame(hero.highlight)
   await shot('viewer')
+  await click('#export')
+  await shot('export')
+  await click('#export')
   complete('Production viewer, thumbnails, fonts and saved start pose')
   await click('#start')
   await frame(0)
@@ -208,20 +213,32 @@ try {
       ext === 'report' ? 'public/reports/straight-right.json' : 'public/motions/straight-right.' + ext
     assert.ok((await download(ext)).equals(readFileSync(path)), ext + ' download')
   }
-  complete('All three downloads and the evaluator report match the on-disk files byte for byte')
+  const original = decodeFile(
+    readFileSync('public/motions/straight-right.json'),
+    'source.json',
+    rig.skeleton,
+  )
+  const motion = await download('motion')
+  assert.ok(motion.equals(Buffer.from(encodeMotionGLB(original))))
+  assert.ok((await download('godot')).equals(Buffer.from(encodeGodot([original]))))
+  complete('Character, motion-only, Godot, BVH and JSON downloads match their sources')
   if (portable) {
+    let count = 0
     for (const c of clips) {
       await click('.clip[data-id="' + c.id + '"]')
       await $('.clip[data-id="' + c.id + '"][aria-current=true]').waitFor()
       await click('#start')
       await frame(0)
       for (const ext of ['glb', 'json', 'bvh', 'report']) {
+        if (ext === 'report' && (await $('#report-link').evaluate((e) => e.hasAttribute('hidden'))))
+          continue
+        count++
         const path =
           ext === 'report' ? 'public/reports/' + c.id + '.json' : 'public/motions/' + c.id + '.' + ext
         assert.ok((await download(ext)).equals(readFileSync(path)), c.id + ' ' + ext + ' embedded')
       }
     }
-    complete('Browser offline, all ' + clips.length * 4 + ' embedded downloads byte-identical')
+    complete('Browser offline, all ' + count + ' embedded downloads byte-identical')
   }
   for (const [n, [id, ext, out]] of [
     ['side-kick-right', 'glb', 'bvh'],
@@ -243,6 +260,32 @@ try {
     )
   }
   complete('Import GLB, JSON and BVH, then export each to a different format and compare every joint')
+  await $('#file').setInputFiles({
+    name: 'test.motion.glb',
+    mimeType: 'model/gltf-binary',
+    buffer: motion,
+  })
+  await $('.clip[data-id="import-4"][aria-current=true]').waitFor()
+  await click('#end')
+  await frame(original.frameCount - 1)
+  const roundTrip = decodeFile(await download('json'), 'roundtrip.json', rig.skeleton)
+  roundTrip.frames.forEach((f, i) =>
+    f.positions.forEach((v, k) => assert.ok(dist(v, original.frames[i].positions[k]) < 1e-6)),
+  )
+  // Encode the exact source the viewer imported. An extra GLB encode/decode
+  // would round normalized rotations through a second float32 conversion.
+  const imported = decodeFile(motion, 'test.motion.glb', rig.skeleton)
+  imported.id = 'import-4'
+  imported.category = 'Imported'
+  assert.ok((await download('godot')).equals(Buffer.from(encodeGodot([imported]))))
+  assert.ok((await download('motion')).equals(Buffer.from(encodeMotionGLB(imported))))
+  await click('.clip[data-id="inward-crescent-left"]')
+  await $('.clip[data-id="inward-crescent-left"][aria-current=true]').waitFor()
+  await click('#start')
+  assert.equal(await $('#report-link').evaluate((e) => e.hasAttribute('hidden')), true)
+  const crescent = decodeFile(await download('motion'), 'crescent.motion.glb', rig.skeleton)
+  assert.equal(crescent.id, 'inward-crescent-left')
+  complete('Motion-only import, re-export to JSON and Godot, and single-action export')
   await p.setViewportSize({ width: 390, height: 844 })
   await open('?clip=shadow-flow')
   await shot('mobile')

@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "generate": "tsx tools/generate.ts",
+    "game": "tsx tools/game.ts",
     "evaluate": "tsx tools/evaluate.ts",
     "test": "tsx --test --test-skip-pattern=\"triangle audit|contact, limits|evaluator catches\" tests/*.test.ts",
     "thumbs": "tsx tools/thumbs.ts",

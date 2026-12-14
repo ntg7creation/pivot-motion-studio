@@ -33,8 +33,7 @@ function phases(c: ClipInfo) {
     return [0, 0.123, 0.27, c.highlight / n, 0.69, 0.84, 1].map((t) => Math.round(n * t))
   if (c.category === 'Transitions' || c.category === 'Stances')
     return [0, 0.16, 0.29, 0.45, 0.62, 0.78, 0.96].map((t) => Math.round(n * t))
-  if (c.id === 'shadow-flow')
-    return [40, ...c.markers.slice(0, 3).map((m) => m.frame), c.markers[3].frame, c.highlight, n - 38]
+  if (c.id === 'shadow-flow') return [0, 40, ...c.markers.map((m) => m.frame), n - 38, n]
   if (c.category === 'Combinations') return [0, ...c.markers.flatMap((m) => [m.frame - 10, m.frame])]
   return [
     0,
@@ -126,14 +125,14 @@ try {
         ? [
             0,
             38,
+            75,
+            c.markers[0].frame - 13,
             c.markers[0].frame,
             c.markers[1].frame,
-            c.markers[2].frame,
-            226,
-            c.markers[3].frame,
-            c.markers[4].frame,
-            c.highlight - 18,
+            c.highlight - 28,
             c.highlight,
+            c.highlight + 18,
+            c.highlight + 48,
             c.frameCount - 62,
             c.frameCount - 1,
           ]

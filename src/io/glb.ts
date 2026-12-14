@@ -85,7 +85,7 @@ export function parseGLB(bytes: Uint8Array) {
   }
   return { data, bin, array }
 }
-function assemble(data: Asset, blocks: Uint8Array[], length: number) {
+function assemble(data: Omit<Asset, 'meshes'>, blocks: Uint8Array[], length: number) {
   const bytes = new TextEncoder().encode(JSON.stringify(data))
   const padded = (bytes.length + 3) & ~3
   const result = new Uint8Array(28 + padded + length)
@@ -110,6 +110,36 @@ function assemble(data: Asset, blocks: Uint8Array[], length: number) {
 export function encodeGLB(clip: Clip, base: Uint8Array) {
   const { data, bin } = parseGLB(base)
   if (data.animations?.length) throw Error('Use the motion-free bind asset')
+  return bindTracks(clip, data, bin)
+}
+
+/** Mesh-free glTF. The skin lists the joints so importers can distinguish
+ * bones from transform nodes. No geometry, material, texture or image is read. */
+export function encodeMotionGLB(clip: Clip) {
+  const joints = clip.skeleton.joints
+  const nodes = joints.map(({ name, offset }, i) => {
+    const children = joints.flatMap(({ parent }, k) => (parent === i ? [k] : []))
+    return { name, translation: offset, ...(children.length ? { children } : {}) }
+  })
+  // The supplied bind basis is world aligned. Its inverse matrices consist
+  // of the identity basis followed by negative rest translation.
+  const inverse = new Float32Array(
+    joints.flatMap(({ restPosition: [x, y, z] }) => [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -x, -y, -z, 1]),
+  )
+  const data = {
+    asset: { version: '2.0', generator: 'Pivot Motion Studio' },
+    scene: 0,
+    scenes: [{ nodes: [0] }],
+    nodes,
+    skins: [{ name: 'Pivot', skeleton: 0, joints: joints.map((_, i) => i), inverseBindMatrices: 0 }],
+    buffers: [{ byteLength: inverse.byteLength }],
+    bufferViews: [{ buffer: 0, byteOffset: 0, byteLength: inverse.byteLength }],
+    accessors: [{ bufferView: 0, type: 'MAT4', componentType: 5126, count: joints.length }],
+  }
+  return bindTracks(clip, data, new Uint8Array(inverse.buffer))
+}
+
+function bindTracks(clip: Clip, data: Omit<Asset, 'meshes'>, bin: Uint8Array) {
   const blocks = [bin]
   let offset = bin.length
   function track(values: number[], type: string, count: number, min?: number[], max?: number[]) {

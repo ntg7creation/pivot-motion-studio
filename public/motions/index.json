@@ -404,6 +404,824 @@
     ]
   },
   {
+    "id": "inward-crescent-left",
+    "name": "Left inward crescent",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.1333333333333333,
+    "frameCount": 129,
+    "highlight": 66,
+    "markers": [
+      {
+        "frame": 25,
+        "label": "Transfer"
+      },
+      {
+        "frame": 45,
+        "label": "Lift"
+      },
+      {
+        "frame": 66,
+        "label": "Sweep"
+      },
+      {
+        "frame": 89,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "inward-crescent-right",
+    "name": "Right inward crescent",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.25,
+    "frameCount": 136,
+    "highlight": 70,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Transfer"
+      },
+      {
+        "frame": 48,
+        "label": "Lift"
+      },
+      {
+        "frame": 70,
+        "label": "Sweep"
+      },
+      {
+        "frame": 94,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "outward-crescent-left",
+    "name": "Left outward crescent",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.216666666666667,
+    "frameCount": 134,
+    "highlight": 69,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Transfer"
+      },
+      {
+        "frame": 47,
+        "label": "Lift"
+      },
+      {
+        "frame": 69,
+        "label": "Sweep"
+      },
+      {
+        "frame": 92,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "outward-crescent-right",
+    "name": "Right outward crescent",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.3333333333333335,
+    "frameCount": 141,
+    "highlight": 73,
+    "markers": [
+      {
+        "frame": 27,
+        "label": "Transfer"
+      },
+      {
+        "frame": 49,
+        "label": "Lift"
+      },
+      {
+        "frame": 73,
+        "label": "Sweep"
+      },
+      {
+        "frame": 97,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "axe-kick-left",
+    "name": "Left axe kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.216666666666667,
+    "frameCount": 134,
+    "highlight": 68,
+    "markers": [
+      {
+        "frame": 26,
+        "label": "Transfer"
+      },
+      {
+        "frame": 47,
+        "label": "Lift"
+      },
+      {
+        "frame": 68,
+        "label": "Apex"
+      },
+      {
+        "frame": 84,
+        "label": "Drop"
+      }
+    ]
+  },
+  {
+    "id": "axe-kick-right",
+    "name": "Right axe kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.3333333333333335,
+    "frameCount": 141,
+    "highlight": 71,
+    "markers": [
+      {
+        "frame": 27,
+        "label": "Transfer"
+      },
+      {
+        "frame": 49,
+        "label": "Lift"
+      },
+      {
+        "frame": 71,
+        "label": "Apex"
+      },
+      {
+        "frame": 88,
+        "label": "Drop"
+      }
+    ]
+  },
+  {
+    "id": "hook-kick-left",
+    "name": "Left hook kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.3666666666666667,
+    "frameCount": 143,
+    "highlight": 78,
+    "markers": [
+      {
+        "frame": 27,
+        "label": "Transfer"
+      },
+      {
+        "frame": 50,
+        "label": "Lift"
+      },
+      {
+        "frame": 78,
+        "label": "Hook"
+      },
+      {
+        "frame": 99,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "hook-kick-right",
+    "name": "Right hook kick",
+    "category": "Kicks",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 2.4833333333333334,
+    "frameCount": 150,
+    "highlight": 82,
+    "markers": [
+      {
+        "frame": 29,
+        "label": "Transfer"
+      },
+      {
+        "frame": 52,
+        "label": "Lift"
+      },
+      {
+        "frame": 82,
+        "label": "Hook"
+      },
+      {
+        "frame": 104,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "knee-left",
+    "name": "Left knee",
+    "category": "Knees & elbows",
+    "heading": 0,
+    "focus": "LeftLeg",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.6666666666666667,
+    "frameCount": 101,
+    "highlight": 47,
+    "markers": [
+      {
+        "frame": 21,
+        "label": "Transfer"
+      },
+      {
+        "frame": 36,
+        "label": "Lift"
+      },
+      {
+        "frame": 47,
+        "label": "Lift"
+      },
+      {
+        "frame": 69,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "knee-right",
+    "name": "Right knee",
+    "category": "Knees & elbows",
+    "heading": 0,
+    "focus": "RightLeg",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.7833333333333334,
+    "frameCount": 108,
+    "highlight": 51,
+    "markers": [
+      {
+        "frame": 22,
+        "label": "Transfer"
+      },
+      {
+        "frame": 38,
+        "label": "Lift"
+      },
+      {
+        "frame": 51,
+        "label": "Lift"
+      },
+      {
+        "frame": 74,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "shin-check-left",
+    "name": "Left shin check",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "LeftLeg",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.6666666666666667,
+    "frameCount": 101,
+    "highlight": 48,
+    "markers": [
+      {
+        "frame": 21,
+        "label": "Transfer"
+      },
+      {
+        "frame": 36,
+        "label": "Lift"
+      },
+      {
+        "frame": 48,
+        "label": "Check"
+      },
+      {
+        "frame": 69,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "shin-check-right",
+    "name": "Right shin check",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "RightLeg",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.7833333333333334,
+    "frameCount": 108,
+    "highlight": 51,
+    "markers": [
+      {
+        "frame": 22,
+        "label": "Transfer"
+      },
+      {
+        "frame": 38,
+        "label": "Lift"
+      },
+      {
+        "frame": 51,
+        "label": "Check"
+      },
+      {
+        "frame": 74,
+        "label": "Return"
+      }
+    ]
+  },
+  {
+    "id": "horizontal-elbow-left",
+    "name": "Left horizontal elbow",
+    "category": "Knees & elbows",
+    "heading": 0,
+    "focus": "LeftForeArm",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.35,
+    "frameCount": 82,
+    "highlight": 39,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 39,
+        "label": "Turn"
+      },
+      {
+        "frame": 60,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "horizontal-elbow-right",
+    "name": "Right horizontal elbow",
+    "category": "Knees & elbows",
+    "heading": 0,
+    "focus": "RightForeArm",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.4166666666666667,
+    "frameCount": 86,
+    "highlight": 41,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Load"
+      },
+      {
+        "frame": 41,
+        "label": "Turn"
+      },
+      {
+        "frame": 63,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "backfist-left",
+    "name": "Left backfist",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.15,
+    "frameCount": 70,
+    "highlight": 31,
+    "markers": [
+      {
+        "frame": 14,
+        "label": "Load"
+      },
+      {
+        "frame": 31,
+        "label": "Extension"
+      },
+      {
+        "frame": 51,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "backfist-right",
+    "name": "Right backfist",
+    "category": "Punches",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.2166666666666666,
+    "frameCount": 74,
+    "highlight": 33,
+    "markers": [
+      {
+        "frame": 15,
+        "label": "Load"
+      },
+      {
+        "frame": 33,
+        "label": "Extension"
+      },
+      {
+        "frame": 54,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "rising-block-left",
+    "name": "Left rising block",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.3,
+    "frameCount": 79,
+    "highlight": 37,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 37,
+        "label": "Cover"
+      },
+      {
+        "frame": 57,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "rising-block-right",
+    "name": "Right rising block",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.3666666666666667,
+    "frameCount": 83,
+    "highlight": 39,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 39,
+        "label": "Cover"
+      },
+      {
+        "frame": 60,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "low-block-left",
+    "name": "Left low block",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.4,
+    "frameCount": 85,
+    "highlight": 43,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Load"
+      },
+      {
+        "frame": 43,
+        "label": "Sweep"
+      },
+      {
+        "frame": 62,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "low-block-right",
+    "name": "Right low block",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.6,
+    "frameCount": 97,
+    "highlight": 49,
+    "markers": [
+      {
+        "frame": 21,
+        "label": "Load"
+      },
+      {
+        "frame": 49,
+        "label": "Sweep"
+      },
+      {
+        "frame": 69,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "parry-left",
+    "name": "Left parry",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "LeftHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1,
+    "frameCount": 61,
+    "highlight": 25,
+    "markers": [
+      {
+        "frame": 12,
+        "label": "Load"
+      },
+      {
+        "frame": 25,
+        "label": "Deflect"
+      },
+      {
+        "frame": 44,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "parry-right",
+    "name": "Right parry",
+    "category": "Blocks & parries",
+    "heading": 0,
+    "focus": "RightHand",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.0666666666666667,
+    "frameCount": 65,
+    "highlight": 27,
+    "markers": [
+      {
+        "frame": 13,
+        "label": "Load"
+      },
+      {
+        "frame": 27,
+        "label": "Deflect"
+      },
+      {
+        "frame": 47,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "slip-left",
+    "name": "Left slip",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "Head",
+    "loop": true,
+    "fps": 60,
+    "duration": 0.9166666666666666,
+    "frameCount": 56,
+    "highlight": 23,
+    "markers": [
+      {
+        "frame": 12,
+        "label": "Load"
+      },
+      {
+        "frame": 23,
+        "label": "Slip"
+      },
+      {
+        "frame": 40,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "slip-right",
+    "name": "Right slip",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "Head",
+    "loop": true,
+    "fps": 60,
+    "duration": 0.9833333333333333,
+    "frameCount": 60,
+    "highlight": 24,
+    "markers": [
+      {
+        "frame": 12,
+        "label": "Load"
+      },
+      {
+        "frame": 24,
+        "label": "Slip"
+      },
+      {
+        "frame": 43,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "roll-left",
+    "name": "Left roll",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "Head",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.35,
+    "frameCount": 82,
+    "highlight": 38,
+    "markers": [
+      {
+        "frame": 16,
+        "label": "Load"
+      },
+      {
+        "frame": 38,
+        "label": "Dip"
+      },
+      {
+        "frame": 60,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "roll-right",
+    "name": "Right roll",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "Head",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.4166666666666667,
+    "frameCount": 86,
+    "highlight": 40,
+    "markers": [
+      {
+        "frame": 17,
+        "label": "Load"
+      },
+      {
+        "frame": 40,
+        "label": "Dip"
+      },
+      {
+        "frame": 63,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
+    "id": "sidestep-left",
+    "name": "Left sidestep",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "LeftFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.8666666666666667,
+    "frameCount": 113,
+    "highlight": 55,
+    "markers": [
+      {
+        "frame": 23,
+        "label": "Open"
+      },
+      {
+        "frame": 42,
+        "label": "Follow"
+      },
+      {
+        "frame": 55,
+        "label": "Shift"
+      },
+      {
+        "frame": 71,
+        "label": "Return"
+      },
+      {
+        "frame": 91,
+        "label": "Close"
+      }
+    ]
+  },
+  {
+    "id": "sidestep-right",
+    "name": "Right sidestep",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "RightFoot",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.9333333333333333,
+    "frameCount": 117,
+    "highlight": 56,
+    "markers": [
+      {
+        "frame": 23,
+        "label": "Open"
+      },
+      {
+        "frame": 44,
+        "label": "Follow"
+      },
+      {
+        "frame": 56,
+        "label": "Shift"
+      },
+      {
+        "frame": 73,
+        "label": "Return"
+      },
+      {
+        "frame": 94,
+        "label": "Close"
+      }
+    ]
+  },
+  {
+    "id": "pull-back",
+    "name": "Pull back",
+    "category": "Evasions",
+    "heading": 0,
+    "focus": "Head",
+    "loop": true,
+    "fps": 60,
+    "duration": 1.05,
+    "frameCount": 64,
+    "highlight": 28,
+    "markers": [
+      {
+        "frame": 13,
+        "label": "Load"
+      },
+      {
+        "frame": 28,
+        "label": "Lean"
+      },
+      {
+        "frame": 46,
+        "label": "Reset"
+      }
+    ]
+  },
+  {
     "id": "turn-left-cross",
     "name": "Step left · Right straight",
     "category": "Footwork",
@@ -471,32 +1289,20 @@
     "focus": "RightFoot",
     "loop": true,
     "fps": 60,
-    "duration": 9.283333333333333,
-    "frameCount": 558,
-    "highlight": 392,
+    "duration": 6.966666666666667,
+    "frameCount": 419,
+    "highlight": 253,
     "markers": [
       {
-        "frame": 111,
-        "label": "L straight"
-      },
-      {
-        "frame": 143,
-        "label": "R straight"
-      },
-      {
-        "frame": 182,
-        "label": "L hook"
-      },
-      {
-        "frame": 274,
+        "frame": 135,
         "label": "R uppercut"
       },
       {
-        "frame": 315,
+        "frame": 176,
         "label": "L hook"
       },
       {
-        "frame": 392,
+        "frame": 253,
         "label": "R roundhouse"
       }
     ]

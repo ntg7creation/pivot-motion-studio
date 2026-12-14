@@ -6,8 +6,9 @@
     "Center of mass height and left/right support agree with the saved evaluation",
     "Mesh, skeleton, joints, numerical position, trail, grid, focus, shortcuts",
     "Search, library selection, auto-play and clip change",
-    "All three downloads and the evaluator report match the on-disk files byte for byte",
+    "Character, motion-only, Godot, BVH and JSON downloads match their sources",
     "Import GLB, JSON and BVH, then export each to a different format and compare every joint",
+    "Motion-only import, re-export to JSON and Godot, and single-action export",
     "Mobile controls and responsive layouts across five viewport sizes",
     "Linked performance starts playing from the entrance"
   ],

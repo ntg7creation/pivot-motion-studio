@@ -56,7 +56,7 @@ export function kickPeak(kind: string) {
 /** Symmetric, zero-phase filter on the airborne angle commands. The
  * extremum is an authored pose, so restore the small attenuation there
  * over a broad interval. Do this before solving the hinge and foot contact. */
-function flightCurve(points: [number, number][], peak: number) {
+export function flightCurve(points: [number, number][], peak: number) {
   const curve = spline(points)
   const kernel = Array.from({ length: 7 }, (_, i) => Math.exp(-0.5 * (i - 3) ** 2))
   const sum = kernel.reduce((a, b) => a + b, 0)

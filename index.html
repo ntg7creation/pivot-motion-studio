@@ -43,8 +43,14 @@
           <i data-lucide="download"></i>Export<i data-lucide="chevron-down"></i>
         </button>
         <div id="export-menu" class="menu" hidden>
-          <h4>Export motion</h4>
+          <h4>Export clip</h4>
           <button data-format="glb"><i data-lucide="box"></i>Character + motion <b>GLB</b></button>
+          <button data-format="motion" title="Skeleton and motion, without geometry or textures">
+            <i data-lucide="bone"></i>Motion only <b>GLB</b>
+          </button>
+          <button data-format="godot" title="AnimationLibrary for Godot 4, tracks only">
+            <i data-lucide="spline"></i>Godot library <b>TRES</b>
+          </button>
           <button data-format="bvh"><i data-lucide="bone"></i>Skeleton + motion <b>BVH</b></button>
           <button data-format="json"><i data-lucide="braces"></i>Frame data <b>JSON</b></button>
           <a id="report-link" download><i data-lucide="activity"></i>Evaluation <b>JSON</b></a>

@@ -7,6 +7,7 @@ import { followThrough } from './follow'
 import { expression } from './expression'
 import { place } from './pose'
 import { trajectory } from './trajectory'
+import { solos } from './solo'
 
 export interface Routine {
   id: string
@@ -128,17 +129,15 @@ function combination(id: string, name: string, beats: Beat[]): Routine {
 
 /** One uninterrupted take. Accents overlap before the previous release,
  * and the background weight/breathing cycle runs across the whole score.
- * The balance solve spans the steps as well as the two phrases. */
+ * The balance solve spans the steps and a single three-action phrase. */
 function shadowFlow(): Routine {
-  const intervals = 545
   const beats: Beat[] = [
-    [78, 137, 'Straight', 'Left', 0.85],
-    [106, 174, 'Straight', 'Right', 0.93],
-    [142, 215, 'Hook', 'Left', 0.96],
-    [231, 312, 'Uppercut', 'Right'],
-    [274, 350, 'Hook', 'Left', 0.91],
-    [324, 444, 'Roundhouse', 'Right'],
+    [92, 173, 'Uppercut', 'Right'],
+    [135, 211, 'Hook', 'Left', 0.91],
+    [185, 305, 'Roundhouse', 'Right'],
   ]
+  const end = beats.at(-1)![1]
+  const intervals = end + 101
   const events = beats.map(([a, b, k, s]): [number, string] => [
     (a + (b - a) * peak(k)) / intervals,
     s[0] + ' ' + k.toLowerCase(),
@@ -155,11 +154,11 @@ function shadowFlow(): Routine {
     score: (u) => {
       const i = u * intervals
       const entering = i / 94,
-        exiting = (i - 444) / 101
+        exiting = (i - end) / 101
       return {
         guard: ramp(entering, 0.09, 0.876) - ramp(exiting, 0.165, 0.939),
-        transition: i < 94 ? entering : i > 444 ? 1 - exiting : undefined,
-        cycle: 3 * u,
+        transition: i < 94 ? entering : i > end ? 1 - exiting : undefined,
+        cycle: 2 * u,
         actions: beats.map(([a, b, kind, side, intensity]) => ({
           kind,
           side,
@@ -236,6 +235,7 @@ export const library: Routine[] = [
     score: (u) => ({ cycle: u }),
   },
   ...strikes.flatMap((kind) => sides.map((side) => single(kind, side))),
+  ...solos().map((r) => settle(r, r.intervals >= 80 ? 7 : 3)),
   turnAndReturn(true),
   turnAndReturn(false),
   settle(shadowFlow(), 6),
